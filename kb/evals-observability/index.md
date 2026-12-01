@@ -1,6 +1,6 @@
 # evals-observability
 
-165 articles.
+166 articles.
 
 - **2026-11-25** — [Introducing Hurdle: Run agent evals on your API, skills, and docs](<evaluation/Introducing Hurdle Run agent evals on your API, skills, and docs.md>) · `evaluation` · together
   Introduces Hurdle, Together's open-source npm library for evaluating how well coding agents (Claude Code, Codex) use a platform's API/SDK/docs, combining code-check assertions, action-blocking guards, and LLM-judge rubrics, and running agents in isolated sandboxes where a proxy swaps in real API keys so agents never see them directly.
@@ -100,6 +100,8 @@
   The FFASR leaderboard benchmarks far-field ASR (clean/noisy/reverberant) using hybrid wave-based room simulation with sim-to-real validation, held-out audio and standardized eval hardware; it plots a WER-vs-RTFx Pareto front and finds far-field WER at low SNR is several times worse than near-field on the same speech.
 - **2026-06-23** — [ParallelKernelBench: Frontier LLMs can't write fast multi-GPU kernels (yet)](<benchmark-design/ParallelKernelBench Frontier LLMs can't write fast multi-GPU kernels (yet).md>) · `benchmark-design` · together
   Introduces ParallelKernelBench for measuring whether frontier LLMs can write fast multi-GPU kernels.
+- **2026-06-18** — [Cresta Unveils 3 Products to Strengthen Its AI Platform](<evaluation/Cresta Unveils 3 Products to Strengthen Its AI Platform.md>) · `evaluation` · cresta
+  Cresta launched three AI agent lifecycle products: Synthetic Customers (personas generated from real conversation data for testing), AI Agent Testing 2.0 (turns company documentation into human-calibrated LLM evaluators and auto-generates test cases from customer behavior), and Conductor (a natural-language agent development platform); cites Metrigy data showing only 34.7% of enterprises use AI testing/optimization tools despite 77% rating them important.
 - **2026-06-15** — [Teaching Sidekick to say no: automated data curation with LLM judge consensus (2026)](<llm-as-judge/Teaching Sidekick to say no automated data curation with LLM judge consensus (2026).md>) · `llm-as-judge` · shopify
   Shopify curates Sidekick training data using LLM-judge consensus to automatically filter examples ('teaching Sidekick to say no'), replacing manual labeling with judge-based quality and coverage control.
 - **2026-06-15** — [Agents are the new services in Pydantic Logfire](<monitoring/Agents are the new services in Pydantic Logfire.md>) · `monitoring` · pydantic

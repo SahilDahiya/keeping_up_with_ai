@@ -1,6 +1,6 @@
 # cresta
 
-80 articles.
+81 articles.
 
 - **2026-11-19** — [Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck](<../evals-observability/evaluation/Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck.md>) · `evaluation` · cresta
   Cresta's Soundcheck adds voice-condition simulation (accents, interruptions, background noise, 8kHz vs 16kHz audio, network packet loss) to agent test cases, paired with voice evaluators that score barge-in, time-to-first-audio latency, unresponsiveness, word error rate, and gibberish separately from content-accuracy evaluators.
@@ -44,6 +44,8 @@
   Rethinks enterprise navigation around an embedded support agent: instead of answering 'where is this feature', Compass answers 'what is the next step toward my goal' and carries context as users move between Insights, Opera automations, and quality management. Notes building an agent inside your own product differs from shipping one to customers, though the requirements/evals/iterate loop stays the same.
 - **2026-07-21** — [What I Learned by Dogfooding Our Own AI Agent, Signal](<../evals-observability/evaluation/What I Learned by Dogfooding Our Own AI Agent, Signal.md>) · `evaluation` · cresta
   Cresta dogfooded its Synthetic Customers tool (personas built from real conversation data) against its own website AI agent, Signal, to test the agent against realistic non-happy-path visitors (impatient, adversarial, or channel-switching) instead of idealized test cases.
+- **2026-06-18** — [Cresta Unveils 3 Products to Strengthen Its AI Platform](<../evals-observability/evaluation/Cresta Unveils 3 Products to Strengthen Its AI Platform.md>) · `evaluation` · cresta
+  Cresta launched three AI agent lifecycle products: Synthetic Customers (personas generated from real conversation data for testing), AI Agent Testing 2.0 (turns company documentation into human-calibrated LLM evaluators and auto-generates test cases from customer behavior), and Conductor (a natural-language agent development platform); cites Metrigy data showing only 34.7% of enterprises use AI testing/optimization tools despite 77% rating them important.
 - **2026-06-12** — [Agent Assist: What It Is, How It Works & How to Choose](<../agents/tool-use/Agent Assist What It Is, How It Works & How to Choose.md>) · `tool-use` · cresta
   Explains real-time agent assist as a tool-augmented workflow that surfaces guidance during live interactions.
 - **2026-06-11** — [Cresta Conductor: The Agent for AI Agent Development](<../agents/planning/Cresta Conductor The Agent for AI Agent Development.md>) · `planning` · cresta

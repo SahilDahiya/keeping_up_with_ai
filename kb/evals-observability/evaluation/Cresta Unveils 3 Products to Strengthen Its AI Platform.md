@@ -1,10 +1,16 @@
 ---
 title: Cresta Unveils 3 Products to Strengthen Its AI Platform
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: evaluation
+secondary_topics:
+- industry/trends
+summary: 'Cresta launched three AI agent lifecycle products: Synthetic Customers (personas
+  generated from real conversation data for testing), AI Agent Testing 2.0 (turns
+  company documentation into human-calibrated LLM evaluators and auto-generates test
+  cases from customer behavior), and Conductor (a natural-language agent development
+  platform); cites Metrigy data showing only 34.7% of enterprises use AI testing/optimization
+  tools despite 77% rating them important.'
 triage: null
 skip_reason: null
 source: cresta
@@ -12,7 +18,7 @@ url: https://cresta.com/blog/cresta-unveils-3-products-to-strengthen-ai-platform
 author: Robin Gareiss
 published: '2026-06-18'
 fetched: '2026-12-01T06:09:26Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 994
 content_sha256: 8c25c6e1f71789cf68f3f29a514e08a50db548c6216358528bc44b80874228a9
