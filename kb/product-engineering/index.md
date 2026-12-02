@@ -253,6 +253,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
+  Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
 - **2026-11-11** — [Shopify’s generative discovery model (2026)](<../rag-retrieval/search/Shopify’s generative discovery model (2026).md>) · `search` · shopify
   Describes Shopify's shared generative model, jointly trained on search and recommendation data over a catalog of billions of products, using semantic-ID tokenization of product embeddings; reports production gains of +7.95% orders and +9.85% CVR on the Shop home feed, plus a 2.1-2.7 point OneDCG@10 improvement in search.
 - **2026-11-04** — [Introducing Baseten Grid](<../inference/optimization/Introducing Baseten Grid.md>) · `optimization` · baseten

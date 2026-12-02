@@ -1,7 +1,9 @@
 # agents
 
-160 articles.
+161 articles.
 
+- **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
+  Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface
   Hugging Face walkthrough reproducing the s3 paper's information-sharing task: four agents sharing one Qwen3-0.6B policy learn to communicate via RL (TRL) on Hugging Face Jobs, raising team success from 6.6% to 82.3% over 75 steps while cutting generated tokens per attempt by 37.4%.
 - **2026-11-25** — [Pax: the Pydantic AI coding agent for your terminal](<harness/Pax the Pydantic AI coding agent for your terminal.md>) · `harness` · pydantic

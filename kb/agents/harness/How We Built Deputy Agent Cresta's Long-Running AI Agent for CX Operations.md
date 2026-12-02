@@ -1,10 +1,15 @@
 ---
 title: 'How We Built Deputy Agent: Cresta''s Long-Running AI Agent for CX Operations'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- product-engineering/case-studies
+summary: Cresta describes the architecture behind Deputy Agent, a long-running back-office
+  agent that pauses and resumes across async, multi-day workflows triggered by conversations,
+  human agents, or system events. It covers human-in-the-loop approval design, splitting
+  work between deterministic code and LLM reasoning, and building workflows via Cresta's
+  internal Conductor tool from discovery notes, SOPs, and system inventories.
 triage: null
 skip_reason: null
 source: cresta
@@ -12,7 +17,7 @@ url: https://cresta.com/blog/how-we-built-deputy-agent
 author: Demi-Shay Baker
 published: '2026-12-01'
 fetched: '2026-12-02T06:08:22Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1962
 content_sha256: 56550006a1b373e84a41b2f87dc4ad57ad5605981b92222feb7fe9c27eba2cf2

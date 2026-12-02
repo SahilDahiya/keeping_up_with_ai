@@ -1,7 +1,9 @@
 # cresta
 
-81 articles.
+82 articles.
 
+- **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
+  Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
 - **2026-11-19** — [Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck](<../evals-observability/evaluation/Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck.md>) · `evaluation` · cresta
   Cresta's Soundcheck adds voice-condition simulation (accents, interruptions, background noise, 8kHz vs 16kHz audio, network packet loss) to agent test cases, paired with voice evaluators that score barge-in, time-to-first-audio latency, unresponsiveness, word error rate, and gibberish separately from content-accuracy evaluators.
 - **2026-10-29** — [Cresta’s AI Agent Expertise in Developers’ Hands: Introducing Our End-to-End Self-Serve Model](<../agents/harness/Cresta’s AI Agent Expertise in Developers’ Hands Introducing Our End-to-End Self-Serve Model.md>) · `harness` · cresta
