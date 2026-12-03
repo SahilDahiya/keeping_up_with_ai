@@ -1,7 +1,9 @@
 # modal
 
-58 articles.
+59 articles.
 
+- **2026-12-02** — [Introducing the Modal Cyber Defense Program](<../product-engineering/security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal
+  Modal launches a cyber-defense partner program and argues open-weight models are better suited than proprietary ones for automated red-teaming because they refuse far less; its internal benchmark shows Kimi K3.1 Pro finding 7 confirmed issues at $13 each versus GPT-6.2 Astra refusing every request and DeepSeek V4.1 Flash 1017 finding zero.
 - **2026-11-19** — [How Abundant designed efficient rollout architecture with Modal Sandboxes | Modal Blog](<../product-engineering/case-studies/How Abundant designed efficient rollout architecture with Modal Sandboxes Modal Blog.md>) · `case-studies` · modal
   Abundant built RL training-environment rollout infrastructure (75,000+ rollouts/month, 2M+ Modal Sandboxes/month) using Modal Sandboxes with a 30-second heartbeat monitor, CPU/memory 'bursting' to cut idle-compute costs, and anti-reward-hacking verifier design that deletes task instructions and uses a reviewer agent to catch evaluation-awareness.
 - **2026-11-12** — [Sandbox resourcing: burst, don't reserve](<../infra-platform/cost/Sandbox resourcing burst, don't reserve.md>) · `cost` · modal

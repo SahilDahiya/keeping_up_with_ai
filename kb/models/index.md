@@ -1,9 +1,11 @@
 # models
 
-354 articles.
+355 articles.
 
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together
   Walks through distilling Kimi-K3.1-Pro's Lao translation ability into Qwen3.8-27B via a LoRA adapter trained on ~3,800 teacher translations, raising Lao chrF++ from 5.5 to 44.3 (93% of the teacher) for $260, and shows that mixing in ~1,000 Thai examples was needed to stop the fix from catastrophically overwriting the model's existing Thai translation skill.
+- **2026-11-25** — [Hy4 Flash on Fireworks: Tencent's open model for cost-efficient professional work](<releases/Hy4 Flash on Fireworks Tencent's open model for cost-efficient professional work.md>) · `releases` · fireworks
+  Tencent's Hy4 Flash (220B total/12B active MoE, 1M context, text+image) launches on Fireworks serverless and matches or beats Claude Opus 5/5.5 on Epiq CorporateBench, Rogo's Big Finance Benchmark, and Sierra's tau3-Banking at over 200x lower cost per task, while ranking lower on HealthBench Professional and DeepSWE.
 - **2026-11-24** — [The platform for inference, training, and execution](<fine-tuning/The platform for inference, training, and execution (baseten, 2026).md>) · `fine-tuning` · baseten
   Baseten post-trained four US open-weight models (Meta Muse Spark Open, NVIDIA Nemotron 3.5 Super VL, Reflection Beam 1.0, Thinking Machines Inkling 2 Small) with Harvey on the Legal Agent Benchmark, pushing all-pass rate from a best of 19.2% to 30.3% and beating closed models like GPT-6.2 Astra and Claude Fable 5.2, with gains holding on unrelated benchmarks like SWE-bench Pro's HARD-51 subset.
 - **2026-11-23** — [Post-train your own medical ASR model to outperform the frontier](<fine-tuning/Post-train your own medical ASR model to outperform the frontier.md>) · `fine-tuning` · baseten
@@ -713,6 +715,10 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
+  Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard, scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on 300 workplace clips with 1,482 annotated entities like file paths and phone numbers; Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart on entity accuracy (87.31% vs 78.81%).
+- **2026-12-02** — [Introducing the Modal Cyber Defense Program](<../product-engineering/security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal
+  Modal launches a cyber-defense partner program and argues open-weight models are better suited than proprietary ones for automated red-teaming because they refuse far less; its internal benchmark shows Kimi K3.1 Pro finding 7 confirmed issues at $13 each versus GPT-6.2 Astra refusing every request and DeepSeek V4.1 Flash 1017 finding zero.
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<../agents/multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface
   Hugging Face walkthrough reproducing the s3 paper's information-sharing task: four agents sharing one Qwen3-0.6B policy learn to communicate via RL (TRL) on Hugging Face Jobs, raising team success from 6.6% to 82.3% over 75 steps while cutting generated tokens per attempt by 37.4%.
 - **2026-11-19** — [How Abundant designed efficient rollout architecture with Modal Sandboxes | Modal Blog](<../product-engineering/case-studies/How Abundant designed efficient rollout architecture with Modal Sandboxes Modal Blog.md>) · `case-studies` · modal

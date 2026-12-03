@@ -1,7 +1,9 @@
 # product-engineering
 
-124 articles.
+125 articles.
 
+- **2026-12-02** — [Introducing the Modal Cyber Defense Program](<security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal
+  Modal launches a cyber-defense partner program and argues open-weight models are better suited than proprietary ones for automated red-teaming because they refuse far less; its internal benchmark shows Kimi K3.1 Pro finding 7 confirmed issues at $13 each versus GPT-6.2 Astra refusing every request and DeepSeek V4.1 Flash 1017 finding zero.
 - **2026-11-25** — [Least-privilege access for inference workloads](<security/Least-privilege access for inference workloads.md>) · `security` · baseten
   Explains how Baseten applies least-privilege access to inference workloads: OIDC short-lived tokens replace permanent cloud keys, sealed read-only BDN volumes remove the need for replicas to access the weights bucket directly, and egress restrictions limit outbound connections to only the hosts a model actually calls.
 - **2026-11-24** — [Deploy private Hugging Face models without sharing your access token](<security/Deploy private Hugging Face models without sharing your access token.md>) · `security` · baseten

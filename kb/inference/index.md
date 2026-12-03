@@ -1,7 +1,9 @@
 # inference
 
-278 articles.
+279 articles.
 
+- **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
+  Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
 - **2026-11-16** — [Last year we built megakernels. This year we deleted them: The road to Together Compiler](<kernels/Last year we built megakernels. This year we deleted them The road to Together Compiler.md>) · `kernels` · together
   Together AI shows Torch Inductor's heuristics misfire badly (a weight-freezing flag gives +10-26% throughput at large batch but a 49% slowdown at batch 1) and that with just CUDA Graphs and Programmatic Dependent Launch on default Inductor kernels they recover 96-98% of hand-written megakernel performance on Llama 1B/H100, then beat the megakernel by up to 1.7x (1100+ TPS) with multi-kernels, motivating their new Together Compiler.
 - **2026-11-16** — [Hugging Face and OpenRouter join forces to make open-weight models easy to run](<optimization/Hugging Face and OpenRouter join forces to make open-weight models easy to run.md>) · `optimization` · huggingface
@@ -561,6 +563,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<../infra-platform/cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks
+  Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model that solves the same task when over 60% of models succeed, and 44% of its inference spend goes to tasks a far cheaper model also completed, arguing for routing by task type instead of one default model.
 - **2026-11-20** — [Qwen3 TTS is now available on Together AI](<../models/releases/Qwen3 TTS is now available on Together AI.md>) · `releases` · together
   Together AI is serving Qwen3 TTS, an open text-to-speech model with nine preset voices controllable by plain-language delivery instructions across 10 languages, at $20 per 1M characters; Together's tuned serving stack achieves time-to-first-audio as low as 97ms via HTTP streaming and a WebSocket API for incrementally arriving text.
 - **2026-11-20** — [How I stay in the flow with Ultrafast | OpenAI Developers](<../prompt-engineering/techniques/How I stay in the flow with Ultrafast OpenAI Developers.md>) · `techniques` · openai-devs

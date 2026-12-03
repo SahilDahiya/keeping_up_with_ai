@@ -1,7 +1,13 @@
 # fireworks
 
-198 articles.
+201 articles.
 
+- **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<../inference/optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
+  Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
+- **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<../infra-platform/cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks
+  Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model that solves the same task when over 60% of models succeed, and 44% of its inference spend goes to tasks a far cheaper model also completed, arguing for routing by task type instead of one default model.
+- **2026-11-25** — [Hy4 Flash on Fireworks: Tencent's open model for cost-efficient professional work](<../models/releases/Hy4 Flash on Fireworks Tencent's open model for cost-efficient professional work.md>) · `releases` · fireworks
+  Tencent's Hy4 Flash (220B total/12B active MoE, 1M context, text+image) launches on Fireworks serverless and matches or beats Claude Opus 5/5.5 on Epiq CorporateBench, Rogo's Big Finance Benchmark, and Sierra's tau3-Banking at over 200x lower cost per task, while ranking lower on HealthBench Professional and DeepSWE.
 - **2026-11-17** — [What MiniMax M3.1 Flash reveals about choosing and combining models](<../models/benchmarks/What MiniMax M3.1 Flash reveals about choosing and combining models.md>) · `benchmarks` · fireworks
   Fireworks benchmarks MiniMax M3.1 Flash against Claude Sonnet 5.5, GPT-6 Luna, and Gemini 3.8 Flash on DeepSWE coding tasks and web-research evals, showing retries raise DeepSWE coverage from 73% to 90% for about $0.15/task more, and a simulation routing failed legacy-code attempts from M3.1 Flash to Claude Opus 5.5 beats Opus alone on cost.
 - **2026-11-04** — [Kimi K3.1 Pro on Fireworks: More Intelligence per Dollar, Delivered Fast](<../models/releases/Kimi K3.1 Pro on Fireworks More Intelligence per Dollar, Delivered Fast.md>) · `releases` · fireworks

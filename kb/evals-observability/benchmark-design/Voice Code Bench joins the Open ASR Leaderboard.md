@@ -1,10 +1,15 @@
 ---
 title: Voice Code Bench joins the Open ASR Leaderboard
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: benchmark-design
+secondary_topics:
+- models/benchmarks
+summary: Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard,
+  scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on
+  300 workplace clips with 1,482 annotated entities like file paths and phone numbers;
+  Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart
+  on entity accuracy (87.31% vs 78.81%).
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +17,7 @@ url: https://huggingface.co/blog/voice-code-bench
 author: Yi Zhong; Eric Bezzam
 published: '2026-12-02'
 fetched: '2026-12-03T06:14:39Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 300
 content_sha256: c9fc4e90e3b8ad8678a7cfd9a6a26c3da404dac896b7655e6fc56471f1d26e76

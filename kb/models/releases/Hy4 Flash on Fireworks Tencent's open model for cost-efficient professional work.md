@@ -2,10 +2,14 @@
 title: 'Hy4 Flash on Fireworks: Tencent''s open model for cost-efficient professional
   work'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: releases
+secondary_topics:
+- infra-platform/cost
+summary: Tencent's Hy4 Flash (220B total/12B active MoE, 1M context, text+image) launches
+  on Fireworks serverless and matches or beats Claude Opus 5/5.5 on Epiq CorporateBench,
+  Rogo's Big Finance Benchmark, and Sierra's tau3-Banking at over 200x lower cost
+  per task, while ranking lower on HealthBench Professional and DeepSWE.
 triage: null
 skip_reason: null
 source: fireworks
@@ -13,7 +17,7 @@ url: https://fireworks.ai/blog/hy4-flash-on-fireworks
 author: null
 published: '2026-11-25'
 fetched: '2026-12-03T06:08:54Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 500
 content_sha256: 22f1060dd88364f227754fa9e53863e583de8a1c190701358f99b15078b4cab0

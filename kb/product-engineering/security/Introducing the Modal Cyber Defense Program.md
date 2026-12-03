@@ -1,10 +1,15 @@
 ---
 title: Introducing the Modal Cyber Defense Program
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- models/benchmarks
+summary: Modal launches a cyber-defense partner program and argues open-weight models
+  are better suited than proprietary ones for automated red-teaming because they refuse
+  far less; its internal benchmark shows Kimi K3.1 Pro finding 7 confirmed issues
+  at $13 each versus GPT-6.2 Astra refusing every request and DeepSeek V4.1 Flash
+  1017 finding zero.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +17,7 @@ url: https://modal.com/blog/introducing-cyber-defense-program
 author: Charles Frye; Harmya Bhatt; Adam Azzam
 published: '2026-12-02'
 fetched: '2026-12-03T06:08:57Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1132
 content_sha256: 0989f1aea0ee396b4dba5947bd5eacae4f83761f8c93bee5483c5d725fa996a0

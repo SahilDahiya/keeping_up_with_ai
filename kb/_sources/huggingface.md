@@ -1,7 +1,9 @@
 # huggingface
 
-187 articles.
+188 articles.
 
+- **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
+  Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard, scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on 300 workplace clips with 1,482 annotated entities like file paths and phone numbers; Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart on entity accuracy (87.31% vs 78.81%).
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<../agents/multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface
   Hugging Face walkthrough reproducing the s3 paper's information-sharing task: four agents sharing one Qwen3-0.6B policy learn to communicate via RL (TRL) on Hugging Face Jobs, raising team success from 6.6% to 82.3% over 75 steps while cutting generated tokens per attempt by 37.4%.
 - **2026-11-23** — [How to build and maintain an agentic evaluation](<../evals-observability/evaluation/How to build and maintain an agentic evaluation.md>) · `evaluation` · huggingface

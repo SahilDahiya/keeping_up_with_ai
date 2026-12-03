@@ -1,10 +1,15 @@
 ---
 title: DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: inference
+subtopic: optimization
+secondary_topics:
+- agents/harness
+summary: Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200
+  tok/s (5x standard) via custom FireAttention kernels built for the model's sparse
+  attention and speculative decoding, cutting SWE-bench Verified agent wait time from
+  14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to
+  find and ship engine optimizations.
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/ultra-fast-now-generally-available
 author: null
 published: '2026-12-02'
 fetched: '2026-12-03T06:08:48Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1431
 content_sha256: b52600887b945c22a50200c53cc8fab39c635a49ae524149176ccf6e71f63c58

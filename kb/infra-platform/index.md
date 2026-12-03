@@ -1,7 +1,9 @@
 # infra-platform
 
-98 articles.
+99 articles.
 
+- **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks
+  Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model that solves the same task when over 60% of models succeed, and 44% of its inference spend goes to tasks a far cheaper model also completed, arguing for routing by task type instead of one default model.
 - **2026-11-19** — [Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster](<gpu-clusters/Introducing Together Storage Accelerator fast, free data caching for your GPU cluster.md>) · `gpu-clusters` · together
   Together AI launched Together Storage Accelerator (TSA), a free distributed NVMe caching layer (built on its ASTRA transport) in front of S3/R2/Hugging Face Hub for GPU clusters, measuring ~20x faster warm reads (3.4 GB/s/node vs 143-169 MB/s cross-cloud), 60-80x lower latency on small files, and a single origin fetch for 200 nodes pulling the same checkpoint.
 - **2026-11-16** — [Introducing the Baseten Voice Agent Stack: own and optimize voice agents end-to-end](<deployment/Introducing the Baseten Voice Agent Stack own and optimize voice agents end-to-end.md>) · `deployment` · baseten
@@ -201,6 +203,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-11-25** — [Hy4 Flash on Fireworks: Tencent's open model for cost-efficient professional work](<../models/releases/Hy4 Flash on Fireworks Tencent's open model for cost-efficient professional work.md>) · `releases` · fireworks
+  Tencent's Hy4 Flash (220B total/12B active MoE, 1M context, text+image) launches on Fireworks serverless and matches or beats Claude Opus 5/5.5 on Epiq CorporateBench, Rogo's Big Finance Benchmark, and Sierra's tau3-Banking at over 200x lower cost per task, while ranking lower on HealthBench Professional and DeepSWE.
 - **2026-11-25** — [Least-privilege access for inference workloads](<../product-engineering/security/Least-privilege access for inference workloads.md>) · `security` · baseten
   Explains how Baseten applies least-privilege access to inference workloads: OIDC short-lived tokens replace permanent cloud keys, sealed read-only BDN volumes remove the need for replicas to access the weights bucket directly, and egress restrictions limit outbound connections to only the hosts a model actually calls.
 - **2026-11-24** — [Deploy private Hugging Face models without sharing your access token](<../product-engineering/security/Deploy private Hugging Face models without sharing your access token.md>) · `security` · baseten

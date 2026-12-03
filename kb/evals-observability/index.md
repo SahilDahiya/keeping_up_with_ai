@@ -1,7 +1,9 @@
 # evals-observability
 
-166 articles.
+167 articles.
 
+- **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
+  Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard, scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on 300 workplace clips with 1,482 annotated entities like file paths and phone numbers; Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart on entity accuracy (87.31% vs 78.81%).
 - **2026-11-25** — [Introducing Hurdle: Run agent evals on your API, skills, and docs](<evaluation/Introducing Hurdle Run agent evals on your API, skills, and docs.md>) · `evaluation` · together
   Introduces Hurdle, Together's open-source npm library for evaluating how well coding agents (Claude Code, Codex) use a platform's API/SDK/docs, combining code-check assertions, action-blocking guards, and LLM-judge rubrics, and running agents in isolated sandboxes where a proxy swaps in real API keys so agents never see them directly.
 - **2026-11-24** — [Production monitoring with Codex](<monitoring/Production monitoring with Codex.md>) · `monitoring` · openai-devs

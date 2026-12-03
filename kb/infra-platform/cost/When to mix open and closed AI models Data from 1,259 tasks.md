@@ -1,10 +1,15 @@
 ---
 title: 'When to mix open and closed AI models: Data from 1,259 tasks'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: cost
+secondary_topics:
+- inference/optimization
+summary: 'Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence
+  Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model
+  that solves the same task when over 60% of models succeed, and 44% of its inference
+  spend goes to tasks a far cheaper model also completed, arguing for routing by task
+  type instead of one default model.'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/hidden-cost-of-one-default-ai-model
 author: null
 published: '2026-11-30'
 fetched: '2026-12-03T06:08:50Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2854
 content_sha256: 9f1251cef199c22abdec5aa5a660e75f2d4236ba6e887660bea9d571553c48e4
