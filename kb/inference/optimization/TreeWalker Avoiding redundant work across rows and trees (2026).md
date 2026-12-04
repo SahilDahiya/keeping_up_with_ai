@@ -1,10 +1,13 @@
 ---
 title: 'TreeWalker: Avoiding redundant work across rows and trees (2026)'
 kind: blog
-topic: null
-subtopic: null
+topic: inference
+subtopic: optimization
 secondary_topics: []
-summary: null
+summary: Shopify built TreeWalker, a Rust inference engine for GBDT tree ensembles
+  (LightGBM/XGBoost-style) that shares matching decisions on fixed features and reuses
+  repeated branch tests across rows and trees, scoring its delivery-date prediction
+  model 3.96x faster than its prior evaluator with identical trees and results.
 triage: null
 skip_reason: null
 source: shopify
@@ -12,7 +15,7 @@ url: https://shopify.engineering/treewalker
 author: Richard Newman
 published: '2026-12-02'
 fetched: '2026-12-04T06:13:16Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2244
 content_sha256: 719aadc4c0468961717b05af1a8215f74fdf60e3145e60a30546c0a5483a9b7a

@@ -1,7 +1,11 @@
 # shopify
 
-26 articles.
+28 articles.
 
+- **2026-12-02** — [TreeWalker: Avoiding redundant work across rows and trees (2026)](<../inference/optimization/TreeWalker Avoiding redundant work across rows and trees (2026).md>) · `optimization` · shopify
+  Shopify built TreeWalker, a Rust inference engine for GBDT tree ensembles (LightGBM/XGBoost-style) that shares matching decisions on fixed features and reuses repeated branch tests across rows and trees, scoring its delivery-date prediction model 3.96x faster than its prior evaluator with identical trees and results.
+- **2026-12-01** — [Shipping WebMCP tools for storefronts and Checkout (2026)](<../agents/tool-use/Shipping WebMCP tools for storefronts and Checkout (2026).md>) · `tool-use` · shopify
+  Shopify shipped WebMCP tools to storefronts and Checkout so agents call structured, schema-described page tools instead of driving browser automation; in Shopify's checkout benchmark WebMCP was 2.7x faster, 58% cheaper, and more reliable (60/60 vs 56/60) than browser automation, and the piece details moving from naive server-side MCP translation to Standard Actions for client/server state sync and adopting UCP schemas.
 - **2026-11-18** — [Building secure mobile apps in the agentic era (2026)](<../product-engineering/security/Building secure mobile apps in the agentic era (2026).md>) · `security` · shopify
   Shopify built an agentic mobile-app security review system -- one OWASP MASVS/MASTG-based skill per attack surface (deep links, WebViews, stored data, dependencies), each item reviewed individually with only its own code -- that runs daily to catch vulnerabilities as code throughput rose 11x (434k LOC/week) after moving to agent-written mobile code.
 - **2026-11-12** — [Cyber Chaos Monkey: Staying ahead of security threats with AI agents (2026)](<../product-engineering/security/Cyber Chaos Monkey Staying ahead of security threats with AI agents (2026).md>) · `security` · shopify

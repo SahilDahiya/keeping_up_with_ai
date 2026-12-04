@@ -1,7 +1,9 @@
 # cresta
 
-82 articles.
+83 articles.
 
+- **2026-12-03** — [Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way](<../agents/harness/Self-Improving Conductor Teaching AI Agents to Fix Themselves, the Right Way.md>) · `harness` · cresta
+  Cresta and Columbia University's Structured Workflow Optimization (SWO) gives a meta-agent structured failure diagnosis (action/state/trajectory), a choice among four editable surfaces (scaffold, prompts, tool interfaces, custom code), and cross-iteration memory; on τ-bench and VitaBench with GPT-5.4 Nano/Kimi K2.6 as agents and Claude Opus 4.6 as optimizer, SWO beats unstructured self-improvement on Pass^1/Pass^3 while using 17-27% fewer optimization tokens.
 - **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
   Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
 - **2026-11-19** — [Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck](<../evals-observability/evaluation/Test and Evaluate Voice AI Agents Under Realistic Call Conditions with Soundcheck.md>) · `evaluation` · cresta

@@ -1,9 +1,15 @@
 # agents
 
-161 articles.
+164 articles.
 
+- **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra
+  Sierra describes the architecture behind Pinecone, the single company-wide agent used weekly by 95%+ of employees: one general agent instead of per-task agents, a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes and reaching internal systems through an MCP Gateway, an event-stream model for proactive 'Teammates', and a three-layer permissions model (role-based, resource-level, and context-aware) needed because company context lives far beyond files.
+- **2026-12-03** — [Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way](<harness/Self-Improving Conductor Teaching AI Agents to Fix Themselves, the Right Way.md>) · `harness` · cresta
+  Cresta and Columbia University's Structured Workflow Optimization (SWO) gives a meta-agent structured failure diagnosis (action/state/trajectory), a choice among four editable surfaces (scaffold, prompts, tool interfaces, custom code), and cross-iteration memory; on τ-bench and VitaBench with GPT-5.4 Nano/Kimi K2.6 as agents and Claude Opus 4.6 as optimizer, SWO beats unstructured self-improvement on Pass^1/Pass^3 while using 17-27% fewer optimization tokens.
 - **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
   Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
+- **2026-12-01** — [Shipping WebMCP tools for storefronts and Checkout (2026)](<tool-use/Shipping WebMCP tools for storefronts and Checkout (2026).md>) · `tool-use` · shopify
+  Shopify shipped WebMCP tools to storefronts and Checkout so agents call structured, schema-described page tools instead of driving browser automation; in Shopify's checkout benchmark WebMCP was 2.7x faster, 58% cheaper, and more reliable (60/60 vs 56/60) than browser automation, and the piece details moving from naive server-side MCP translation to Standard Actions for client/server state sync and adopting UCP schemas.
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface
   Hugging Face walkthrough reproducing the s3 paper's information-sharing task: four agents sharing one Qwen3-0.6B policy learn to communicate via RL (TRL) on Hugging Face Jobs, raising team success from 6.6% to 82.3% over 75 steps while cutting generated tokens per attempt by 37.4%.
 - **2026-11-25** — [Pax: the Pydantic AI coding agent for your terminal](<harness/Pax the Pydantic AI coding agent for your terminal.md>) · `harness` · pydantic
@@ -327,6 +333,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
+  Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<../inference/optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
   Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
 - **2026-11-25** — [Introducing Hurdle: Run agent evals on your API, skills, and docs](<../evals-observability/evaluation/Introducing Hurdle Run agent evals on your API, skills, and docs.md>) · `evaluation` · together

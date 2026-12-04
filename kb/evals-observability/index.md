@@ -339,6 +339,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-03** — [Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way](<../agents/harness/Self-Improving Conductor Teaching AI Agents to Fix Themselves, the Right Way.md>) · `harness` · cresta
+  Cresta and Columbia University's Structured Workflow Optimization (SWO) gives a meta-agent structured failure diagnosis (action/state/trajectory), a choice among four editable surfaces (scaffold, prompts, tool interfaces, custom code), and cross-iteration memory; on τ-bench and VitaBench with GPT-5.4 Nano/Kimi K2.6 as agents and Claude Opus 4.6 as optimizer, SWO beats unstructured self-improvement on Pass^1/Pass^3 while using 17-27% fewer optimization tokens.
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<../agents/multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface
   Hugging Face walkthrough reproducing the s3 paper's information-sharing task: four agents sharing one Qwen3-0.6B policy learn to communicate via RL (TRL) on Hugging Face Jobs, raising team success from 6.6% to 82.3% over 75 steps while cutting generated tokens per attempt by 37.4%.
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<../models/fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together

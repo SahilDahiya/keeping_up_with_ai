@@ -1,9 +1,11 @@
 # inference
 
-279 articles.
+280 articles.
 
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
   Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
+- **2026-12-02** — [TreeWalker: Avoiding redundant work across rows and trees (2026)](<optimization/TreeWalker Avoiding redundant work across rows and trees (2026).md>) · `optimization` · shopify
+  Shopify built TreeWalker, a Rust inference engine for GBDT tree ensembles (LightGBM/XGBoost-style) that shares matching decisions on fixed features and reuses repeated branch tests across rows and trees, scoring its delivery-date prediction model 3.96x faster than its prior evaluator with identical trees and results.
 - **2026-11-16** — [Last year we built megakernels. This year we deleted them: The road to Together Compiler](<kernels/Last year we built megakernels. This year we deleted them The road to Together Compiler.md>) · `kernels` · together
   Together AI shows Torch Inductor's heuristics misfire badly (a weight-freezing flag gives +10-26% throughput at large batch but a 49% slowdown at batch 1) and that with just CUDA Graphs and Programmatic Dependent Launch on default Inductor kernels they recover 96-98% of hand-written megakernel performance on Llama 1B/H100, then beat the megakernel by up to 1.7x (1100+ TPS) with multi-kernels, motivating their new Together Compiler.
 - **2026-11-16** — [Hugging Face and OpenRouter join forces to make open-weight models easy to run](<optimization/Hugging Face and OpenRouter join forces to make open-weight models easy to run.md>) · `optimization` · huggingface

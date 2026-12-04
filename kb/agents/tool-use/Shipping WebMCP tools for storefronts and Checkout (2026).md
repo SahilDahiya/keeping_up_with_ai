@@ -1,10 +1,16 @@
 ---
 title: Shipping WebMCP tools for storefronts and Checkout (2026)
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: tool-use
+secondary_topics:
+- product-engineering/architecture
+summary: Shopify shipped WebMCP tools to storefronts and Checkout so agents call structured,
+  schema-described page tools instead of driving browser automation; in Shopify's
+  checkout benchmark WebMCP was 2.7x faster, 58% cheaper, and more reliable (60/60
+  vs 56/60) than browser automation, and the piece details moving from naive server-side
+  MCP translation to Standard Actions for client/server state sync and adopting UCP
+  schemas.
 triage: null
 skip_reason: null
 source: shopify
@@ -12,7 +18,7 @@ url: https://shopify.engineering/webmcp
 author: Yoav Weiss
 published: '2026-12-01'
 fetched: '2026-12-04T06:13:19Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2534
 content_sha256: 670a43f4c8a2dda58673d34dd45829eb75a0702935bfb9acccb27b69f7fbd9e8

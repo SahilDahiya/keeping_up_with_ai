@@ -255,8 +255,12 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<../agents/harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra
+  Sierra describes the architecture behind Pinecone, the single company-wide agent used weekly by 95%+ of employees: one general agent instead of per-task agents, a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes and reaching internal systems through an MCP Gateway, an event-stream model for proactive 'Teammates', and a three-layer permissions model (role-based, resource-level, and context-aware) needed because company context lives far beyond files.
 - **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta
   Cresta describes the architecture behind Deputy Agent, a long-running back-office agent that pauses and resumes across async, multi-day workflows triggered by conversations, human agents, or system events. It covers human-in-the-loop approval design, splitting work between deterministic code and LLM reasoning, and building workflows via Cresta's internal Conductor tool from discovery notes, SOPs, and system inventories.
+- **2026-12-01** — [Shipping WebMCP tools for storefronts and Checkout (2026)](<../agents/tool-use/Shipping WebMCP tools for storefronts and Checkout (2026).md>) · `tool-use` · shopify
+  Shopify shipped WebMCP tools to storefronts and Checkout so agents call structured, schema-described page tools instead of driving browser automation; in Shopify's checkout benchmark WebMCP was 2.7x faster, 58% cheaper, and more reliable (60/60 vs 56/60) than browser automation, and the piece details moving from naive server-side MCP translation to Standard Actions for client/server state sync and adopting UCP schemas.
 - **2026-11-11** — [Shopify’s generative discovery model (2026)](<../rag-retrieval/search/Shopify’s generative discovery model (2026).md>) · `search` · shopify
   Describes Shopify's shared generative model, jointly trained on search and recommendation data over a catalog of billions of products, using semantic-ID tokenization of product embeddings; reports production gains of +7.95% orders and +9.85% CVR on the Shop home feed, plus a 2.1-2.7 point OneDCG@10 improvement in search.
 - **2026-11-04** — [Introducing Baseten Grid](<../inference/optimization/Introducing Baseten Grid.md>) · `optimization` · baseten

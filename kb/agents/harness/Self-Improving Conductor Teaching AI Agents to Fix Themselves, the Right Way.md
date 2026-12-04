@@ -2,10 +2,17 @@
 title: 'Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right
   Way'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- evals-observability/evaluation
+- evals-observability/testing
+summary: Cresta and Columbia University's Structured Workflow Optimization (SWO) gives
+  a meta-agent structured failure diagnosis (action/state/trajectory), a choice among
+  four editable surfaces (scaffold, prompts, tool interfaces, custom code), and cross-iteration
+  memory; on τ-bench and VitaBench with GPT-5.4 Nano/Kimi K2.6 as agents and Claude
+  Opus 4.6 as optimizer, SWO beats unstructured self-improvement on Pass^1/Pass^3
+  while using 17-27% fewer optimization tokens.
 triage: null
 skip_reason: null
 source: cresta
@@ -13,7 +20,7 @@ url: https://cresta.com/blog/self-improving-conductor
 author: Renjie Li
 published: '2026-12-03'
 fetched: '2026-12-04T06:07:14Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1613
 content_sha256: 4f1c75a9f037e5663083e0517943013fa2cee39714ce13c653ea50ce4dc3d124

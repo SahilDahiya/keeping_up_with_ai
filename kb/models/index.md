@@ -1,7 +1,9 @@
 # models
 
-355 articles.
+356 articles.
 
+- **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
+  Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together
   Walks through distilling Kimi-K3.1-Pro's Lao translation ability into Qwen3.8-27B via a LoRA adapter trained on ~3,800 teacher translations, raising Lao chrF++ from 5.5 to 44.3 (93% of the teacher) for $260, and shows that mixing in ~1,000 Thai examples was needed to stop the fix from catastrophically overwriting the model's existing Thai translation skill.
 - **2026-11-25** — [Hy4 Flash on Fireworks: Tencent's open model for cost-efficient professional work](<releases/Hy4 Flash on Fireworks Tencent's open model for cost-efficient professional work.md>) · `releases` · fireworks

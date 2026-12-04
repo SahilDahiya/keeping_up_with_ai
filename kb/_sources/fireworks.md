@@ -1,7 +1,9 @@
 # fireworks
 
-201 articles.
+202 articles.
 
+- **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
+  Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<../inference/optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
   Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
 - **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<../infra-platform/cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks

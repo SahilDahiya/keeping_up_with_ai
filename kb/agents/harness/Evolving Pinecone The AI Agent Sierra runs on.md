@@ -1,10 +1,17 @@
 ---
 title: 'Evolving Pinecone: The AI Agent Sierra runs on'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- product-engineering/case-studies
+- product-engineering/security
+summary: 'Sierra describes the architecture behind Pinecone, the single company-wide
+  agent used weekly by 95%+ of employees: one general agent instead of per-task agents,
+  a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes
+  and reaching internal systems through an MCP Gateway, an event-stream model for
+  proactive ''Teammates'', and a three-layer permissions model (role-based, resource-level,
+  and context-aware) needed because company context lives far beyond files.'
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +19,7 @@ url: https://sierra.ai/blog/evolving-pinecone-the-ai-agent-sierra-runs-on
 author: Allen Chen
 published: '2026-12-03'
 fetched: '2026-12-04T06:06:44Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1211
 content_sha256: 2e94fe674c24aea4e55efc8c2ceba27656a5e68c8eede4f0deaba7d92f5986a3
