@@ -1,7 +1,9 @@
 # product-engineering
 
-125 articles.
+126 articles.
 
+- **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
+  Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-12-02** — [Introducing the Modal Cyber Defense Program](<security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal
   Modal launches a cyber-defense partner program and argues open-weight models are better suited than proprietary ones for automated red-teaming because they refuse far less; its internal benchmark shows Kimi K3.1 Pro finding 7 confirmed issues at $13 each versus GPT-6.2 Astra refusing every request and DeepSeek V4.1 Flash 1017 finding zero.
 - **2026-11-25** — [Least-privilege access for inference workloads](<security/Least-privilege access for inference workloads.md>) · `security` · baseten

@@ -565,6 +565,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
+  Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<../infra-platform/cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks
   Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model that solves the same task when over 60% of models succeed, and 44% of its inference spend goes to tasks a far cheaper model also completed, arguing for routing by task type instead of one default model.
 - **2026-11-20** — [Qwen3 TTS is now available on Together AI](<../models/releases/Qwen3 TTS is now available on Together AI.md>) · `releases` · together

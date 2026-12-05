@@ -2,10 +2,17 @@
 title: How Kepler built a model factory on Modal to read every number in a firm's
   documents
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- inference/optimization
+- infra-platform/gpu-clusters
+summary: Kepler replaced frontier-LLM document extraction with in-house specialist
+  models (OCR, entity resolution, financial-taxonomy classification) trained and served
+  on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while
+  reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack
+  as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an
+  L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 triage: null
 skip_reason: null
 source: modal
@@ -13,7 +20,7 @@ url: https://modal.com/blog/kepler-case-study
 author: null
 published: '2026-12-03'
 fetched: '2026-12-05T06:06:04Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1305
 content_sha256: 975425d0aac53695b2914665b07b6717e0cfe2f80cbd5c31d3b998fd07ad6c05
