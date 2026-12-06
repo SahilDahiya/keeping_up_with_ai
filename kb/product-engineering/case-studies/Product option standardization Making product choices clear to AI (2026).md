@@ -1,10 +1,19 @@
 ---
 title: 'Product option standardization: Making product choices clear to AI (2026)'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- evals-observability/llm-as-judge
+- rag-retrieval/embeddings
+summary: 'Shopify describes a two-stage Build/Apply LLM pipeline that standardizes
+  product options (e.g. ''Colour: Black'' vs ''Style: Black/M'') across 100M+ product
+  groups and 200M+ merchant option name/value combinations in Shopify Catalog, using
+  embedding retrieval to find candidate attribute matches, teacher-student distillation
+  for an Option Mining component that recovers missing choices from listing text,
+  and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate
+  taxonomy and option quality; the system expanded Shopify''s taxonomy 2.5x in attributes
+  and 3.6x in values.'
 triage: null
 skip_reason: null
 source: shopify
@@ -12,7 +21,7 @@ url: https://shopify.engineering/option-standardization
 author: Andrei Danilchenko
 published: '2026-12-04'
 fetched: '2026-12-06T06:11:51Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3155
 content_sha256: 8208f5967e831f00ec644a2b2de8af7cc568afc79d1bed77c0b505e282963414

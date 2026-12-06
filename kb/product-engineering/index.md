@@ -1,7 +1,9 @@
 # product-engineering
 
-126 articles.
+127 articles.
 
+- **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
+  Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
   Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-12-02** — [Introducing the Modal Cyber Defense Program](<security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal

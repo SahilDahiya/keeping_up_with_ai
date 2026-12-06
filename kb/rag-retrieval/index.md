@@ -105,6 +105,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<../product-engineering/case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
+  Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
 - **2026-10-20** — [Cross-store product clustering across millions of stores (2026)](<../product-engineering/architecture/Cross-store product clustering across millions of stores (2026).md>) · `architecture` · shopify
   Shopify describes the architecture behind cross-store product clustering in its Catalog API: embedding-based ANN retrieval narrows billions of listings to candidate pairs, three LLM-judge pair scorers (L1/L2/L3) of increasing cost label matches, and a graph-based UPI builder evaluates proposed cluster merges rather than relying on simple connected components, since pairwise match judgments are non-transitive.
 - **2026-09-03** — [Give Your Coding Agents a Memory You Own](<../agents/memory-context/Give Your Coding Agents a Memory You Own.md>) · `memory-context` · huggingface

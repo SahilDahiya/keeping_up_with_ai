@@ -1,7 +1,9 @@
 # shopify
 
-28 articles.
+29 articles.
 
+- **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<../product-engineering/case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
+  Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
 - **2026-12-02** — [TreeWalker: Avoiding redundant work across rows and trees (2026)](<../inference/optimization/TreeWalker Avoiding redundant work across rows and trees (2026).md>) · `optimization` · shopify
   Shopify built TreeWalker, a Rust inference engine for GBDT tree ensembles (LightGBM/XGBoost-style) that shares matching decisions on fixed features and reuses repeated branch tests across rows and trees, scoring its delivery-date prediction model 3.96x faster than its prior evaluator with identical trees and results.
 - **2026-12-01** — [Shipping WebMCP tools for storefronts and Checkout (2026)](<../agents/tool-use/Shipping WebMCP tools for storefronts and Checkout (2026).md>) · `tool-use` · shopify
