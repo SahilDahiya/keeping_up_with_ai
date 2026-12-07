@@ -1,10 +1,15 @@
 ---
 title: Natural multilingual conversations
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- evals-observability/llm-as-judge
+summary: Sierra's voice agents detect mid-call language switches by running caller
+  speech through several language-specific models in parallel (e.g. for Cantonese,
+  Tagalog) and using a separate judge model to pick the most accurate result and recommend
+  the reply language; the judge weighs multiple prior turns rather than single utterances
+  so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +17,7 @@ url: https://sierra.ai/blog/natural-multilingual-conversations
 author: Audrey Adeline; Austin Woon
 published: '2026-12-06'
 fetched: '2026-12-07T06:09:37Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 532
 content_sha256: ce66c6ffd047813fa9717b91b6fae1a4704392374ff1b6c80990199871437de1

@@ -1,7 +1,9 @@
 # product-engineering
 
-127 articles.
+128 articles.
 
+- **2026-12-06** — [Natural multilingual conversations](<case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
+  Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
   Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal

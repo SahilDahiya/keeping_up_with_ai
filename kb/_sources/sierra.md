@@ -1,7 +1,9 @@
 # sierra
 
-53 articles.
+54 articles.
 
+- **2026-12-06** — [Natural multilingual conversations](<../product-engineering/case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
+  Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<../agents/harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra
   Sierra describes the architecture behind Pinecone, the single company-wide agent used weekly by 95%+ of employees: one general agent instead of per-task agents, a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes and reaching internal systems through an MCP Gateway, an event-stream model for proactive 'Teammates', and a three-layer permissions model (role-based, resource-level, and context-aware) needed because company context lives far beyond files.
 - **2026-10-22** — [𝜏-Entity: Can voice agents get the details right?](<../evals-observability/benchmark-design/𝜏-Entity Can voice agents get the details right.md>) · `benchmark-design` · sierra
