@@ -15,6 +15,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-04** — [The Customer Is Always Right. The Customer is Also Increasingly AI.](<../product-engineering/case-studies/The Customer Is Always Right. The Customer is Also Increasingly AI.md>) · `case-studies` · cresta
+  Cresta analyzed 5.7M customer service calls/chats with its Sentry detector and an LLM-judge ensemble (5 independent passes, majority vote) to measure personal AI agents (e.g. Meta's Muse) contacting businesses, finding traffic from them spiked 80x and quantifying linguistic 'human texture' signals like disfluency (13% AI vs 48% human) that distinguish AI callers from humans.
 - **2026-11-16** — [Hugging Face and OpenRouter join forces to make open-weight models easy to run](<../inference/optimization/Hugging Face and OpenRouter join forces to make open-weight models easy to run.md>) · `optimization` · huggingface
   Hugging Face moves Inference Providers' routing to OpenRouter, which now picks a provider per request on live price/speed/reliability (cutting capacity errors 46%, improving time-to-first-token 16.9%) with cache-aware routing via an X-HF-Session-Id header and :fastest/:cheapest policy suffixes; open-weight models' share of OpenRouter tokens rose from 26.8% to 71.7% over the past year.
 - **2026-06-18** — [Cresta Unveils 3 Products to Strengthen Its AI Platform](<../evals-observability/evaluation/Cresta Unveils 3 Products to Strengthen Its AI Platform.md>) · `evaluation` · cresta

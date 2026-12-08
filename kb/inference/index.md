@@ -565,6 +565,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<../models/releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
+  Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
   Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<../infra-platform/cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks

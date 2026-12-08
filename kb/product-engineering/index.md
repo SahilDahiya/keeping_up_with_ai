@@ -1,11 +1,13 @@
 # product-engineering
 
-128 articles.
+129 articles.
 
 - **2026-12-06** — [Natural multilingual conversations](<case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
   Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
   Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
+- **2026-12-04** — [The Customer Is Always Right. The Customer is Also Increasingly AI.](<case-studies/The Customer Is Always Right. The Customer is Also Increasingly AI.md>) · `case-studies` · cresta
+  Cresta analyzed 5.7M customer service calls/chats with its Sentry detector and an LLM-judge ensemble (5 independent passes, majority vote) to measure personal AI agents (e.g. Meta's Muse) contacting businesses, finding traffic from them spiked 80x and quantifying linguistic 'human texture' signals like disfluency (13% AI vs 48% human) that distinguish AI callers from humans.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
   Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-12-02** — [Introducing the Modal Cyber Defense Program](<security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal
@@ -261,6 +263,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<../evals-observability/monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
+  Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<../agents/harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra
   Sierra describes the architecture behind Pinecone, the single company-wide agent used weekly by 95%+ of employees: one general agent instead of per-task agents, a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes and reaching internal systems through an MCP Gateway, an event-stream model for proactive 'Teammates', and a three-layer permissions model (role-based, resource-level, and context-aware) needed because company context lives far beyond files.
 - **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta

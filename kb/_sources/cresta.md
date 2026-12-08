@@ -1,7 +1,9 @@
 # cresta
 
-83 articles.
+84 articles.
 
+- **2026-12-04** — [The Customer Is Always Right. The Customer is Also Increasingly AI.](<../product-engineering/case-studies/The Customer Is Always Right. The Customer is Also Increasingly AI.md>) · `case-studies` · cresta
+  Cresta analyzed 5.7M customer service calls/chats with its Sentry detector and an LLM-judge ensemble (5 independent passes, majority vote) to measure personal AI agents (e.g. Meta's Muse) contacting businesses, finding traffic from them spiked 80x and quantifying linguistic 'human texture' signals like disfluency (13% AI vs 48% human) that distinguish AI callers from humans.
 - **2026-12-03** — [Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way](<../agents/harness/Self-Improving Conductor Teaching AI Agents to Fix Themselves, the Right Way.md>) · `harness` · cresta
   Cresta and Columbia University's Structured Workflow Optimization (SWO) gives a meta-agent structured failure diagnosis (action/state/trajectory), a choice among four editable surfaces (scaffold, prompts, tool interfaces, custom code), and cross-iteration memory; on τ-bench and VitaBench with GPT-5.4 Nano/Kimi K2.6 as agents and Claude Opus 4.6 as optimizer, SWO beats unstructured self-improvement on Pass^1/Pass^3 while using 17-27% fewer optimization tokens.
 - **2026-12-01** — [How We Built Deputy Agent: Cresta's Long-Running AI Agent for CX Operations](<../agents/harness/How We Built Deputy Agent Cresta's Long-Running AI Agent for CX Operations.md>) · `harness` · cresta

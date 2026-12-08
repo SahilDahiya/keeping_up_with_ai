@@ -1,10 +1,15 @@
 ---
 title: Harness Adapters for All, Now!
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- models/fine-tuning
+- models/reinforcement-learning
+summary: Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi,
+  Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini
+  using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from
+  56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +17,7 @@ url: https://huggingface.co/blog/harness-adapters-for-all
 author: Ben Burtenshaw; Younes B; Nathan Habib; Lysandre
 published: '2026-12-07'
 fetched: '2026-12-08T06:13:02Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 5463
 content_sha256: 5f448232c12bee50e5417c8aca25c01c7d78b74df60a38598f307c3b07618e14

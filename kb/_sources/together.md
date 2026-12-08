@@ -1,7 +1,9 @@
 # together
 
-110 articles.
+111 articles.
 
+- **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<../models/releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
+  Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<../models/fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together
   Walks through distilling Kimi-K3.1-Pro's Lao translation ability into Qwen3.8-27B via a LoRA adapter trained on ~3,800 teacher translations, raising Lao chrF++ from 5.5 to 44.3 (93% of the teacher) for $260, and shows that mixing in ~1,000 Thai examples was needed to stop the fix from catastrophically overwriting the model's existing Thai translation skill.
 - **2026-11-25** — [Introducing Hurdle: Run agent evals on your API, skills, and docs](<../evals-observability/evaluation/Introducing Hurdle Run agent evals on your API, skills, and docs.md>) · `evaluation` · together

@@ -1,10 +1,14 @@
 ---
 title: Run Kimi K3.1 Pro with inline safety monitoring
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: monitoring
+secondary_topics:
+- product-engineering/security
+summary: 'Baseten deployed Goodfire''s activation-probe safety monitors for Kimi K3.1
+  Pro: 10 probes screen model activations during inference and escalate flagged cases
+  to a judge model, cutting FAR.AI''s universal jailbreaks from 138/1500 to 0 and
+  flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +16,7 @@ url: https://www.baseten.co/blog/run-kimi-k31-pro-with-inline-safety-monitoring/
 author: Sai Maddali
 published: '2026-12-07'
 fetched: '2026-12-08T06:07:11Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 598
 content_sha256: e5e1f205ae37d3a5a5bf9d9d4c00efe47ac7eeaa4f700f7af86a4d256a9621ec

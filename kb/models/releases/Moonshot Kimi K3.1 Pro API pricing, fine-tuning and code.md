@@ -1,10 +1,15 @@
 ---
 title: 'Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: releases
+secondary_topics:
+- inference/serving
+summary: Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active,
+  1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens),
+  measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output
+  calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2%
+  vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 triage: null
 skip_reason: null
 source: together
@@ -12,7 +17,7 @@ url: https://www.together.ai/blog/kimi-k3-1-pro-api
 author: Sonny Khan
 published: '2026-12-07'
 fetched: '2026-12-08T06:07:20Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3404
 content_sha256: 0ff592fc4c59bcac4553a6a36de362b80cff5e737765fd085499420bcb313fae

@@ -1,7 +1,9 @@
 # huggingface
 
-188 articles.
+189 articles.
 
+- **2026-12-07** — [Harness Adapters for All, Now!](<../agents/harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
+  Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
   Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard, scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on 300 workplace clips with 1,482 annotated entities like file paths and phone numbers; Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart on entity accuracy (87.31% vs 78.81%).
 - **2026-11-26** — [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](<../agents/multi-agent/Swarms, Flocks, Gangs How to build, train, and evaluate multi-agent systems.md>) · `multi-agent` · huggingface

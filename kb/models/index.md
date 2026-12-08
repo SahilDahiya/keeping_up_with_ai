@@ -1,7 +1,9 @@
 # models
 
-356 articles.
+357 articles.
 
+- **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
+  Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
   Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together
@@ -717,6 +719,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-07** — [Harness Adapters for All, Now!](<../agents/harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
+  Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
   Besimple's Voice Code Bench, now on Hugging Face's Open ASR Leaderboard, scores 'Critical Token Entity Match' (via a Qwen3.8-27B judge) alongside WER on 300 workplace clips with 1,482 annotated entities like file paths and phone numbers; Whisper large-v3 and Parakeet TDT 0.6B v3 land near 10% WER but 8.5 points apart on entity accuracy (87.31% vs 78.81%).
 - **2026-12-02** — [Introducing the Modal Cyber Defense Program](<../product-engineering/security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal

@@ -1,7 +1,9 @@
 # agents
 
-164 articles.
+165 articles.
 
+- **2026-12-07** — [Harness Adapters for All, Now!](<harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
+  Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra
   Sierra describes the architecture behind Pinecone, the single company-wide agent used weekly by 95%+ of employees: one general agent instead of per-task agents, a runtime decoupled from its interfaces (Slack/mobile/docs) running in Agency sandboxes and reaching internal systems through an MCP Gateway, an event-stream model for proactive 'Teammates', and a three-layer permissions model (role-based, resource-level, and context-aware) needed because company context lives far beyond files.
 - **2026-12-03** — [Self-Improving Conductor: Teaching AI Agents to Fix Themselves, the Right Way](<harness/Self-Improving Conductor Teaching AI Agents to Fix Themselves, the Right Way.md>) · `harness` · cresta

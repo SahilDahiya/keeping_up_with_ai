@@ -1,10 +1,16 @@
 ---
 title: The Customer Is Always Right. The Customer is Also Increasingly AI.
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- evals-observability/llm-as-judge
+- industry/trends
+summary: Cresta analyzed 5.7M customer service calls/chats with its Sentry detector
+  and an LLM-judge ensemble (5 independent passes, majority vote) to measure personal
+  AI agents (e.g. Meta's Muse) contacting businesses, finding traffic from them spiked
+  80x and quantifying linguistic 'human texture' signals like disfluency (13% AI vs
+  48% human) that distinguish AI callers from humans.
 triage: null
 skip_reason: null
 source: cresta
@@ -12,7 +18,7 @@ url: https://cresta.com/blog/the-customer-is-always-right-the-customer-is-also-i
 author: Ping Wu
 published: '2026-12-04'
 fetched: '2026-12-08T06:07:05Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2570
 content_sha256: d84192219ae2b5a34e290ce7a4ce8939515d0d2f0feb88a3bb8655a286638012

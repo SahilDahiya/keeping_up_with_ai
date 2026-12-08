@@ -1,7 +1,9 @@
 # baseten
 
-414 articles.
+415 articles.
 
+- **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<../evals-observability/monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
+  Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-11-25** — [Least-privilege access for inference workloads](<../product-engineering/security/Least-privilege access for inference workloads.md>) · `security` · baseten
   Explains how Baseten applies least-privilege access to inference workloads: OIDC short-lived tokens replace permanent cloud keys, sealed read-only BDN volumes remove the need for replicas to access the weights bucket directly, and egress restrictions limit outbound connections to only the hosts a model actually calls.
 - **2026-11-24** — [The platform for inference, training, and execution](<../models/fine-tuning/The platform for inference, training, and execution (baseten, 2026).md>) · `fine-tuning` · baseten
