@@ -1,7 +1,9 @@
 # product-engineering
 
-129 articles.
+130 articles.
 
+- **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
+  Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-06** — [Natural multilingual conversations](<case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
   Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
@@ -263,6 +265,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
+  Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<../evals-observability/monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
   Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<../agents/harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra

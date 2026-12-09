@@ -1,7 +1,9 @@
 # models
 
-357 articles.
+358 articles.
 
+- **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks
+  Fireworks distills two skill files (a concise 'Caveman' style and PEP 8 Python style) into model weights by generating data via rejection sampling against GLM-5.3-Flash and running SFT on Inkling 2 Small and GLM-5.3-Flash, matching skill-prompted quality while cutting estimated serving cost by 51% (Caveman) and 42% (PEP 8) once the skill text is dropped from the prompt.
 - **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
   Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
@@ -719,6 +721,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
+  Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-12-07** — [Harness Adapters for All, Now!](<../agents/harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
   Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface

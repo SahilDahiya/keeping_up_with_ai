@@ -1,10 +1,14 @@
 ---
 title: Reprogramming kernels for Rubin
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: inference
+subtopic: kernels
+secondary_topics:
+- infra-platform/gpu-clusters
+summary: 'Modal''s kernel engineers build a roofline model for NVIDIA''s Rubin GPUs
+  (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth,
+  similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served
+  Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.'
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +16,7 @@ url: https://modal.com/blog/reprogramming-rubin
 author: Arya Tschand; Will Hu; Charles Frye
 published: '2026-12-08'
 fetched: '2026-12-09T06:08:42Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3964
 content_sha256: 65b76dc5923cb58477162ca611b2ad5f4c0a8c2c64829ffa3c87080b6a533346

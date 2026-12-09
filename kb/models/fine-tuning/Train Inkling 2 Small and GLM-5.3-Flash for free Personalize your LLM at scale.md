@@ -2,10 +2,16 @@
 title: 'Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at
   scale'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: fine-tuning
+secondary_topics:
+- prompt-engineering/context-engineering
+- inference/optimization
+summary: Fireworks distills two skill files (a concise 'Caveman' style and PEP 8 Python
+  style) into model weights by generating data via rejection sampling against GLM-5.3-Flash
+  and running SFT on Inkling 2 Small and GLM-5.3-Flash, matching skill-prompted quality
+  while cutting estimated serving cost by 51% (Caveman) and 42% (PEP 8) once the skill
+  text is dropped from the prompt.
 triage: null
 skip_reason: null
 source: fireworks
@@ -13,7 +19,7 @@ url: https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free
 author: null
 published: '2026-12-07'
 fetched: '2026-12-09T06:08:40Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1166
 content_sha256: 3270f9a92846364e16ea4716b1b344d81e0a7db845671bf61144c56daca8cbb7

@@ -1,7 +1,9 @@
 # agents
 
-165 articles.
+166 articles.
 
+- **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic
+  Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where each model request, MCP call, and tool call runs as a Hatchet child task logged to Postgres, so a crashed worker's run resumes on another worker and replays finished steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund to show the customer isn't charged twice.
 - **2026-12-07** — [Harness Adapters for All, Now!](<harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
   Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra

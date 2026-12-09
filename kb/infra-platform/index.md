@@ -1,7 +1,9 @@
 # infra-platform
 
-99 articles.
+100 articles.
 
+- **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
+  Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks
   Fireworks analyzes 1,259 tasks across 8 benchmarks in its Specialized Intelligence Index: GPT-6 Astra completes 52% of tasks but costs a median 24x the cheapest model that solves the same task when over 60% of models succeed, and 44% of its inference spend goes to tasks a far cheaper model also completed, arguing for routing by task type instead of one default model.
 - **2026-11-19** — [Introducing Together Storage Accelerator: fast, free data caching for your GPU cluster](<gpu-clusters/Introducing Together Storage Accelerator fast, free data caching for your GPU cluster.md>) · `gpu-clusters` · together
@@ -203,6 +205,10 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<../agents/harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic
+  Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where each model request, MCP call, and tool call runs as a Hatchet child task logged to Postgres, so a crashed worker's run resumes on another worker and replays finished steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund to show the customer isn't charged twice.
+- **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
+  Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
   Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal

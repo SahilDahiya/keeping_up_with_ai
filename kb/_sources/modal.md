@@ -1,7 +1,11 @@
 # modal
 
-60 articles.
+62 articles.
 
+- **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
+  Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
+- **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
+  Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal
   Kepler replaced frontier-LLM document extraction with in-house specialist models (OCR, entity resolution, financial-taxonomy classification) trained and served on Modal, cutting cost per 28MB filing from ~$185 (frontier LLM) to $0.15 while reaching 94% vs 38-46% accuracy; it also rebuilt its embedding/reranker search stack as FP8 TensorRT-LLM engines on a single H100, hitting 9.5x the throughput of an L4 at 4.9x the cost and cutting cold starts from 32s to 8s.
 - **2026-12-02** — [Introducing the Modal Cyber Defense Program](<../product-engineering/security/Introducing the Modal Cyber Defense Program.md>) · `security` · modal

@@ -1,7 +1,9 @@
 # inference
 
-280 articles.
+281 articles.
 
+- **2026-12-08** — [Reprogramming kernels for Rubin](<kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
+  Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks
   Fireworks' Ultra-fast endpoint for DeepSeek V4.1 Flash streams at over 1,200 tok/s (5x standard) via custom FireAttention kernels built for the model's sparse attention and speculative decoding, cutting SWE-bench Verified agent wait time from 14.8 to 6.0 minutes with no quality loss, and uses an AI-driven 'Ultra-loop' to find and ship engine optimizations.
 - **2026-12-02** — [TreeWalker: Avoiding redundant work across rows and trees (2026)](<optimization/TreeWalker Avoiding redundant work across rows and trees (2026).md>) · `optimization` · shopify
@@ -565,6 +567,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<../models/fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks
+  Fireworks distills two skill files (a concise 'Caveman' style and PEP 8 Python style) into model weights by generating data via rejection sampling against GLM-5.3-Flash and running SFT on Inkling 2 Small and GLM-5.3-Flash, matching skill-prompted quality while cutting estimated serving cost by 51% (Caveman) and 42% (PEP 8) once the skill text is dropped from the prompt.
 - **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<../models/releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
   Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal

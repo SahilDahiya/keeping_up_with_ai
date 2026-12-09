@@ -1,10 +1,14 @@
 ---
 title: 'When agents call agents: what we''ve learned since fleming-1'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- industry/trends
+summary: 'Sierra reports production results from customers using its fleming-1 AI-caller-detection
+  model since October: healthcare companies get about 4x more AI-agent phone calls
+  than other industries, and 6 of the 10 companies with the most AI callers are healthcare,
+  as provider-side and payer-side agents increasingly call each other directly.'
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +16,7 @@ url: https://sierra.ai/blog/ai-agent-call-detection
 author: Ben Hadden; Alexander Young; Swathi Subramanian
 published: '2026-12-08'
 fetched: '2026-12-09T06:08:15Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 987
 content_sha256: b6b7f656cffa1a0e67d75778f16384faa2d91f630f01cffea47dfa7054a13741

@@ -1,7 +1,9 @@
 # sierra
 
-54 articles.
+55 articles.
 
+- **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<../product-engineering/case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
+  Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-06** — [Natural multilingual conversations](<../product-engineering/case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
   Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-03** — [Evolving Pinecone: The AI Agent Sierra runs on](<../agents/harness/Evolving Pinecone The AI Agent Sierra runs on.md>) · `harness` · sierra

@@ -15,6 +15,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<../product-engineering/case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
+  Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-04** — [The Customer Is Always Right. The Customer is Also Increasingly AI.](<../product-engineering/case-studies/The Customer Is Always Right. The Customer is Also Increasingly AI.md>) · `case-studies` · cresta
   Cresta analyzed 5.7M customer service calls/chats with its Sentry detector and an LLM-judge ensemble (5 independent passes, majority vote) to measure personal AI agents (e.g. Meta's Muse) contacting businesses, finding traffic from them spiked 80x and quantifying linguistic 'human texture' signals like disfluency (13% AI vs 48% human) that distinguish AI callers from humans.
 - **2026-11-16** — [Hugging Face and OpenRouter join forces to make open-weight models easy to run](<../inference/optimization/Hugging Face and OpenRouter join forces to make open-weight models easy to run.md>) · `optimization` · huggingface

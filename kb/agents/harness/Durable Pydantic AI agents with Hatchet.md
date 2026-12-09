@@ -1,10 +1,15 @@
 ---
 title: Durable Pydantic AI agents with Hatchet
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- infra-platform/deployment
+summary: Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where
+  each model request, MCP call, and tool call runs as a Hatchet child task logged
+  to Postgres, so a crashed worker's run resumes on another worker and replays finished
+  steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund
+  to show the customer isn't charged twice.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +17,7 @@ url: https://pydantic.dev/articles/hatchet-pydantic-ai
 author: Laís Carvalho
 published: '2026-12-08'
 fetched: '2026-12-09T06:14:26Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1997
 content_sha256: f9f225dd42302827bc407ba28cf0c7270fa83bf4fa4c3373d3834b19c8e742e2

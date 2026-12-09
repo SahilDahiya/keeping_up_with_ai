@@ -1,10 +1,15 @@
 ---
 title: Powering 800B tokens of synthetic data generation in just 14 days with Modal
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: deployment
+secondary_topics:
+- models/training
+- product-engineering/case-studies
+summary: Modal supplied on-demand batch-inference capacity, tuned for throughput rather
+  than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining
+  data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other
+  inference providers quoted.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +17,7 @@ url: https://modal.com/blog/datology-synthetic-data-generation
 author: null
 published: '2026-12-08'
 fetched: '2026-12-09T06:08:44Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1003
 content_sha256: dd721ec565b99a038b164997f21409a6b4e2722497fc5c8426d4e9e554fc5d07
