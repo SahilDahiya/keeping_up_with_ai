@@ -1,7 +1,9 @@
 # evals-observability
 
-168 articles.
+169 articles.
 
+- **2026-12-09** — [Full-stack AI: Why the whole system matters](<evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
+  Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
   Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface

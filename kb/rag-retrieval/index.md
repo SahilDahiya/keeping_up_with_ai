@@ -105,6 +105,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-09** — [Full-stack AI: Why the whole system matters](<../evals-observability/evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
+  Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
 - **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<../product-engineering/case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify
   Shopify describes a two-stage Build/Apply LLM pipeline that standardizes product options (e.g. 'Colour: Black' vs 'Style: Black/M') across 100M+ product groups and 200M+ merchant option name/value combinations in Shopify Catalog, using embedding retrieval to find candidate attribute matches, teacher-student distillation for an Option Mining component that recovers missing choices from listing text, and four calibrated LLM judges (90-95% agreement with human taxonomists) to evaluate taxonomy and option quality; the system expanded Shopify's taxonomy 2.5x in attributes and 3.6x in values.
 - **2026-10-20** — [Cross-store product clustering across millions of stores (2026)](<../product-engineering/architecture/Cross-store product clustering across millions of stores (2026).md>) · `architecture` · shopify

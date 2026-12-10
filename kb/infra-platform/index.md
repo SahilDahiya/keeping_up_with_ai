@@ -1,7 +1,9 @@
 # infra-platform
 
-100 articles.
+101 articles.
 
+- **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
+  Fireworks' Specialized Model Inference and Serverless Training API let teams train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them per-token with no GPU provisioning, aligning numerical formats between training and rollout inference to keep RL training signal trustworthy.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
   Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-11-30** — [When to mix open and closed AI models: Data from 1,259 tasks](<cost/When to mix open and closed AI models Data from 1,259 tasks.md>) · `cost` · fireworks

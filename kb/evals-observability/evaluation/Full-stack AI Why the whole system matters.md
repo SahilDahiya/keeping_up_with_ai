@@ -1,10 +1,15 @@
 ---
 title: 'Full-stack AI: Why the whole system matters'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: evaluation
+secondary_topics:
+- rag-retrieval/search
+summary: 'Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey''s
+  Legal Agent Bench and Sierra''s tau-bench/tau-knowledge grade whether agents complete
+  tasks under policy rather than just sound right, AI judges matched lawyers'' verdicts
+  but agreed on reasoning only 64% of the time, and Sierra''s Linnaeus/Darwin search
+  models cut retrieval cost and latency over 75% in production.'
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +17,7 @@ url: https://sierra.ai/blog/full-stack-ai
 author: Soham Ray; Lydia Xu; Ola Zytek
 published: '2026-12-09'
 fetched: '2026-12-10T06:08:31Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 806
 content_sha256: c59190d5d674f2f277ff724c6c06c2107777e2f13b0f330370cd6dd1cd95ac83

@@ -1,10 +1,15 @@
 ---
 title: 'No-GPU: Train and serve your own models, pay per token'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: deployment
+secondary_topics:
+- models/fine-tuning
+- inference/serving
+summary: Fireworks' Specialized Model Inference and Serverless Training API let teams
+  train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them
+  per-token with no GPU provisioning, aligning numerical formats between training
+  and rollout inference to keep RL training signal trustworthy.
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/no-gpu-train-and-serve-your-own-models
 author: null
 published: '2026-12-09'
 fetched: '2026-12-10T06:09:18Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1068
 content_sha256: 0f178b2709fd70510062912b02f3d9d2596877bdc273e8ab8ee8aebff371c074

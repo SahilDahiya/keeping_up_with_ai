@@ -1,7 +1,9 @@
 # sierra
 
-55 articles.
+56 articles.
 
+- **2026-12-09** — [Full-stack AI: Why the whole system matters](<../evals-observability/evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
+  Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
 - **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<../product-engineering/case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
   Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-06** — [Natural multilingual conversations](<../product-engineering/case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
