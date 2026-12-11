@@ -1,7 +1,13 @@
 # baseten
 
-415 articles.
+418 articles.
 
+- **2026-12-10** — [API key best practices in the age of LLMjacking](<../product-engineering/security/API key best practices in the age of LLMjacking.md>) · `security` · baseten
+  Explains API key risks from LLMjacking attacks and Baseten's mitigations: team-scoped keys with independent lifecycles, a detectable `b10_` key prefix with TruffleHog integration, automatic revocation of leaked/inactive personal keys, and workload identity federation (OIDC) as a keyless alternative.
+- **2026-12-10** — [Audited zero data retention for inference](<../product-engineering/security/Audited zero data retention for inference.md>) · `security` · baseten
+  Details Baseten's zero-data-retention posture for inference, independently audited by Armadin: no persistent storage of prompts/outputs, KV cache held only in volatile LRU memory (with optional encrypted disk offload), and model weights cached via BDN and deleted after 24 hours or on request.
+- **2026-12-10** — [Let go of long-lived API keys with workload identity federation](<../product-engineering/security/Let go of long-lived API keys with workload identity federation.md>) · `security` · baseten
+  Introduces workload identity federation (WIF) on Baseten: workloads exchange a short-lived platform token (AWS, GCP, GitHub Actions) for a Baseten access token via a configurable trust rule, eliminating static long-lived API keys for Model APIs, Dedicated Inference, Sandboxes, and Training Jobs.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<../evals-observability/monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
   Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-11-25** — [Least-privilege access for inference workloads](<../product-engineering/security/Least-privilege access for inference workloads.md>) · `security` · baseten

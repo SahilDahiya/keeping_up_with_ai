@@ -67,6 +67,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<../agents/multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra
+  Argues that orchestrator-plus-specialist-subagent architectures for customer-facing agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds full conversational context; Sierra's alternative uses one agent with context engineering to progressively load journey-specific knowledge (orders, refunds, payments) while retaining full conversation history.
 - **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<../models/fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks
   Fireworks distills two skill files (a concise 'Caveman' style and PEP 8 Python style) into model weights by generating data via rejection sampling against GLM-5.3-Flash and running SFT on Inkling 2 Small and GLM-5.3-Flash, matching skill-prompted quality while cutting estimated serving cost by 51% (Caveman) and 42% (PEP 8) once the skill text is dropped from the prompt.
 - **2026-11-20** — [Time awareness and async input for personal agents | OpenAI Developers](<../agents/tool-use/Time awareness and async input for personal agents OpenAI Developers.md>) · `tool-use` · openai-devs

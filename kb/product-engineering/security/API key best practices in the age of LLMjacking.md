@@ -1,10 +1,13 @@
 ---
 title: API key best practices in the age of LLMjacking
 kind: blog
-topic: null
-subtopic: null
+topic: product-engineering
+subtopic: security
 secondary_topics: []
-summary: null
+summary: 'Explains API key risks from LLMjacking attacks and Baseten''s mitigations:
+  team-scoped keys with independent lifecycles, a detectable `b10_` key prefix with
+  TruffleHog integration, automatic revocation of leaked/inactive personal keys, and
+  workload identity federation (OIDC) as a keyless alternative.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +15,7 @@ url: https://www.baseten.co/blog/api-key-best-practices-in-the-age-of-llmjacking
 author: Matt Howard; Nic Slattery
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:18Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1705
 content_sha256: 28cddbffa0f84e52064f4f0693f70e7c62fdec63e599d2e2f7901237ad184db1

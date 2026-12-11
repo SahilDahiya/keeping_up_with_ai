@@ -15,6 +15,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<../evals-observability/benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface
+  Announces that results from 16 of the EU AI Office's commissioned harmful-manipulation evaluations (run by CeSIA, Apart Research, Transluce, FAR.AI and others) are now published in the open Every Eval Ever schema and on Evaluation Cards, standardizing disclosure of evaluation setup choices like task-subset selection, trial repetition, and judge/simulated-user models for reproducibility and AI Act/GPAI Code of Practice compliance.
 - **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<../product-engineering/case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
   Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-04** — [The Customer Is Always Right. The Customer is Also Increasingly AI.](<../product-engineering/case-studies/The Customer Is Always Right. The Customer is Also Increasingly AI.md>) · `case-studies` · cresta

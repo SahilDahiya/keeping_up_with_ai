@@ -1,10 +1,14 @@
 ---
 title: Any Image, Any GPU, One Command
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: deployment
+secondary_topics:
+- inference/serving
+summary: Introduces Modal Server, letting any OCI container (from an existing Docker
+  build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal
+  server deploy` command, plus a new `modal server stats` CLI exposing per-container
+  latency percentiles, CPU/memory, and GPU utilization.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +16,7 @@ url: https://modal.com/blog/any-image-any-gpu
 author: Thomas Fan; Claudia Zhu
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:36Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 640
 content_sha256: 16b14f9d5bd3b45cb81ac88112484ffae99d87d3c585ab49f54db75ba3a0dd45

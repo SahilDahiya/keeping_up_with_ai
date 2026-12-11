@@ -1,7 +1,9 @@
 # sierra
 
-56 articles.
+57 articles.
 
+- **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<../agents/multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra
+  Argues that orchestrator-plus-specialist-subagent architectures for customer-facing agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds full conversational context; Sierra's alternative uses one agent with context engineering to progressively load journey-specific knowledge (orders, refunds, payments) while retaining full conversation history.
 - **2026-12-09** — [Full-stack AI: Why the whole system matters](<../evals-observability/evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
   Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
 - **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<../product-engineering/case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra

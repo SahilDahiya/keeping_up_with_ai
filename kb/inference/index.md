@@ -567,6 +567,12 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
+  Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
+- **2026-12-10** — [Accelerating Color’s beta development with open models](<../product-engineering/case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface
+  Case study on Color's real-time speech pipeline (built on Hugging Face's speech-to-speech framework plus LiveKit Agents), showing how swapping LiveKit's endpointing model for Pipecat's 8.68MB Smart Turn v3.2 model cut detector latency 61% and pipeline CPU usage 45%, while serving responses via a vLLM-Omni Qwen3-TTS checkpoint aligned by a Charsiu neural model.
+- **2026-12-10** — [Audited zero data retention for inference](<../product-engineering/security/Audited zero data retention for inference.md>) · `security` · baseten
+  Details Baseten's zero-data-retention posture for inference, independently audited by Armadin: no persistent storage of prompts/outputs, KV cache held only in volatile LRU memory (with optional encrypted disk offload), and model weights cached via BDN and deleted after 24 hours or on request.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<../infra-platform/deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
   Fireworks' Specialized Model Inference and Serverless Training API let teams train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them per-token with no GPU provisioning, aligning numerical formats between training and rollout inference to keep RL training signal trustworthy.
 - **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<../models/fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks

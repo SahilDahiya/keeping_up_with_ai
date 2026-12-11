@@ -1,7 +1,9 @@
 # fireworks
 
-204 articles.
+205 articles.
 
+- **2026-12-10** — [Inkling 2 Small: what to target in post-training](<../models/fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
+  Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<../infra-platform/deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
   Fireworks' Specialized Model Inference and Serverless Training API let teams train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them per-token with no GPU provisioning, aligning numerical formats between training and rollout inference to keep RL training signal trustworthy.
 - **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<../models/fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks

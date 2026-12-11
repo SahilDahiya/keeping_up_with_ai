@@ -1,10 +1,13 @@
 ---
 title: Let go of long-lived API keys with workload identity federation
 kind: blog
-topic: null
-subtopic: null
+topic: product-engineering
+subtopic: security
 secondary_topics: []
-summary: null
+summary: 'Introduces workload identity federation (WIF) on Baseten: workloads exchange
+  a short-lived platform token (AWS, GCP, GitHub Actions) for a Baseten access token
+  via a configurable trust rule, eliminating static long-lived API keys for Model
+  APIs, Dedicated Inference, Sandboxes, and Training Jobs.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +15,7 @@ url: https://www.baseten.co/blog/let-go-of-long-lived-api-keys-with-workload-ide
 author: Nic Slattery; Chloe Florit
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:20Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 587
 content_sha256: ba8ce1fef7b3d3acdef398effaaf3b09c54b0a492c2fa296fcb70a480c489fed

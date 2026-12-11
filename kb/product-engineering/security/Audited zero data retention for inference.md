@@ -1,10 +1,14 @@
 ---
 title: Audited zero data retention for inference
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- inference/serving
+summary: 'Details Baseten''s zero-data-retention posture for inference, independently
+  audited by Armadin: no persistent storage of prompts/outputs, KV cache held only
+  in volatile LRU memory (with optional encrypted disk offload), and model weights
+  cached via BDN and deleted after 24 hours or on request.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +16,7 @@ url: https://www.baseten.co/blog/audited-zero-data-retention-for-inference/
 author: Kabir Sikand; Amir Haghighat
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:16Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1279
 content_sha256: 4bc56be0b14865ed9e2915cf9a199f4af4b20f1b0e67be055b7f22c0cc7cfb89

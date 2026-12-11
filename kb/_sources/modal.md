@@ -1,7 +1,9 @@
 # modal
 
-62 articles.
+63 articles.
 
+- **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
+  Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
   Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal

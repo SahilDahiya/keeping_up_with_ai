@@ -1,7 +1,9 @@
 # agents
 
-166 articles.
+167 articles.
 
+- **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra
+  Argues that orchestrator-plus-specialist-subagent architectures for customer-facing agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds full conversational context; Sierra's alternative uses one agent with context engineering to progressively load journey-specific knowledge (orders, refunds, payments) while retaining full conversation history.
 - **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic
   Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where each model request, MCP call, and tool call runs as a Hatchet child task logged to Postgres, so a crashed worker's run resumes on another worker and replays finished steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund to show the customer isn't charged twice.
 - **2026-12-07** — [Harness Adapters for All, Now!](<harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface

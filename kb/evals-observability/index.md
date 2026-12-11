@@ -1,7 +1,9 @@
 # evals-observability
 
-169 articles.
+170 articles.
 
+- **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface
+  Announces that results from 16 of the EU AI Office's commissioned harmful-manipulation evaluations (run by CeSIA, Apart Research, Transluce, FAR.AI and others) are now published in the open Every Eval Ever schema and on Evaluation Cards, standardizing disclosure of evaluation setup choices like task-subset selection, trial repetition, and judge/simulated-user models for reproducibility and AI Act/GPAI Code of Practice compliance.
 - **2026-12-09** — [Full-stack AI: Why the whole system matters](<evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
   Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
@@ -343,6 +345,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-10** — [Inkling 2 Small: what to target in post-training](<../models/fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
+  Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
 - **2026-12-06** — [Natural multilingual conversations](<../product-engineering/case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra
   Sierra's voice agents detect mid-call language switches by running caller speech through several language-specific models in parallel (e.g. for Cantonese, Tagalog) and using a separate judge model to pick the most accurate result and recommend the reply language; the judge weighs multiple prior turns rather than single utterances so a stray foreign word, brand name, or short reply doesn't trigger a false switch.
 - **2026-12-04** — [Product option standardization: Making product choices clear to AI (2026)](<../product-engineering/case-studies/Product option standardization Making product choices clear to AI (2026).md>) · `case-studies` · shopify

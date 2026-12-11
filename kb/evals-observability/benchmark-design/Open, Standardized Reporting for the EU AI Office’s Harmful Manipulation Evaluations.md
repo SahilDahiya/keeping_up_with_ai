@@ -1,10 +1,16 @@
 ---
 title: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: benchmark-design
+secondary_topics:
+- industry/business
+summary: Announces that results from 16 of the EU AI Office's commissioned harmful-manipulation
+  evaluations (run by CeSIA, Apart Research, Transluce, FAR.AI and others) are now
+  published in the open Every Eval Ever schema and on Evaluation Cards, standardizing
+  disclosure of evaluation setup choices like task-subset selection, trial repetition,
+  and judge/simulated-user models for reproducibility and AI Act/GPAI Code of Practice
+  compliance.
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +18,7 @@ url: https://huggingface.co/blog/evaleval-eu-ai-office
 author: Avijit Ghosh; Jenny Chim; Irene Solaiman; Jerome Wynne
 published: '2026-12-10'
 fetched: '2026-12-11T06:14:31Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1736
 content_sha256: 2bbd24dcbb4afd51e72086b3d72241476286b6eab69683fd0511ab3ab6adc3d1

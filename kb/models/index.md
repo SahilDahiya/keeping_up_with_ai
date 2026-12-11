@@ -1,7 +1,11 @@
 # models
 
-358 articles.
+360 articles.
 
+- **2026-12-10** — [Inkling 2 Small: what to target in post-training](<fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
+  Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
+- **2026-12-10** — [Phonon TTS now speaks 15 languages](<releases/Phonon TTS now speaks 15 languages.md>) · `releases` · huggingface
+  Extends Hugging Face's on-device Phonon TTS model from 5 to 15 languages (adding Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish, Swedish), reporting blind-listener preference wins of 78-97% over per-language baselines like Kokoro, Supertonic 3, and a 15x-larger OmniVoice model in Norwegian.
 - **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks
   Fireworks distills two skill files (a concise 'Caveman' style and PEP 8 Python style) into model weights by generating data via rejection sampling against GLM-5.3-Flash and running SFT on Inkling 2 Small and GLM-5.3-Flash, matching skill-prompted quality while cutting estimated serving cost by 51% (Caveman) and 42% (PEP 8) once the skill text is dropped from the prompt.
 - **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together

@@ -1,10 +1,13 @@
 ---
 title: Phonon TTS now speaks 15 languages
 kind: blog
-topic: null
-subtopic: null
+topic: models
+subtopic: releases
 secondary_topics: []
-summary: null
+summary: Extends Hugging Face's on-device Phonon TTS model from 5 to 15 languages
+  (adding Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish,
+  Swedish), reporting blind-listener preference wins of 78-97% over per-language baselines
+  like Kokoro, Supertonic 3, and a 15x-larger OmniVoice model in Norwegian.
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +15,7 @@ url: https://huggingface.co/blog/phonon-15-languages
 author: Olesia Krizhevich; David Blum; Laurent Mazare; Eric Bezzam; Eustache Le Bihan
 published: '2026-12-10'
 fetched: '2026-12-11T06:14:19Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1138
 content_sha256: 4c6a55caf188be521c077453da31aaef7dab1373f5dc5b0327e2f26dca96cda4

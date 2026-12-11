@@ -1,10 +1,15 @@
 ---
 title: Accelerating Color’s beta development with open models
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- inference/optimization
+summary: Case study on Color's real-time speech pipeline (built on Hugging Face's
+  speech-to-speech framework plus LiveKit Agents), showing how swapping LiveKit's
+  endpointing model for Pipecat's 8.68MB Smart Turn v3.2 model cut detector latency
+  61% and pipeline CPU usage 45%, while serving responses via a vLLM-Omni Qwen3-TTS
+  checkpoint aligned by a Charsiu neural model.
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +17,7 @@ url: https://huggingface.co/blog/color-speech
 author: Nico Perony; Andres Marafioti
 published: '2026-12-10'
 fetched: '2026-12-11T06:14:25Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1515
 content_sha256: ac409fbde9725d083a3bd5af2c135e3d12dd5d403f347e3900b37cfbd6459848

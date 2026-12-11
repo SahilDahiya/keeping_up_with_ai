@@ -1,7 +1,15 @@
 # product-engineering
 
-130 articles.
+134 articles.
 
+- **2026-12-10** — [Accelerating Color’s beta development with open models](<case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface
+  Case study on Color's real-time speech pipeline (built on Hugging Face's speech-to-speech framework plus LiveKit Agents), showing how swapping LiveKit's endpointing model for Pipecat's 8.68MB Smart Turn v3.2 model cut detector latency 61% and pipeline CPU usage 45%, while serving responses via a vLLM-Omni Qwen3-TTS checkpoint aligned by a Charsiu neural model.
+- **2026-12-10** — [API key best practices in the age of LLMjacking](<security/API key best practices in the age of LLMjacking.md>) · `security` · baseten
+  Explains API key risks from LLMjacking attacks and Baseten's mitigations: team-scoped keys with independent lifecycles, a detectable `b10_` key prefix with TruffleHog integration, automatic revocation of leaked/inactive personal keys, and workload identity federation (OIDC) as a keyless alternative.
+- **2026-12-10** — [Audited zero data retention for inference](<security/Audited zero data retention for inference.md>) · `security` · baseten
+  Details Baseten's zero-data-retention posture for inference, independently audited by Armadin: no persistent storage of prompts/outputs, KV cache held only in volatile LRU memory (with optional encrypted disk offload), and model weights cached via BDN and deleted after 24 hours or on request.
+- **2026-12-10** — [Let go of long-lived API keys with workload identity federation](<security/Let go of long-lived API keys with workload identity federation.md>) · `security` · baseten
+  Introduces workload identity federation (WIF) on Baseten: workloads exchange a short-lived platform token (AWS, GCP, GitHub Actions) for a Baseten access token via a configurable trust rule, eliminating static long-lived API keys for Model APIs, Dedicated Inference, Sandboxes, and Training Jobs.
 - **2026-12-08** — [When agents call agents: what we've learned since fleming-1](<case-studies/When agents call agents what we've learned since fleming-1.md>) · `case-studies` · sierra
   Sierra reports production results from customers using its fleming-1 AI-caller-detection model since October: healthcare companies get about 4x more AI-agent phone calls than other industries, and 6 of the 10 companies with the most AI callers are healthcare, as provider-side and payer-side agents increasingly call each other directly.
 - **2026-12-06** — [Natural multilingual conversations](<case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra

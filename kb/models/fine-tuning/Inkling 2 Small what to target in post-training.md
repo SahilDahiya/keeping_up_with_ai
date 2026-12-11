@@ -1,10 +1,16 @@
 ---
 title: 'Inkling 2 Small: what to target in post-training'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: fine-tuning
+secondary_topics:
+- evals-observability/evaluation
+summary: 'Uses Fireworks'' Specialized Intelligence Index benchmark breakdowns (DeepSWE,
+  HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete
+  post-training targets for Thinking Machines'' Inkling 2 Small: RL on inconsistent-but-sometimes-correct
+  coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules,
+  missed exceptions, unconnected evidence, overstated verification), and reducing
+  reasoning time so drafted answers get submitted before deadlines.'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +18,7 @@ url: https://fireworks.ai/blog/inkling-2-small-what-to-target-in-post-training
 author: null
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:34Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1053
 content_sha256: 22573e121b6c680c23ac01ef305a1cf3bb5bccab323faf508abb6ab5f80a2516

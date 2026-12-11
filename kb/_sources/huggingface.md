@@ -1,7 +1,13 @@
 # huggingface
 
-189 articles.
+192 articles.
 
+- **2026-12-10** — [Phonon TTS now speaks 15 languages](<../models/releases/Phonon TTS now speaks 15 languages.md>) · `releases` · huggingface
+  Extends Hugging Face's on-device Phonon TTS model from 5 to 15 languages (adding Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish, Swedish), reporting blind-listener preference wins of 78-97% over per-language baselines like Kokoro, Supertonic 3, and a 15x-larger OmniVoice model in Norwegian.
+- **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<../evals-observability/benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface
+  Announces that results from 16 of the EU AI Office's commissioned harmful-manipulation evaluations (run by CeSIA, Apart Research, Transluce, FAR.AI and others) are now published in the open Every Eval Ever schema and on Evaluation Cards, standardizing disclosure of evaluation setup choices like task-subset selection, trial repetition, and judge/simulated-user models for reproducibility and AI Act/GPAI Code of Practice compliance.
+- **2026-12-10** — [Accelerating Color’s beta development with open models](<../product-engineering/case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface
+  Case study on Color's real-time speech pipeline (built on Hugging Face's speech-to-speech framework plus LiveKit Agents), showing how swapping LiveKit's endpointing model for Pipecat's 8.68MB Smart Turn v3.2 model cut detector latency 61% and pipeline CPU usage 45%, while serving responses via a vLLM-Omni Qwen3-TTS checkpoint aligned by a Charsiu neural model.
 - **2026-12-07** — [Harness Adapters for All, Now!](<../agents/harness/Harness Adapters for All, Now!.md>) · `harness` · huggingface
   Hugging Face trained LoRA 'harness adapters' for six agent harnesses (Pi, Hermes Agent, Codex CLI, Oh My Pi, OpenCode, DeepSeek Harness) on Inkling 2 Mini using TRL's asynchronous GRPO trainer, lifting Terminal-Bench 2.1 pass rate from 56.2% to 70.8% and cutting output tokens/tool calls by 22-40% versus the base model.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<../evals-observability/benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface

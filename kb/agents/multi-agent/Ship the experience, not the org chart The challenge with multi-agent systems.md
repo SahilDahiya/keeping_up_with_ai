@@ -1,10 +1,15 @@
 ---
 title: 'Ship the experience, not the org chart: The challenge with multi-agent systems'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: multi-agent
+secondary_topics:
+- prompt-engineering/context-engineering
+summary: Argues that orchestrator-plus-specialist-subagent architectures for customer-facing
+  agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds
+  full conversational context; Sierra's alternative uses one agent with context engineering
+  to progressively load journey-specific knowledge (orders, refunds, payments) while
+  retaining full conversation history.
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +17,7 @@ url: https://sierra.ai/blog/ship-the-experience-not-the-org-chart
 author: Pol Peiffer; Ranna Zendon
 published: '2026-12-10'
 fetched: '2026-12-11T06:08:03Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1539
 content_sha256: 9f19a95b45648bfe23ce8ac81ff27396fa8b10f773acae9273b19f2650ad12f0

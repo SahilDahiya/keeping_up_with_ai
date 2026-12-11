@@ -1,7 +1,9 @@
 # infra-platform
 
-101 articles.
+102 articles.
 
+- **2026-12-10** — [Any Image, Any GPU, One Command](<deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
+  Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
   Fireworks' Specialized Model Inference and Serverless Training API let teams train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them per-token with no GPU provisioning, aligning numerical formats between training and rollout inference to keep RL training signal trustworthy.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
