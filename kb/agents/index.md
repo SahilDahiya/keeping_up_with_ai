@@ -1,7 +1,11 @@
 # agents
 
-167 articles.
+169 articles.
 
+- **2026-12-11** — [Unity: Bring your own harness](<harness/Unity Bring your own harness.md>) · `harness` · sierra
+  Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools, knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness — Claude Code, Codex, or a custom one — can read and edit directly, so changing a business policy updates the same config that drives the agent's UI and API.
+- **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic
+  Walks through porting a Claude Code 'staff-lifecycle' skill into a Pydantic AI agent using Harness's Skills loader, sandboxed CodeMode tool-calling, and ToolOutputLimits, run interactively via the Pax terminal and traced end-to-end in Logfire for cost, latency, and tool-call visibility.
 - **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra
   Argues that orchestrator-plus-specialist-subagent architectures for customer-facing agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds full conversational context; Sierra's alternative uses one agent with context engineering to progressively load journey-specific knowledge (orders, refunds, payments) while retaining full conversation history.
 - **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic

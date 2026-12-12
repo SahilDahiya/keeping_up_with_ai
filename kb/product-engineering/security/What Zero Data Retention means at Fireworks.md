@@ -1,10 +1,15 @@
 ---
 title: What Zero Data Retention means at Fireworks
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- infra-platform/deployment
+summary: 'Explains Fireworks'' Zero Data Retention policy as ephemeral request processing
+  instead of customer-managed retention: prompts/outputs are never stored after a
+  response, prefix caches hold only hashed KV entries deleted within 24 hours, and
+  ZDR is default across serverless inference, dedicated deployments, Nexus routing,
+  and the Training API.'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks
 author: null
 published: '2026-12-11'
 fetched: '2026-12-12T06:07:14Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1157
 content_sha256: 4834d270f63796594c50f407d5a14ab5cdc2be0c53ca7be9a53043855937dc5c

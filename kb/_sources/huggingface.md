@@ -1,7 +1,9 @@
 # huggingface
 
-192 articles.
+193 articles.
 
+- **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<../infra-platform/deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface
+  Introduces hf-s3ream, Hugging Face's open-source tool for copying petabyte-scale datasets from S3 to HF Storage Buckets via parallelized HF Jobs, using Xet's content-addressed chunking for resumable, dedup'd transfer — moved 1,000+ TiB across 11.7M files in under 6 hours for under $1/TiB.
 - **2026-12-10** — [Phonon TTS now speaks 15 languages](<../models/releases/Phonon TTS now speaks 15 languages.md>) · `releases` · huggingface
   Extends Hugging Face's on-device Phonon TTS model from 5 to 15 languages (adding Arabic, Dutch, Finnish, Hindi, Italian, Japanese, Korean, Norwegian, Polish, Swedish), reporting blind-listener preference wins of 78-97% over per-language baselines like Kokoro, Supertonic 3, and a 15x-larger OmniVoice model in Norwegian.
 - **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<../evals-observability/benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface

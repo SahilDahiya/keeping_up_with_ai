@@ -1,9 +1,13 @@
 # pydantic
 
-66 articles.
+68 articles.
 
+- **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<../agents/harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic
+  Walks through porting a Claude Code 'staff-lifecycle' skill into a Pydantic AI agent using Harness's Skills loader, sandboxed CodeMode tool-calling, and ToolOutputLimits, run interactively via the Pax terminal and traced end-to-end in Logfire for cost, latency, and tool-call visibility.
 - **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<../agents/harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic
   Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where each model request, MCP call, and tool call runs as a Hatchet child task logged to Postgres, so a crashed worker's run resumes on another worker and replays finished steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund to show the customer isn't charged twice.
+- **2026-12-08** — [LLM cost tracking and latency in one trace](<../evals-observability/tracing/LLM cost tracking and latency in one trace.md>) · `tracing` · pydantic
+  Shows how to record token count, cost, and duration on the same OpenTelemetry span per model call with Pydantic Logfire, then roll spans up by ticket/customer so cost-per-ticket and time-to-first-token become single SQL queries, demonstrated on a support-triage agent mixing Claude Sonnet 5.5 and Haiku 5.5 calls.
 - **2026-11-25** — [Pax: the Pydantic AI coding agent for your terminal](<../agents/harness/Pax the Pydantic AI coding agent for your terminal.md>) · `harness` · pydantic
   Introduces Pax, Pydantic AI's terminal coding agent built on the Harness SDK, where everything (the coding agent, sandboxes, MCP, tracing) is a swappable capability/plugin; on Harness-Bench SWE81 it scored highest among four harnesses tested across eight models while costing less than half of Codex on GPT-6.2 Sol.
 - **2026-11-16** — [Durable Pydantic AI agents with Azure Durable Task](<../agents/harness/Durable Pydantic AI agents with Azure Durable Task.md>) · `harness` · pydantic

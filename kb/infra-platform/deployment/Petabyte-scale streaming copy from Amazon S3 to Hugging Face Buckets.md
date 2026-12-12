@@ -1,10 +1,13 @@
 ---
 title: Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets
 kind: blog
-topic: null
-subtopic: null
+topic: infra-platform
+subtopic: deployment
 secondary_topics: []
-summary: null
+summary: Introduces hf-s3ream, Hugging Face's open-source tool for copying petabyte-scale
+  datasets from S3 to HF Storage Buckets via parallelized HF Jobs, using Xet's content-addressed
+  chunking for resumable, dedup'd transfer — moved 1,000+ TiB across 11.7M files in
+  under 6 hours for under $1/TiB.
 triage: null
 skip_reason: null
 source: huggingface
@@ -12,7 +15,7 @@ url: https://huggingface.co/blog/hf-s3ream
 author: Mathieu Morlon
 published: '2026-12-11'
 fetched: '2026-12-12T06:13:03Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 4026
 content_sha256: 6df2b66aee06d1ff11aed8e9885f3f172504621a9d00b4606f47ae86e80b1c04

@@ -1,11 +1,15 @@
 # evals-observability
 
-170 articles.
+172 articles.
 
+- **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs
+  Uses OpenAI's Audio Understanding model via the Responses API to evaluate GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing timestamps to replay and automating a tune-rerun-compare loop over session instructions and voice descriptions.
 - **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface
   Announces that results from 16 of the EU AI Office's commissioned harmful-manipulation evaluations (run by CeSIA, Apart Research, Transluce, FAR.AI and others) are now published in the open Every Eval Ever schema and on Evaluation Cards, standardizing disclosure of evaluation setup choices like task-subset selection, trial repetition, and judge/simulated-user models for reproducibility and AI Act/GPAI Code of Practice compliance.
 - **2026-12-09** — [Full-stack AI: Why the whole system matters](<evaluation/Full-stack AI Why the whole system matters.md>) · `evaluation` · sierra
   Joint Sierra/Harvey report on evaluating agentic products end-to-end: Harvey's Legal Agent Bench and Sierra's tau-bench/tau-knowledge grade whether agents complete tasks under policy rather than just sound right, AI judges matched lawyers' verdicts but agreed on reasoning only 64% of the time, and Sierra's Linnaeus/Darwin search models cut retrieval cost and latency over 75% in production.
+- **2026-12-08** — [LLM cost tracking and latency in one trace](<tracing/LLM cost tracking and latency in one trace.md>) · `tracing` · pydantic
+  Shows how to record token count, cost, and duration on the same OpenTelemetry span per model call with Pydantic Logfire, then roll spans up by ticket/customer so cost-per-ticket and time-to-first-token become single SQL queries, demonstrated on a support-triage agent mixing Claude Sonnet 5.5 and Haiku 5.5 calls.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten
   Baseten deployed Goodfire's activation-probe safety monitors for Kimi K3.1 Pro: 10 probes screen model activations during inference and escalate flagged cases to a judge model, cutting FAR.AI's universal jailbreaks from 138/1500 to 0 and flagging 99.9% of successful jailbreaks at only 1.2% compute overhead.
 - **2026-12-02** — [Voice Code Bench joins the Open ASR Leaderboard](<benchmark-design/Voice Code Bench joins the Open ASR Leaderboard.md>) · `benchmark-design` · huggingface
@@ -345,6 +349,10 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<../agents/harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic
+  Walks through porting a Claude Code 'staff-lifecycle' skill into a Pydantic AI agent using Harness's Skills loader, sandboxed CodeMode tool-calling, and ToolOutputLimits, run interactively via the Pax terminal and traced end-to-end in Logfire for cost, latency, and tool-call visibility.
+- **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<../models/benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks
+  Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support, security), finding it within a few points of closed frontier models at a median of ~39x lower cost per task, while noting it fills unstated instruction gaps with its own assumptions.
 - **2026-12-10** — [Inkling 2 Small: what to target in post-training](<../models/fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
   Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
 - **2026-12-06** — [Natural multilingual conversations](<../product-engineering/case-studies/Natural multilingual conversations.md>) · `case-studies` · sierra

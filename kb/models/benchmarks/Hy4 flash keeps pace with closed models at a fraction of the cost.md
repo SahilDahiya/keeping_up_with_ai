@@ -1,10 +1,16 @@
 ---
 title: Hy4 flash keeps pace with closed models at a fraction of the cost
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: benchmarks
+secondary_topics:
+- infra-platform/cost
+- evals-observability/evaluation
+summary: Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE
+  model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support,
+  security), finding it within a few points of closed frontier models at a median
+  of ~39x lower cost per task, while noting it fills unstated instruction gaps with
+  its own assumptions.
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +18,7 @@ url: https://fireworks.ai/blog/hy4-flash-keeps-pace-with-closed-models
 author: null
 published: '2026-12-10'
 fetched: '2026-12-12T06:07:12Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2129
 content_sha256: efa8b51520a659c74e6759fe9db42becf20d76aa0f05156f3b6e5eb49aa09e88

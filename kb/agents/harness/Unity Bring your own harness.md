@@ -1,10 +1,14 @@
 ---
 title: 'Unity: Bring your own harness'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- product-engineering/architecture
+summary: Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools,
+  knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness
+  — Claude Code, Codex, or a custom one — can read and edit directly, so changing
+  a business policy updates the same config that drives the agent's UI and API.
 triage: null
 skip_reason: null
 source: sierra
@@ -12,7 +16,7 @@ url: https://sierra.ai/blog/unity
 author: Sachi Shah
 published: '2026-12-11'
 fetched: '2026-12-12T06:06:32Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1573
 content_sha256: 9531d87df6ea9510ed3d72977ad84bbb4535bbac23ad3b961e26906cdf80aa8e

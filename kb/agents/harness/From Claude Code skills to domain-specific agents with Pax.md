@@ -1,10 +1,14 @@
 ---
 title: From Claude Code skills to domain-specific agents with Pax
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- evals-observability/tracing
+summary: Walks through porting a Claude Code 'staff-lifecycle' skill into a Pydantic
+  AI agent using Harness's Skills loader, sandboxed CodeMode tool-calling, and ToolOutputLimits,
+  run interactively via the Pax terminal and traced end-to-end in Logfire for cost,
+  latency, and tool-call visibility.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +16,7 @@ url: https://pydantic.dev/articles/domain-specific-agents-pax-claude-skills
 author: Matt Franz
 published: '2026-12-10'
 fetched: '2026-12-12T06:13:08Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2280
 content_sha256: a895fd0c31e34f5fe3fea7043c8b9bbba9abe99900c6058a794d43008c95eb69

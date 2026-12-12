@@ -1,7 +1,11 @@
 # fireworks
 
-205 articles.
+207 articles.
 
+- **2026-12-11** — [What Zero Data Retention means at Fireworks](<../product-engineering/security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
+  Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
+- **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<../models/benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks
+  Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support, security), finding it within a few points of closed frontier models at a median of ~39x lower cost per task, while noting it fills unstated instruction gaps with its own assumptions.
 - **2026-12-10** — [Inkling 2 Small: what to target in post-training](<../models/fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
   Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<../infra-platform/deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks

@@ -1,7 +1,9 @@
 # models
 
-360 articles.
+361 articles.
 
+- **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks
+  Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support, security), finding it within a few points of closed frontier models at a median of ~39x lower cost per task, while noting it fills unstated instruction gaps with its own assumptions.
 - **2026-12-10** — [Inkling 2 Small: what to target in post-training](<fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks
   Uses Fireworks' Specialized Intelligence Index benchmark breakdowns (DeepSWE, HealthBench Professional, tau3-Banking, Surge DAYJOB/sudo L7) to identify concrete post-training targets for Thinking Machines' Inkling 2 Small: RL on inconsistent-but-sometimes-correct coding/clinical attempts, SFT on four recurring failure patterns (misapplied rules, missed exceptions, unconnected evidence, overstated verification), and reducing reasoning time so drafted answers get submitted before deadlines.
 - **2026-12-10** — [Phonon TTS now speaks 15 languages](<releases/Phonon TTS now speaks 15 languages.md>) · `releases` · huggingface
@@ -725,6 +727,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<../evals-observability/evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs
+  Uses OpenAI's Audio Understanding model via the Responses API to evaluate GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing timestamps to replay and automating a tune-rerun-compare loop over session instructions and voice descriptions.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<../infra-platform/deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
   Fireworks' Specialized Model Inference and Serverless Training API let teams train LoRA adapters on GLM-5.3-Flash, Kimi K3, or Muse Glimmer 30B and serve them per-token with no GPU provisioning, aligning numerical formats between training and rollout inference to keep RL training signal trustworthy.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal

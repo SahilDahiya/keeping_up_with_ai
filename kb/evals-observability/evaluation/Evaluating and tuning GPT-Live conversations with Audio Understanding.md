@@ -1,10 +1,14 @@
 ---
 title: Evaluating and tuning GPT-Live conversations with Audio Understanding
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: evaluation
+secondary_topics:
+- models/multimodal
+summary: Uses OpenAI's Audio Understanding model via the Responses API to evaluate
+  GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing
+  timestamps to replay and automating a tune-rerun-compare loop over session instructions
+  and voice descriptions.
 triage: null
 skip_reason: null
 source: openai-devs
@@ -12,7 +16,7 @@ url: https://developers.openai.com/blog/evaluating-gpt-live-with-audio-understan
 author: null
 published: '2026-12-11'
 fetched: '2026-12-12T06:07:10Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1982
 content_sha256: 467d6dc5558b7d9ed945fee24d4884b20685858c6c6b1626d906f239c0e4f30c

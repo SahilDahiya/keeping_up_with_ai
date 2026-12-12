@@ -1,7 +1,9 @@
 # product-engineering
 
-134 articles.
+135 articles.
 
+- **2026-12-11** — [What Zero Data Retention means at Fireworks](<security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
+  Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
 - **2026-12-10** — [Accelerating Color’s beta development with open models](<case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface
   Case study on Color's real-time speech pipeline (built on Hugging Face's speech-to-speech framework plus LiveKit Agents), showing how swapping LiveKit's endpointing model for Pipecat's 8.68MB Smart Turn v3.2 model cut detector latency 61% and pipeline CPU usage 45%, while serving responses via a vLLM-Omni Qwen3-TTS checkpoint aligned by a Charsiu neural model.
 - **2026-12-10** — [API key best practices in the age of LLMjacking](<security/API key best practices in the age of LLMjacking.md>) · `security` · baseten
@@ -273,6 +275,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-11** — [Unity: Bring your own harness](<../agents/harness/Unity Bring your own harness.md>) · `harness` · sierra
+  Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools, knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness — Claude Code, Codex, or a custom one — can read and edit directly, so changing a business policy updates the same config that drives the agent's UI and API.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal
   Modal supplied on-demand batch-inference capacity, tuned for throughput rather than TTFT, that let DatologyAI generate over 800 billion tokens of synthetic pretraining data in 14 days for its Curation Studio launch, versus the 3-4 week lead times other inference providers quoted.
 - **2026-12-07** — [Run Kimi K3.1 Pro with inline safety monitoring](<../evals-observability/monitoring/Run Kimi K3.1 Pro with inline safety monitoring.md>) · `monitoring` · baseten

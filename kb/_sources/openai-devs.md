@@ -1,7 +1,9 @@
 # openai-devs
 
-34 articles.
+35 articles.
 
+- **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<../evals-observability/evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs
+  Uses OpenAI's Audio Understanding model via the Responses API to evaluate GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing timestamps to replay and automating a tune-rerun-compare loop over session instructions and voice descriptions.
 - **2026-11-24** — [Production monitoring with Codex](<../evals-observability/monitoring/Production monitoring with Codex.md>) · `monitoring` · openai-devs
   OpenAI describes embedding Codex into incident response: scoped, read-only access to observability tools (Grafana, Kubernetes), an executor/reviewer multi-agent split for evidence-backed root-cause hypotheses, human-gated fixes, and codifying the rehearsed workflow into a Codex skill or plugin.
 - **2026-11-23** — [Building security review into your SDLC with Codex Security](<../product-engineering/security/Building security review into your SDLC with Codex Security.md>) · `security` · openai-devs

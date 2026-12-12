@@ -1,7 +1,9 @@
 # infra-platform
 
-102 articles.
+103 articles.
 
+- **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface
+  Introduces hf-s3ream, Hugging Face's open-source tool for copying petabyte-scale datasets from S3 to HF Storage Buckets via parallelized HF Jobs, using Xet's content-addressed chunking for resumable, dedup'd transfer — moved 1,000+ TiB across 11.7M files in under 6 hours for under $1/TiB.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
   Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks
@@ -209,10 +211,16 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-11** — [What Zero Data Retention means at Fireworks](<../product-engineering/security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
+  Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
+- **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<../models/benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks
+  Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support, security), finding it within a few points of closed frontier models at a median of ~39x lower cost per task, while noting it fills unstated instruction gaps with its own assumptions.
 - **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<../agents/harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic
   Pydantic AI 2.78 adds HatchetDurability, a durable-execution backend where each model request, MCP call, and tool call runs as a Hatchet child task logged to Postgres, so a crashed worker's run resumes on another worker and replays finished steps from the log instead of re-running them; a demo SIGKILLs a worker mid-refund to show the customer isn't charged twice.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
   Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
+- **2026-12-08** — [LLM cost tracking and latency in one trace](<../evals-observability/tracing/LLM cost tracking and latency in one trace.md>) · `tracing` · pydantic
+  Shows how to record token count, cost, and duration on the same OpenTelemetry span per model call with Pydantic Logfire, then roll spans up by ticket/customer so cost-per-ticket and time-to-first-token become single SQL queries, demonstrated on a support-triage agent mixing Claude Sonnet 5.5 and Haiku 5.5 calls.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
   Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-12-03** — [How Kepler built a model factory on Modal to read every number in a firm's documents](<../product-engineering/case-studies/How Kepler built a model factory on Modal to read every number in a firm's documents.md>) · `case-studies` · modal

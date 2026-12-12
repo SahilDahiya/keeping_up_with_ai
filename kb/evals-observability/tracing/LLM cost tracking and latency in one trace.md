@@ -1,10 +1,14 @@
 ---
 title: LLM cost tracking and latency in one trace
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: tracing
+secondary_topics:
+- infra-platform/cost
+summary: Shows how to record token count, cost, and duration on the same OpenTelemetry
+  span per model call with Pydantic Logfire, then roll spans up by ticket/customer
+  so cost-per-ticket and time-to-first-token become single SQL queries, demonstrated
+  on a support-triage agent mixing Claude Sonnet 5.5 and Haiku 5.5 calls.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +16,7 @@ url: https://pydantic.dev/articles/llm-cost-tracking-latency-one-trace
 author: Samuel Colvin
 published: '2026-12-08'
 fetched: '2026-12-12T06:13:10Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2349
 content_sha256: b4d62c8eba30304d6519b0d89fbf59e74d2500ea0e9ee923361708d5d7019f5e
