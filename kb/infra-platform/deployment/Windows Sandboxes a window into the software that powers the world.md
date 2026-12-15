@@ -1,10 +1,15 @@
 ---
 title: 'Windows Sandboxes: a window into the software that powers the world'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: deployment
+secondary_topics:
+- agents/computer-use
+summary: 'Modal launched Windows Sandboxes in public beta: isolated Windows Server
+  2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop
+  for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances,
+  Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory
+  billing with a 1.5x licensing multiplier.'
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +17,7 @@ url: https://modal.com/blog/windows-sandboxes-available-beta
 author: Olivia Johnston; Connor Adams
 published: '2026-12-14'
 fetched: '2026-12-15T06:08:22Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 875
 content_sha256: aa8cbcb20eca965979e776e86003b4768bdf0e23ff5e9daeabbd869812be2a88

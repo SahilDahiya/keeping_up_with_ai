@@ -1,7 +1,9 @@
 # modal
 
-63 articles.
+64 articles.
 
+- **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<../infra-platform/deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
+  Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
   Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal

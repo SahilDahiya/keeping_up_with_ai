@@ -1,7 +1,9 @@
 # infra-platform
 
-103 articles.
+104 articles.
 
+- **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
+  Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface
   Introduces hf-s3ream, Hugging Face's open-source tool for copying petabyte-scale datasets from S3 to HF Storage Buckets via parallelized HF Jobs, using Xet's content-addressed chunking for resumable, dedup'd transfer — moved 1,000+ TiB across 11.7M files in under 6 hours for under $1/TiB.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal

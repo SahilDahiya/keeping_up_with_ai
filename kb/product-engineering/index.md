@@ -275,6 +275,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<../agents/tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
+  A case study of using GPT-6.3 Astra in Codex's Persistent mode to build Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle and flashlight reflections, and divided a second level across subagents handling rooms, water, toys, lighting, and sound.
 - **2026-12-11** — [Unity: Bring your own harness](<../agents/harness/Unity Bring your own harness.md>) · `harness` · sierra
   Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools, knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness — Claude Code, Codex, or a custom one — can read and edit directly, so changing a business policy updates the same config that drives the agent's UI and API.
 - **2026-12-08** — [Powering 800B tokens of synthetic data generation in just 14 days with Modal](<../infra-platform/deployment/Powering 800B tokens of synthetic data generation in just 14 days with Modal.md>) · `deployment` · modal

@@ -1,7 +1,9 @@
 # agents
 
-169 articles.
+170 articles.
 
+- **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
+  A case study of using GPT-6.3 Astra in Codex's Persistent mode to build Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle and flashlight reflections, and divided a second level across subagents handling rooms, water, toys, lighting, and sound.
 - **2026-12-11** — [Unity: Bring your own harness](<harness/Unity Bring your own harness.md>) · `harness` · sierra
   Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools, knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness — Claude Code, Codex, or a custom one — can read and edit directly, so changing a business policy updates the same config that drives the agent's UI and API.
 - **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic
@@ -343,6 +345,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<../infra-platform/deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
+  Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks
   Fireworks' Specialized Intelligence Index expands to 134 benchmarks across 87 partners, showing open models like DeepSeek V4.1 Flash and Kimi K3.1 Pro matching Claude Opus 5.5 at a fraction of the cost when given better harnesses (e.g. Rapidflare's MCP nearly doubling agent accuracy from 48% to 92%), and that task-specific fine-tuning (e.g. Qwen3.5-4B reaching 97.2% on bank-statement labeling) can close remaining gaps.
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<../inference/optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks

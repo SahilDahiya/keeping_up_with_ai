@@ -1,10 +1,15 @@
 ---
 title: Building a photorealistic browser game with GPT-6.3 Astra
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: tool-use
+secondary_topics:
+- product-engineering/case-studies
+summary: 'A case study of using GPT-6.3 Astra in Codex''s Persistent mode to build
+  Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path
+  tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle
+  and flashlight reflections, and divided a second level across subagents handling
+  rooms, water, toys, lighting, and sound.'
 triage: null
 skip_reason: null
 source: openai-devs
@@ -12,7 +17,7 @@ url: https://developers.openai.com/blog/building-afterlight-with-astra/
 author: null
 published: '2026-12-13'
 fetched: '2026-12-15T06:08:19Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3693
 content_sha256: 7357bdde9e711e6ceee12bea117ad8be22d2aa7f930d81a43cfc23c3dcf152c2
