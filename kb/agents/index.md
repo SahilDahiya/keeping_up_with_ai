@@ -1,7 +1,9 @@
 # agents
 
-170 articles.
+171 articles.
 
+- **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
+  Sierra's Browser Tasks let agents complete work in UI-only systems (internal admin tools, partner portals) by running scripted or agentic browser automation in an isolated per-task cloud browser, invoked as a regular tool call; access is scoped to an approved site list and allowed actions, every step is audited, and Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
   A case study of using GPT-6.3 Astra in Codex's Persistent mode to build Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle and flashlight reflections, and divided a second level across subagents handling rooms, water, toys, lighting, and sound.
 - **2026-12-11** — [Unity: Bring your own harness](<harness/Unity Bring your own harness.md>) · `harness` · sierra
@@ -345,6 +347,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<../models/reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
+  Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
 - **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<../infra-platform/deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
   Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-03** — [Practitioners show where open models are closing the performance gap on real work](<../models/benchmarks/Practitioners show where open models are closing the performance gap on real work.md>) · `benchmarks` · fireworks

@@ -2,10 +2,17 @@
 title: 'Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB
   to 22 MB'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: releases
+secondary_topics:
+- inference/hardware
+- inference/quantization
+summary: Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M,
+  13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with
+  a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled
+  from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate
+  (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up
+  to 288x real-time on device.
 triage: null
 skip_reason: null
 source: huggingface
@@ -14,7 +21,7 @@ author: Olesia Krizhevich; David Blum; Laurent Mazare; Eric Bezzam; Eustache Le 
   Andres Marafioti
 published: '2026-12-15'
 fetched: '2026-12-16T06:11:51Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1583
 content_sha256: eeaa90322398076ffa4aff390f76585487636bc834894f9c6fcda7a42aeb7287

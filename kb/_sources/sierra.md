@@ -1,7 +1,9 @@
 # sierra
 
-58 articles.
+59 articles.
 
+- **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<../agents/computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
+  Sierra's Browser Tasks let agents complete work in UI-only systems (internal admin tools, partner portals) by running scripted or agentic browser automation in an isolated per-task cloud browser, invoked as a regular tool call; access is scoped to an approved site list and allowed actions, every step is audited, and Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 - **2026-12-11** — [Unity: Bring your own harness](<../agents/harness/Unity Bring your own harness.md>) · `harness` · sierra
   Introduces Sierra's Unity, which defines each Sierra agent (journeys, tools, knowledge bases, simulations, AGENTS.md) as a folder of files any coding-agent harness — Claude Code, Codex, or a custom one — can read and edit directly, so changing a business policy updates the same config that drives the agent's UI and API.
 - **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<../agents/multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra

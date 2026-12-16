@@ -275,6 +275,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<../agents/computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
+  Sierra's Browser Tasks let agents complete work in UI-only systems (internal admin tools, partner portals) by running scripted or agentic browser automation in an isolated per-task cloud browser, invoked as a regular tool call; access is scoped to an approved site list and allowed actions, every step is audited, and Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<../agents/tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
   A case study of using GPT-6.3 Astra in Codex's Persistent mode to build Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle and flashlight reflections, and divided a second level across subagents handling rooms, water, toys, lighting, and sound.
 - **2026-12-11** — [Unity: Bring your own harness](<../agents/harness/Unity Bring your own harness.md>) · `harness` · sierra

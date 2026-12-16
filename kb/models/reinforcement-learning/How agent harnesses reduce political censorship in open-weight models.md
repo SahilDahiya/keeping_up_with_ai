@@ -1,10 +1,18 @@
 ---
 title: How agent harnesses reduce political censorship in open-weight models
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: reinforcement-learning
+secondary_topics:
+- evals-observability/evaluation
+- agents/harness
+summary: Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek
+  V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship
+  refusals and state-aligned framing to near zero, and for customers who want decensored
+  weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline
+  (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT
+  6 Sol) that removes refusals/evasions without the benchmark regressions abliteration
+  or distillation cause, run on Modal's Spindle training API.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +20,7 @@ url: https://modal.com/blog/what-happens-to-political-censorship-inside-an-agent
 author: Ben O'Keefe; Anthony He; Jason Mancuso
 published: '2026-12-16'
 fetched: '2026-12-16T06:06:01Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 4961
 content_sha256: 8915ca8490dc2231fb58f0966e38a161633c3d43df696d17970b69f18958def5

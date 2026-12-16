@@ -567,6 +567,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<../models/releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
+  Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
   Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-10** — [Accelerating Color’s beta development with open models](<../product-engineering/case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface

@@ -2,10 +2,16 @@
 title: 'Browser Tasks: Your agent can now finish the job in the systems your team
   logs into'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: computer-use
+secondary_topics:
+- product-engineering/security
+- product-engineering/case-studies
+summary: Sierra's Browser Tasks let agents complete work in UI-only systems (internal
+  admin tools, partner portals) by running scripted or agentic browser automation
+  in an isolated per-task cloud browser, invoked as a regular tool call; access is
+  scoped to an approved site list and allowed actions, every step is audited, and
+  Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 triage: null
 skip_reason: null
 source: sierra
@@ -13,7 +19,7 @@ url: https://sierra.ai/blog/browser-tasks
 author: Raymond Mo; Elaine Tran
 published: '2026-12-15'
 fetched: '2026-12-16T06:05:49Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 693
 content_sha256: 68ee14c37639189005e299f75dcd87986130fc0374fb96dbf8038c4fd65ffea5

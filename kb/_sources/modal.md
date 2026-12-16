@@ -1,7 +1,9 @@
 # modal
 
-64 articles.
+65 articles.
 
+- **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<../models/reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
+  Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
 - **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<../infra-platform/deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
   Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal

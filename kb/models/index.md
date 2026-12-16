@@ -1,7 +1,11 @@
 # models
 
-361 articles.
+363 articles.
 
+- **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
+  Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
+- **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
+  Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks
   Fireworks reports third-party evaluations of Tencent's 220B-parameter MoE model Hy4 flash across 16+ partner benchmarks (legal, finance, coding, support, security), finding it within a few points of closed frontier models at a median of ~39x lower cost per task, while noting it fills unstated instruction gaps with its own assumptions.
 - **2026-12-10** — [Inkling 2 Small: what to target in post-training](<fine-tuning/Inkling 2 Small what to target in post-training.md>) · `fine-tuning` · fireworks

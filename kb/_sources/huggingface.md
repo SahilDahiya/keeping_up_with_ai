@@ -1,7 +1,9 @@
 # huggingface
 
-193 articles.
+194 articles.
 
+- **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<../models/releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
+  Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<../infra-platform/deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface
   Introduces hf-s3ream, Hugging Face's open-source tool for copying petabyte-scale datasets from S3 to HF Storage Buckets via parallelized HF Jobs, using Xet's content-addressed chunking for resumable, dedup'd transfer — moved 1,000+ TiB across 11.7M files in under 6 hours for under $1/TiB.
 - **2026-12-10** — [Phonon TTS now speaks 15 languages](<../models/releases/Phonon TTS now speaks 15 languages.md>) · `releases` · huggingface
