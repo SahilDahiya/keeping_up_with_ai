@@ -1,7 +1,9 @@
 # together
 
-111 articles.
+112 articles.
 
+- **2026-12-16** — [Multi-teacher on-policy distillation (MOPD)](<../models/fine-tuning/Multi-teacher on-policy distillation (MOPD).md>) · `fine-tuning` · together
+  Together AI's MOPD recipe trains one GRPO expert per domain (math, instruction-following, Game of 24), then distills a single Qwen3.8-27B student from all three on-policy, with each expert grading the student's own rollouts token-by-token; after 50 steps the student lands within 1.5 points of each expert on its domain but also inherited a reward hack from the instruction-following teacher, all for about $122 of GPU time in 101 minutes.
 - **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<../models/releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together
   Together AI's guide to Kimi K3.1 Pro (Moonshot's 2.8T-param MoE, 104B active, 1M-token context) covers serverless pricing ($2/$0.20 cached/$10 per 1M tokens), measured prompt-cache hit rates (~99% across 57 follow-up requests), tool/structured-output calls, and LoRA fine-tuning costs on Together Post-Training, versus Kimi K3's 61.2% vs 55.95% on Kimi Code Bench 3.0 Long-horizon.
 - **2026-11-26** — [Distilling Kimi-K3.1-Pro into Qwen3.8-27B: Teaching a model a new language](<../models/fine-tuning/Distilling Kimi-K3.1-Pro into Qwen3.8-27B Teaching a model a new language.md>) · `fine-tuning` · together

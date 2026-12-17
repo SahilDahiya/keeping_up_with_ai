@@ -1,7 +1,9 @@
 # infra-platform
 
-104 articles.
+105 articles.
 
+- **2026-12-16** — [How Inductive runs fast, isolated FEP simulations at scale on Modal](<gpu-clusters/How Inductive runs fast, isolated FEP simulations at scale on Modal.md>) · `gpu-clusters` · modal
+  Inductive Bio built its free-energy-perturbation binding-affinity simulation service on Modal using the TMD molecular dynamics engine, cutting turnaround from overnight to 1-3 hours by elastically scaling bursty jobs across hundreds of GPUs while giving each biotech customer a dedicated, zero-data-retention Modal environment for IP isolation.
 - **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
   Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
 - **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface

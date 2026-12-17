@@ -567,6 +567,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<../models/benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
+  Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
 - **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<../models/releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
   Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
@@ -617,6 +619,8 @@
   Fireworks fine-tuned Muse Glimmer 30B with a LoRA/SFT adapter and K-way cross-entropy loss on Kalshi prediction-market questions, beating Jev by 11.2pp on unseen topics (58.3% vs 47.1%) after per-question-type confidence calibration, and served the result 2-3x faster via the System One API on a single B200.
 - **2026-10-20** — [Serverless routing made sticky | Modal Blog](<../infra-platform/deployment/Serverless routing made sticky Modal Blog.md>) · `deployment` · modal
   Describes Modal's Sticky Sessions, built on the fprs stateless proxy underlying Modal Servers, which guarantees every request in a session lands on the same container for stateful workloads like streaming STT and voice agents, replacing the max_containers=1 anti-pattern with session-based autoscaling.
+- **2026-10-19** — [Sierra Summit 2026: Bring us your hardest problems](<../agents/harness/Sierra Summit 2026 Bring us your hardest problems.md>) · `harness` · sierra
+  Sierra Summit announcements detail Agent OS's "constellation of models" approach — Curie for the core tool-calling/orchestration loop, Fleming for detecting bot/agent callers on voice — plus Tandem Voice, a dual-layer architecture where a fast conversational layer handles real-time speech while a slower reasoning layer plans over the full transcript in parallel.
 - **2026-10-19** — [NVIDIA Vera CPUs double throughput for Modal Sandboxes](<../infra-platform/gpu-clusters/NVIDIA Vera CPUs double throughput for Modal Sandboxes.md>) · `gpu-clusters` · modal
   Modal benchmarks NVIDIA's new Arm-compatible Vera CPU against Intel GNR, AWS Graviton 4/5, and AMD Zen 5 for its multi-tenant Sandboxes product, finding similar straight-line latency but roughly 2x throughput under concurrent load, which matters for noisy-neighbor contention in bursty agent and RL-rollout workloads.
 - **2026-10-16** — [Welcome Beam: a 501B open model you can own, customize, and scale](<../models/architectures/Welcome Beam a 501B open model you can own, customize, and scale.md>) · `architectures` · huggingface

@@ -1,9 +1,15 @@
 # models
 
-363 articles.
+366 articles.
 
+- **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
+  Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
+- **2026-12-16** — [Multi-teacher on-policy distillation (MOPD)](<fine-tuning/Multi-teacher on-policy distillation (MOPD).md>) · `fine-tuning` · together
+  Together AI's MOPD recipe trains one GRPO expert per domain (math, instruction-following, Game of 24), then distills a single Qwen3.8-27B student from all three on-policy, with each expert grading the student's own rollouts token-by-token; after 50 steps the student lands within 1.5 points of each expert on its domain but also inherited a reward hack from the instruction-following teacher, all for about $122 of GPU time in 101 minutes.
 - **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
   Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
+- **2026-12-15** — [Nibbling: Open-source post-training of Inkling 2 Small](<fine-tuning/Nibbling Open-source post-training of Inkling 2 Small.md>) · `fine-tuning` · baseten
+  Baseten post-trained Inkling 2 Small into "Nibbling" using multi-teacher on-policy distillation across three domain-specific RL-trained teachers (software engineering, knowledge work, scientific reasoning), matching or beating the base model's accuracy while using about half the output tokens at comparable effort levels.
 - **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
   Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks

@@ -1,7 +1,11 @@
 # fireworks
 
-207 articles.
+209 articles.
 
+- **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<../models/benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
+  Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
+- **2026-12-15** — [IP Allowlists and Workload Identity Federation for API keys](<../product-engineering/security/IP Allowlists and Workload Identity Federation for API keys.md>) · `security` · fireworks
+  Fireworks adds IP Allowlists (reject API key requests from outside approved IPv4/IPv6 ranges, managed via console or `firectl`) and Workload Identity Federation (keyless auth from existing cloud workload identities, compatible with the Fireworks, OpenAI and Anthropic SDKs) in response to the 1.27M leaked AI-service secrets GitGuardian found last year, up 81% year over year.
 - **2026-12-11** — [What Zero Data Retention means at Fireworks](<../product-engineering/security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
   Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
 - **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<../models/benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks

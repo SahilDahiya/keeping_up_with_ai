@@ -1,7 +1,9 @@
 # pydantic
 
-68 articles.
+69 articles.
 
+- **2026-12-16** — [Frontend Observability and RUM](<../evals-observability/tracing/Frontend Observability and RUM.md>) · `tracing` · pydantic
+  Pydantic Logfire ships Frontend Observability and Real User Monitoring: page loads, Core Web Vitals (LCP/INP/CLS at p75), slow interactions/requests, and (in early access) session replay, source maps and CSP monitoring, all joined to backend traces in one timeline instead of a separate browser-tooling stack.
 - **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<../agents/harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic
   Walks through porting a Claude Code 'staff-lifecycle' skill into a Pydantic AI agent using Harness's Skills loader, sandboxed CodeMode tool-calling, and ToolOutputLimits, run interactively via the Pax terminal and traced end-to-end in Logfire for cost, latency, and tool-call visibility.
 - **2026-12-08** — [Durable Pydantic AI agents with Hatchet](<../agents/harness/Durable Pydantic AI agents with Hatchet.md>) · `harness` · pydantic

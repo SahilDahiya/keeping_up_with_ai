@@ -1,7 +1,9 @@
 # baseten
 
-418 articles.
+419 articles.
 
+- **2026-12-15** — [Nibbling: Open-source post-training of Inkling 2 Small](<../models/fine-tuning/Nibbling Open-source post-training of Inkling 2 Small.md>) · `fine-tuning` · baseten
+  Baseten post-trained Inkling 2 Small into "Nibbling" using multi-teacher on-policy distillation across three domain-specific RL-trained teachers (software engineering, knowledge work, scientific reasoning), matching or beating the base model's accuracy while using about half the output tokens at comparable effort levels.
 - **2026-12-10** — [API key best practices in the age of LLMjacking](<../product-engineering/security/API key best practices in the age of LLMjacking.md>) · `security` · baseten
   Explains API key risks from LLMjacking attacks and Baseten's mitigations: team-scoped keys with independent lifecycles, a detectable `b10_` key prefix with TruffleHog integration, automatic revocation of leaked/inactive personal keys, and workload identity federation (OIDC) as a keyless alternative.
 - **2026-12-10** — [Audited zero data retention for inference](<../product-engineering/security/Audited zero data retention for inference.md>) · `security` · baseten

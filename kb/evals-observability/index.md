@@ -1,7 +1,9 @@
 # evals-observability
 
-172 articles.
+174 articles.
 
+- **2026-12-16** — [Frontend Observability and RUM](<tracing/Frontend Observability and RUM.md>) · `tracing` · pydantic
+  Pydantic Logfire ships Frontend Observability and Real User Monitoring: page loads, Core Web Vitals (LCP/INP/CLS at p75), slow interactions/requests, and (in early access) session replay, source maps and CSP monitoring, all joined to backend traces in one timeline instead of a separate browser-tooling stack.
 - **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs
   Uses OpenAI's Audio Understanding model via the Responses API to evaluate GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing timestamps to replay and automating a tune-rerun-compare loop over session instructions and voice descriptions.
 - **2026-12-10** — [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<benchmark-design/Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations.md>) · `benchmark-design` · huggingface
@@ -42,6 +44,8 @@
   Introduces Model Integration Contracts: pinned shrunk-model fixtures plus recorded usage-path baselines, run as cheap CPU fast-integration tests across Transformers' 750+ model types. A UMT5 fixture caught a real SDPA attention regression (live on main July 30-Sept 28, 2026) that a forward-pass-only check would have missed.
 - **2026-10-28** — [Cresta-Bench: Measuring How Well LLMs Run Production-Grade Customer Experience AI Agents](<benchmark-design/Cresta-Bench Measuring How Well LLMs Run Production-Grade Customer Experience AI Agents.md>) · `benchmark-design` · cresta
   Cresta-Bench evaluates 14 LLMs inside four production-grade customer-experience agent harnesses (181 test cases across lending, healthcare, scheduling, and airline support), finding the best model passes only 89.5% of runs with most failures from not following prompt-specific exceptions; uses pass@1/pass^3 metrics plus a human-calibrated LLM judge that also audits whether the simulated caller or the test case itself was at fault.
+- **2026-10-26** — [Confidence in every conversation](<monitoring/Confidence in every conversation.md>) · `monitoring` · sierra
+  Describes Sierra's two-layer reliability architecture for production agents: real-time "supervisor" processes that run in parallel to verify facts, enforce policy and redirect off-track conversations, and always-on "monitor" processes that score every conversation (not a sample) against attributes like coherence to surface issues at scale.
 - **2026-10-26** — [Logs vs traces: why logs are not enough](<tracing/Logs vs traces why logs are not enough.md>) · `tracing` · pydantic
   Argues logs can't reconstruct concurrent request behavior and walks through an async Python checkout handler (fetch_cart/fetch_discounts) to show how trace ID, span ID, and parent span ID let you see which operations belong to the same request, what called what, and exactly where time was lost, in a way plain log lines can't.
 - **2026-10-22** — [𝜏-Entity: Can voice agents get the details right?](<benchmark-design/𝜏-Entity Can voice agents get the details right.md>) · `benchmark-design` · sierra
