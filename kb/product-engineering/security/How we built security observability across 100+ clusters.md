@@ -1,10 +1,15 @@
 ---
 title: How we built security observability across 100+ clusters
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- evals-observability/monitoring
+summary: 'Describes how Baseten built security observability across 100+ clusters
+  on 20+ clouds: unifying Kubernetes audit, host, DNS, SSH, and access logs into one
+  queryable system, redacting sensitive data at the source, using WORM-protected off-source
+  log exports to resist tampering, and routing alerts through an AI investigator for
+  triage.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +17,7 @@ url: https://www.baseten.co/blog/how-we-built-security-observability-across-100-
 author: Animesh Dwivedi
 published: '2026-12-16'
 fetched: '2026-12-18T06:06:06Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1581
 content_sha256: 77b4654d75ce8231ea532e61157ca33147c2fdaf29c29eb0b8e3f78891ec6473

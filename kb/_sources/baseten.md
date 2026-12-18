@@ -1,7 +1,9 @@
 # baseten
 
-419 articles.
+420 articles.
 
+- **2026-12-16** — [How we built security observability across 100+ clusters](<../product-engineering/security/How we built security observability across 100+ clusters.md>) · `security` · baseten
+  Describes how Baseten built security observability across 100+ clusters on 20+ clouds: unifying Kubernetes audit, host, DNS, SSH, and access logs into one queryable system, redacting sensitive data at the source, using WORM-protected off-source log exports to resist tampering, and routing alerts through an AI investigator for triage.
 - **2026-12-15** — [Nibbling: Open-source post-training of Inkling 2 Small](<../models/fine-tuning/Nibbling Open-source post-training of Inkling 2 Small.md>) · `fine-tuning` · baseten
   Baseten post-trained Inkling 2 Small into "Nibbling" using multi-teacher on-policy distillation across three domain-specific RL-trained teachers (software engineering, knowledge work, scientific reasoning), matching or beating the base model's accuracy while using about half the output tokens at comparable effort levels.
 - **2026-12-10** — [API key best practices in the age of LLMjacking](<../product-engineering/security/API key best practices in the age of LLMjacking.md>) · `security` · baseten

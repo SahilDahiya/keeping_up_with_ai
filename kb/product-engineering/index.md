@@ -1,7 +1,9 @@
 # product-engineering
 
-138 articles.
+139 articles.
 
+- **2026-12-16** — [How we built security observability across 100+ clusters](<security/How we built security observability across 100+ clusters.md>) · `security` · baseten
+  Describes how Baseten built security observability across 100+ clusters on 20+ clouds: unifying Kubernetes audit, host, DNS, SSH, and access logs into one queryable system, redacting sensitive data at the source, using WORM-protected off-source log exports to resist tampering, and routing alerts through an AI investigator for triage.
 - **2026-12-15** — [IP Allowlists and Workload Identity Federation for API keys](<security/IP Allowlists and Workload Identity Federation for API keys.md>) · `security` · fireworks
   Fireworks adds IP Allowlists (reject API key requests from outside approved IPv4/IPv6 ranges, managed via console or `firectl`) and Workload Identity Federation (keyless auth from existing cloud workload identities, compatible with the Fireworks, OpenAI and Anthropic SDKs) in response to the 1.27M leaked AI-service secrets GitGuardian found last year, up 81% year over year.
 - **2026-12-11** — [What Zero Data Retention means at Fireworks](<security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
