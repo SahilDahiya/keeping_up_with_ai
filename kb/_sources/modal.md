@@ -1,6 +1,6 @@
 # modal
 
-66 articles.
+67 articles.
 
 - **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<../models/reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
   Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
@@ -8,6 +8,8 @@
   Inductive Bio built its free-energy-perturbation binding-affinity simulation service on Modal using the TMD molecular dynamics engine, cutting turnaround from overnight to 1-3 hours by elastically scaling bursty jobs across hundreds of GPUs while giving each biotech customer a dedicated, zero-data-retention Modal environment for IP isolation.
 - **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<../infra-platform/deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
   Modal launched Windows Sandboxes in public beta: isolated Windows Server 2025 microVMs on the same Sandbox API as Linux, with a headless 1920x1080 desktop for GUI/Computer Use, autoscaling to hundreds of thousands of concurrent instances, Memory Snapshots for fast fan-out of pre-configured images, and per-second CPU/memory billing with a 1.5x licensing multiplier.
+- **2026-12-11** — [The Best Defense is a Good Offense: Red Teaming Modal with AI Agents](<../product-engineering/security/The Best Defense is a Good Offense Red Teaming Modal with AI Agents.md>) · `security` · modal
+  Modal runs a 15-agent red-teaming swarm that attacks an isolated copy of its infrastructure nightly and validates incoming CVEs, using Kimi K3.1 Pro for continuous runs (7 bugs for ~$91) and closed frontier models like GPT-5.6-Cyber for high-impact targets (8 bugs for $3,490); they share five containment rules and note only ~20% of agent-rated high-risk findings held up on manual review.
 - **2026-12-10** — [Any Image, Any GPU, One Command](<../infra-platform/deployment/Any Image, Any GPU, One Command.md>) · `deployment` · modal
   Introduces Modal Server, letting any OCI container (from an existing Docker build pipeline) be deployed as a GPU-backed serverless endpoint with one `modal server deploy` command, plus a new `modal server stats` CLI exposing per-container latency percentiles, CPU/memory, and GPU utilization.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<../inference/kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal

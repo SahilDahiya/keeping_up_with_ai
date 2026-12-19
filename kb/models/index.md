@@ -1,7 +1,9 @@
 # models
 
-366 articles.
+367 articles.
 
+- **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface
+  Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench Pro Hard solve rate.
 - **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
   Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
 - **2026-12-16** — [Multi-teacher on-policy distillation (MOPD)](<fine-tuning/Multi-teacher on-policy distillation (MOPD).md>) · `fine-tuning` · together
@@ -737,6 +739,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-18** — [Multi-cluster is where you start, not where you end up](<../infra-platform/gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
+  Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<../evals-observability/evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs
   Uses OpenAI's Audio Understanding model via the Responses API to evaluate GPT-Live voice-agent recordings for pronunciation, accent, and tone drift, pinpointing timestamps to replay and automating a tune-rerun-compare loop over session instructions and voice descriptions.
 - **2026-12-09** — [No-GPU: Train and serve your own models, pay per token](<../infra-platform/deployment/No-GPU Train and serve your own models, pay per token.md>) · `deployment` · fireworks

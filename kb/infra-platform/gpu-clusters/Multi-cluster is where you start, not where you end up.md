@@ -1,10 +1,15 @@
 ---
 title: Multi-cluster is where you start, not where you end up
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: gpu-clusters
+secondary_topics:
+- models/fine-tuning
+summary: Together AI explains why fine-tuning infrastructure is multi-cluster from
+  day one (InfiniBand doesn't span data centers) and describes its portable dataplane
+  (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single
+  registry entry, with Together GPU Clusters resizing clusters on demand based on
+  queue depth rather than utilization so idle headroom defaults to zero.
 triage: null
 skip_reason: null
 source: together
@@ -12,7 +17,7 @@ url: https://www.together.ai/blog/multi-cluster-fine-tuning
 author: Gleb Vazhenin; Arseniy Belorukov; Gleb Khaykin
 published: '2026-12-18'
 fetched: '2026-12-19T06:05:27Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1398
 content_sha256: eb84d4ff5527d065b60f8d9f802937132d3d5916794ff1c512bb8f395838a613

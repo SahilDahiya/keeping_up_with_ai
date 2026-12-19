@@ -1,10 +1,16 @@
 ---
 title: 'The Best Defense is a Good Offense: Red Teaming Modal with AI Agents'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- agents/multi-agent
+- infra-platform/cost
+summary: Modal runs a 15-agent red-teaming swarm that attacks an isolated copy of
+  its infrastructure nightly and validates incoming CVEs, using Kimi K3.1 Pro for
+  continuous runs (7 bugs for ~$91) and closed frontier models like GPT-5.6-Cyber
+  for high-impact targets (8 bugs for $3,490); they share five containment rules and
+  note only ~20% of agent-rated high-risk findings held up on manual review.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +18,7 @@ url: https://modal.com/blog/the-best-defense-is-a-good-offense-red-teaming-modal
 author: Rajiv Chockalingam; JD Braun
 published: '2026-12-11'
 fetched: '2026-12-19T06:05:29Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1961
 content_sha256: cf3a1d73d6e6e1e17c360d3c1b80463ae86ff9f519acaebb80becd8c2848122d

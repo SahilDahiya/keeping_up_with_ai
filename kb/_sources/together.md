@@ -1,7 +1,9 @@
 # together
 
-112 articles.
+113 articles.
 
+- **2026-12-18** — [Multi-cluster is where you start, not where you end up](<../infra-platform/gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
+  Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-16** — [Multi-teacher on-policy distillation (MOPD)](<../models/fine-tuning/Multi-teacher on-policy distillation (MOPD).md>) · `fine-tuning` · together
   Together AI's MOPD recipe trains one GRPO expert per domain (math, instruction-following, Game of 24), then distills a single Qwen3.8-27B student from all three on-policy, with each expert grading the student's own rollouts token-by-token; after 50 steps the student lands within 1.5 points of each expert on its domain but also inherited a reward hack from the instruction-following teacher, all for about $122 of GPU time in 101 minutes.
 - **2026-12-07** — [Moonshot Kimi K3.1 Pro API: pricing, fine-tuning and code](<../models/releases/Moonshot Kimi K3.1 Pro API pricing, fine-tuning and code.md>) · `releases` · together

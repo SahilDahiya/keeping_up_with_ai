@@ -1,11 +1,15 @@
 # product-engineering
 
-139 articles.
+141 articles.
 
+- **2026-12-18** — [How we use agent swarms to find vulnerabilities](<security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten
+  Baseten built Cartographer, a swarm of sandboxed agents that red-teams its codebase around the clock, and benchmarked cost per verified vulnerability across DeepSeek V4.1 Flash, GLM-5.3, GPT-6.2 Sol, Claude Mythos 5.2, Kimi K3.1 Pro, and Opus 5.5, finding DeepSeek roughly 100x cheaper per finding than frontier models.
 - **2026-12-16** — [How we built security observability across 100+ clusters](<security/How we built security observability across 100+ clusters.md>) · `security` · baseten
   Describes how Baseten built security observability across 100+ clusters on 20+ clouds: unifying Kubernetes audit, host, DNS, SSH, and access logs into one queryable system, redacting sensitive data at the source, using WORM-protected off-source log exports to resist tampering, and routing alerts through an AI investigator for triage.
 - **2026-12-15** — [IP Allowlists and Workload Identity Federation for API keys](<security/IP Allowlists and Workload Identity Federation for API keys.md>) · `security` · fireworks
   Fireworks adds IP Allowlists (reject API key requests from outside approved IPv4/IPv6 ranges, managed via console or `firectl`) and Workload Identity Federation (keyless auth from existing cloud workload identities, compatible with the Fireworks, OpenAI and Anthropic SDKs) in response to the 1.27M leaked AI-service secrets GitGuardian found last year, up 81% year over year.
+- **2026-12-11** — [The Best Defense is a Good Offense: Red Teaming Modal with AI Agents](<security/The Best Defense is a Good Offense Red Teaming Modal with AI Agents.md>) · `security` · modal
+  Modal runs a 15-agent red-teaming swarm that attacks an isolated copy of its infrastructure nightly and validates incoming CVEs, using Kimi K3.1 Pro for continuous runs (7 bugs for ~$91) and closed frontier models like GPT-5.6-Cyber for high-impact targets (8 bugs for $3,490); they share five containment rules and note only ~20% of agent-rated high-risk findings held up on manual review.
 - **2026-12-11** — [What Zero Data Retention means at Fireworks](<security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
   Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
 - **2026-12-10** — [Accelerating Color’s beta development with open models](<case-studies/Accelerating Color’s beta development with open models.md>) · `case-studies` · huggingface

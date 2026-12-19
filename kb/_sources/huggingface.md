@@ -1,7 +1,9 @@
 # huggingface
 
-194 articles.
+195 articles.
 
+- **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<../models/fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface
+  Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench Pro Hard solve rate.
 - **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<../models/releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface
   Gradium open-sources three smaller Phonon text-to-speech models (4.5M, 6.8M, 13M parameters, 11.5-22MB with codec) built on a causal transformer backbone with a flow-matching head and a shrunk 2.7M-parameter Mimi-style codec decoder, distilled from the larger 31M Phonon teacher. Phonon 13M beats the original 31M model on word-error-rate (1.83% vs 2.08%) and wins 89/152 blind listening comparisons, while running at up to 288x real-time on device.
 - **2026-12-11** — [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<../infra-platform/deployment/Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets.md>) · `deployment` · huggingface

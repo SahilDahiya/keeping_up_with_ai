@@ -1,7 +1,9 @@
 # infra-platform
 
-105 articles.
+106 articles.
 
+- **2026-12-18** — [Multi-cluster is where you start, not where you end up](<gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
+  Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-16** — [How Inductive runs fast, isolated FEP simulations at scale on Modal](<gpu-clusters/How Inductive runs fast, isolated FEP simulations at scale on Modal.md>) · `gpu-clusters` · modal
   Inductive Bio built its free-energy-perturbation binding-affinity simulation service on Modal using the TMD molecular dynamics engine, cutting turnaround from overnight to 1-3 hours by elastically scaling bursty jobs across hundreds of GPUs while giving each biotech customer a dedicated, zero-data-retention Modal environment for IP isolation.
 - **2026-12-14** — [Windows Sandboxes: a window into the software that powers the world](<deployment/Windows Sandboxes a window into the software that powers the world.md>) · `deployment` · modal
@@ -215,6 +217,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-11** — [The Best Defense is a Good Offense: Red Teaming Modal with AI Agents](<../product-engineering/security/The Best Defense is a Good Offense Red Teaming Modal with AI Agents.md>) · `security` · modal
+  Modal runs a 15-agent red-teaming swarm that attacks an isolated copy of its infrastructure nightly and validates incoming CVEs, using Kimi K3.1 Pro for continuous runs (7 bugs for ~$91) and closed frontier models like GPT-5.6-Cyber for high-impact targets (8 bugs for $3,490); they share five containment rules and note only ~20% of agent-rated high-risk findings held up on manual review.
 - **2026-12-11** — [What Zero Data Retention means at Fireworks](<../product-engineering/security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
   Explains Fireworks' Zero Data Retention policy as ephemeral request processing instead of customer-managed retention: prompts/outputs are never stored after a response, prefix caches hold only hashed KV entries deleted within 24 hours, and ZDR is default across serverless inference, dedicated deployments, Nexus routing, and the Training API.
 - **2026-12-10** — [Hy4 flash keeps pace with closed models at a fraction of the cost](<../models/benchmarks/Hy4 flash keeps pace with closed models at a fraction of the cost.md>) · `benchmarks` · fireworks

@@ -1,10 +1,15 @@
 ---
 title: How we use agent swarms to find vulnerabilities
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- agents/multi-agent
+- evals-observability/evaluation
+summary: Baseten built Cartographer, a swarm of sandboxed agents that red-teams its
+  codebase around the clock, and benchmarked cost per verified vulnerability across
+  DeepSeek V4.1 Flash, GLM-5.3, GPT-6.2 Sol, Claude Mythos 5.2, Kimi K3.1 Pro, and
+  Opus 5.5, finding DeepSeek roughly 100x cheaper per finding than frontier models.
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +17,7 @@ url: https://www.baseten.co/blog/how-we-use-agent-swarms-to-find-vulnerabilities
 author: Kapil Yedidi; Anton Mityagin
 published: '2026-12-18'
 fetched: '2026-12-19T06:05:21Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1514
 content_sha256: 6ae5370865d4439a13c6f905311d07626ab7590440416b9a1957319d3d76c388

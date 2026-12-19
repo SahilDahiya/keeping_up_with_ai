@@ -2,10 +2,16 @@
 title: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic
   coding at every reasoning level'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: fine-tuning
+secondary_topics:
+- agents/harness
+- evals-observability/benchmark-design
+summary: Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that
+  works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's
+  AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort
+  it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench
+  Pro Hard solve rate.
 triage: null
 skip_reason: null
 source: huggingface
@@ -13,7 +19,7 @@ url: https://huggingface.co/blog/qwen4-harness-adapters
 author: Younes B; Ben Burtenshaw; Nathan Habib; Lysandre; Joel Niklaus; Lewis Tunstall
 published: '2026-12-18'
 fetched: '2026-12-19T06:11:23Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3164
 content_sha256: 22f576e217edc14d41a55fa5794518dcc9b169813ff19a3dff4617e6faeca64e

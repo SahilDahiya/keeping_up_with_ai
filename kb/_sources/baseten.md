@@ -1,7 +1,9 @@
 # baseten
 
-420 articles.
+421 articles.
 
+- **2026-12-18** — [How we use agent swarms to find vulnerabilities](<../product-engineering/security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten
+  Baseten built Cartographer, a swarm of sandboxed agents that red-teams its codebase around the clock, and benchmarked cost per verified vulnerability across DeepSeek V4.1 Flash, GLM-5.3, GPT-6.2 Sol, Claude Mythos 5.2, Kimi K3.1 Pro, and Opus 5.5, finding DeepSeek roughly 100x cheaper per finding than frontier models.
 - **2026-12-16** — [How we built security observability across 100+ clusters](<../product-engineering/security/How we built security observability across 100+ clusters.md>) · `security` · baseten
   Describes how Baseten built security observability across 100+ clusters on 20+ clouds: unifying Kubernetes audit, host, DNS, SSH, and access logs into one queryable system, redacting sensitive data at the source, using WORM-protected off-source log exports to resist tampering, and routing alerts through an AI investigator for triage.
 - **2026-12-15** — [Nibbling: Open-source post-training of Inkling 2 Small](<../models/fine-tuning/Nibbling Open-source post-training of Inkling 2 Small.md>) · `fine-tuning` · baseten
