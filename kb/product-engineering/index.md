@@ -1,7 +1,9 @@
 # product-engineering
 
-141 articles.
+142 articles.
 
+- **2026-12-18** — [Data Retention Controls and US-only processing on Fireworks](<security/Data Retention Controls and US-only processing on Fireworks.md>) · `security` · fireworks
+  Fireworks adds account-wide governance controls: Data Retention Controls can block Responses API conversation storage, fine-tuning/training jobs, and model uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h) and speculative-decoding adaptation on traffic. A separate Inference and Dedicated Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints encrypted at rest with optional CMEK.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten
   Baseten built Cartographer, a swarm of sandboxed agents that red-teams its codebase around the clock, and benchmarked cost per verified vulnerability across DeepSeek V4.1 Flash, GLM-5.3, GPT-6.2 Sol, Claude Mythos 5.2, Kimi K3.1 Pro, and Opus 5.5, finding DeepSeek roughly 100x cheaper per finding than frontier models.
 - **2026-12-16** — [How we built security observability across 100+ clusters](<security/How we built security observability across 100+ clusters.md>) · `security` · baseten

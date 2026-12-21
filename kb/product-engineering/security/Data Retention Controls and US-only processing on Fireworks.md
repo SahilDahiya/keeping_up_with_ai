@@ -1,10 +1,17 @@
 ---
 title: Data Retention Controls and US-only processing on Fireworks
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- infra-platform/deployment
+summary: 'Fireworks adds account-wide governance controls: Data Retention Controls
+  can block Responses API conversation storage, fine-tuning/training jobs, and model
+  uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h)
+  and speculative-decoding adaptation on traffic. A separate Inference and Dedicated
+  Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai
+  (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints
+  encrypted at rest with optional CMEK.'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +19,7 @@ url: https://fireworks.ai/blog/data-retention-controls-and-inference-and-dedicat
 author: null
 published: '2026-12-18'
 fetched: '2026-12-21T06:07:56Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 906
 content_sha256: 1a1a92af4aaa74017031a35e4e89131080fe3eed5582cce8ec4b87d40412eae0

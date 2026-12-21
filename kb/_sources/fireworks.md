@@ -1,7 +1,9 @@
 # fireworks
 
-209 articles.
+210 articles.
 
+- **2026-12-18** — [Data Retention Controls and US-only processing on Fireworks](<../product-engineering/security/Data Retention Controls and US-only processing on Fireworks.md>) · `security` · fireworks
+  Fireworks adds account-wide governance controls: Data Retention Controls can block Responses API conversation storage, fine-tuning/training jobs, and model uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h) and speculative-decoding adaptation on traffic. A separate Inference and Dedicated Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints encrypted at rest with optional CMEK.
 - **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<../models/benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
   Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
 - **2026-12-15** — [IP Allowlists and Workload Identity Federation for API keys](<../product-engineering/security/IP Allowlists and Workload Identity Federation for API keys.md>) · `security` · fireworks

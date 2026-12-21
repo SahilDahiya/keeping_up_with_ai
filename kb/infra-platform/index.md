@@ -217,6 +217,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-18** — [Data Retention Controls and US-only processing on Fireworks](<../product-engineering/security/Data Retention Controls and US-only processing on Fireworks.md>) · `security` · fireworks
+  Fireworks adds account-wide governance controls: Data Retention Controls can block Responses API conversation storage, fine-tuning/training jobs, and model uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h) and speculative-decoding adaptation on traffic. A separate Inference and Dedicated Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints encrypted at rest with optional CMEK.
 - **2026-12-11** — [The Best Defense is a Good Offense: Red Teaming Modal with AI Agents](<../product-engineering/security/The Best Defense is a Good Offense Red Teaming Modal with AI Agents.md>) · `security` · modal
   Modal runs a 15-agent red-teaming swarm that attacks an isolated copy of its infrastructure nightly and validates incoming CVEs, using Kimi K3.1 Pro for continuous runs (7 bugs for ~$91) and closed frontier models like GPT-5.6-Cyber for high-impact targets (8 bugs for $3,490); they share five containment rules and note only ~20% of agent-rated high-risk findings held up on manual review.
 - **2026-12-11** — [What Zero Data Retention means at Fireworks](<../product-engineering/security/What Zero Data Retention means at Fireworks.md>) · `security` · fireworks
