@@ -1,7 +1,11 @@
 # together
 
-113 articles.
+115 articles.
 
+- **2026-12-21** — [Together AI adds native SkyPilot support for GPU Clusters](<../infra-platform/gpu-clusters/Together AI adds native SkyPilot support for GPU Clusters.md>) · `gpu-clusters` · together
+  Together AI adds native SkyPilot support for its GPU Clusters, letting SkyPilot schedule training, RL, batch inference, and serving jobs against a Together cluster's kubeconfig context with InfiniBand/NCCL auto-configured via network_tier: best, including LoRA-to-full-finetune recipes on H100/H200 nodes and SkyPilot Pools for queued batch inference.
+- **2026-12-21** — [How we manage the lifecycle of ZDR prompts](<../product-engineering/security/How we manage the lifecycle of ZDR prompts.md>) · `security` · together
+  Together AI details how Zero Data Retention is implemented across its inference pipeline's four stages (edge gateway, regional router, inference server, model workers), specifying what counts as ZDR-covered data (prompts, token IDs, KV cache tensors, routing hashes/embeddings) versus excluded billing usage data, and how KV cache entries are the one place inference data can outlive a single request.
 - **2026-12-18** — [Multi-cluster is where you start, not where you end up](<../infra-platform/gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
   Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-16** — [Multi-teacher on-policy distillation (MOPD)](<../models/fine-tuning/Multi-teacher on-policy distillation (MOPD).md>) · `fine-tuning` · together

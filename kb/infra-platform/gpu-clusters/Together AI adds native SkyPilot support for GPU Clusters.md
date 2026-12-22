@@ -1,10 +1,15 @@
 ---
 title: Together AI adds native SkyPilot support for GPU Clusters
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: infra-platform
+subtopic: gpu-clusters
+secondary_topics:
+- inference/serving
+summary: 'Together AI adds native SkyPilot support for its GPU Clusters, letting SkyPilot
+  schedule training, RL, batch inference, and serving jobs against a Together cluster''s
+  kubeconfig context with InfiniBand/NCCL auto-configured via network_tier: best,
+  including LoRA-to-full-finetune recipes on H100/H200 nodes and SkyPilot Pools for
+  queued batch inference.'
 triage: null
 skip_reason: null
 source: together
@@ -12,7 +17,7 @@ url: https://www.together.ai/blog/skypilot-gpu-clusters
 author: Vinamra Jain; Romil Bhardwaj; Hope Wang
 published: '2026-12-21'
 fetched: '2026-12-22T06:06:41Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1236
 content_sha256: 53e11abc757008cd61e45b998f575643ae32b3d4867fd70cca666010e2cf597c

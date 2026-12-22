@@ -1,7 +1,9 @@
 # modal
 
-67 articles.
+68 articles.
 
+- **2026-12-21** — [Modal-Bench: measuring coding agent performance on production cloud workloads](<../evals-observability/benchmark-design/Modal-Bench measuring coding agent performance on production cloud workloads.md>) · `benchmark-design` · modal
+  Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes, training, and batch jobs that grades 30 coding agents on live services they build and deploy, scored on latency, throughput, reliability, and cost rather than static code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable 5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight models like GLM-5.4 traded some quality for efficiency.
 - **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<../models/reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal
   Modal finds that simply running Chinese open-weight models (Kimi K3, DeepSeek V4.1 Flash, GLM 5.3) inside a minimal agent harness drives political-censorship refusals and state-aligned framing to near zero, and for customers who want decensored weights directly, describes an SFT-warm-start plus iterative filtered-DPO pipeline (on a 1,016-question custom eval set judged by GLM 5.3 against Opus 5.5 and GPT 6 Sol) that removes refusals/evasions without the benchmark regressions abliteration or distillation cause, run on Modal's Spindle training API.
 - **2026-12-16** — [How Inductive runs fast, isolated FEP simulations at scale on Modal](<../infra-platform/gpu-clusters/How Inductive runs fast, isolated FEP simulations at scale on Modal.md>) · `gpu-clusters` · modal

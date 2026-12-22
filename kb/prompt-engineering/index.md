@@ -67,6 +67,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-21** — [Web-based agent collaboration with dots](<../agents/multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
+  OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
 - **2026-12-10** — [Ship the experience, not the org chart: The challenge with multi-agent systems](<../agents/multi-agent/Ship the experience, not the org chart The challenge with multi-agent systems.md>) · `multi-agent` · sierra
   Argues that orchestrator-plus-specialist-subagent architectures for customer-facing agents produce an 'agent swivel chair' failure mode, where no single sub-agent holds full conversational context; Sierra's alternative uses one agent with context engineering to progressively load journey-specific knowledge (orders, refunds, payments) while retaining full conversation history.
 - **2026-12-07** — [Train Inkling 2 Small and GLM-5.3-Flash for free: Personalize your LLM at scale](<../models/fine-tuning/Train Inkling 2 Small and GLM-5.3-Flash for free Personalize your LLM at scale.md>) · `fine-tuning` · fireworks

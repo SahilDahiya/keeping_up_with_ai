@@ -739,6 +739,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-21** — [Modal-Bench: measuring coding agent performance on production cloud workloads](<../evals-observability/benchmark-design/Modal-Bench measuring coding agent performance on production cloud workloads.md>) · `benchmark-design` · modal
+  Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes, training, and batch jobs that grades 30 coding agents on live services they build and deploy, scored on latency, throughput, reliability, and cost rather than static code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable 5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight models like GLM-5.4 traded some quality for efficiency.
 - **2026-12-18** — [Multi-cluster is where you start, not where you end up](<../infra-platform/gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
   Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<../evals-observability/evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs

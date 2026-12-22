@@ -1,10 +1,14 @@
 ---
 title: Web-based agent collaboration with dots
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: multi-agent
+secondary_topics:
+- prompt-engineering/context-engineering
+summary: OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant
+  and a site's own agent to collaborate across multiple visits, where the site's agent
+  must remember prior-visit context (like a previously quoted price) to decide whether
+  a later request can be fulfilled without asking the customer again.
 triage: null
 skip_reason: null
 source: openai-devs
@@ -12,7 +16,7 @@ url: https://developers.openai.com/blog/webmcp-with-dots/
 author: null
 published: '2026-12-21'
 fetched: '2026-12-22T06:06:39Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1033
 content_sha256: e21f20f97d2f626e7747afe13bb30d0258098d527d9993441da1b376b2310d23

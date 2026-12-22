@@ -1,7 +1,9 @@
 # baseten
 
-421 articles.
+422 articles.
 
+- **2026-12-21** — [How we secure sandbox network traffic](<../product-engineering/security/How we secure sandbox network traffic.md>) · `security` · baseten
+  Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring tool for detecting anomalous sandbox network activity.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<../product-engineering/security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten
   Baseten built Cartographer, a swarm of sandboxed agents that red-teams its codebase around the clock, and benchmarked cost per verified vulnerability across DeepSeek V4.1 Flash, GLM-5.3, GPT-6.2 Sol, Claude Mythos 5.2, Kimi K3.1 Pro, and Opus 5.5, finding DeepSeek roughly 100x cheaper per finding than frontier models.
 - **2026-12-16** — [How we built security observability across 100+ clusters](<../product-engineering/security/How we built security observability across 100+ clusters.md>) · `security` · baseten

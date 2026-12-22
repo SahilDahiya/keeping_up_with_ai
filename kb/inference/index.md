@@ -567,6 +567,10 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-21** — [Together AI adds native SkyPilot support for GPU Clusters](<../infra-platform/gpu-clusters/Together AI adds native SkyPilot support for GPU Clusters.md>) · `gpu-clusters` · together
+  Together AI adds native SkyPilot support for its GPU Clusters, letting SkyPilot schedule training, RL, batch inference, and serving jobs against a Together cluster's kubeconfig context with InfiniBand/NCCL auto-configured via network_tier: best, including LoRA-to-full-finetune recipes on H100/H200 nodes and SkyPilot Pools for queued batch inference.
+- **2026-12-21** — [How we manage the lifecycle of ZDR prompts](<../product-engineering/security/How we manage the lifecycle of ZDR prompts.md>) · `security` · together
+  Together AI details how Zero Data Retention is implemented across its inference pipeline's four stages (edge gateway, regional router, inference server, model workers), specifying what counts as ZDR-covered data (prompts, token IDs, KV cache tensors, routing hashes/embeddings) versus excluded billing usage data, and how KV cache entries are the one place inference data can outlive a single request.
 - **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<../models/benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks
   Fireworks benchmarks MiniMax M4 (2.74T total / 66B active parameter MoE, 1M-token context) against GPT-6.3 Astra, Gemini 4 Carbon/3.8 Flash and Grok 4.7 on LAB:Contracts, τ³-Banking, CorporateBench and RedlineBench, landing near the top of each leaderboard at 60-90% lower cost per task.
 - **2026-12-15** — [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<../models/releases/Phonon gets smaller open-sourcing three Text-to-Speech models from 12 MB to 22 MB.md>) · `releases` · huggingface

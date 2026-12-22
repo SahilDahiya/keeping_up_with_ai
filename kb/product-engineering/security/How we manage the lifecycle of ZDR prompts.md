@@ -1,10 +1,15 @@
 ---
 title: How we manage the lifecycle of ZDR prompts
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- inference/serving
+summary: Together AI details how Zero Data Retention is implemented across its inference
+  pipeline's four stages (edge gateway, regional router, inference server, model workers),
+  specifying what counts as ZDR-covered data (prompts, token IDs, KV cache tensors,
+  routing hashes/embeddings) versus excluded billing usage data, and how KV cache
+  entries are the one place inference data can outlive a single request.
 triage: null
 skip_reason: null
 source: together
@@ -12,7 +17,7 @@ url: https://www.together.ai/blog/zero-data-retention
 author: Vipul Ved Prakash
 published: '2026-12-21'
 fetched: '2026-12-22T06:06:43Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1167
 content_sha256: cfdcabcd46f3ed2f808f57c1a391c87870488262c896820cf794ab2339ef56e7

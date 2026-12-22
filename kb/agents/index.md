@@ -1,7 +1,9 @@
 # agents
 
-177 articles.
+178 articles.
 
+- **2026-12-21** — [Web-based agent collaboration with dots](<multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
+  OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
 - **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
   Sierra's Browser Tasks let agents complete work in UI-only systems (internal admin tools, partner portals) by running scripted or agentic browser automation in an isolated per-task cloud browser, invoked as a regular tool call; access is scoped to an approved site list and allowed actions, every step is audited, and Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
@@ -359,6 +361,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-21** — [How we secure sandbox network traffic](<../product-engineering/security/How we secure sandbox network traffic.md>) · `security` · baseten
+  Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring tool for detecting anomalous sandbox network activity.
 - **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<../models/fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface
   Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench Pro Hard solve rate.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<../product-engineering/security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten

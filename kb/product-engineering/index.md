@@ -1,7 +1,11 @@
 # product-engineering
 
-142 articles.
+144 articles.
 
+- **2026-12-21** — [How we manage the lifecycle of ZDR prompts](<security/How we manage the lifecycle of ZDR prompts.md>) · `security` · together
+  Together AI details how Zero Data Retention is implemented across its inference pipeline's four stages (edge gateway, regional router, inference server, model workers), specifying what counts as ZDR-covered data (prompts, token IDs, KV cache tensors, routing hashes/embeddings) versus excluded billing usage data, and how KV cache entries are the one place inference data can outlive a single request.
+- **2026-12-21** — [How we secure sandbox network traffic](<security/How we secure sandbox network traffic.md>) · `security` · baseten
+  Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring tool for detecting anomalous sandbox network activity.
 - **2026-12-18** — [Data Retention Controls and US-only processing on Fireworks](<security/Data Retention Controls and US-only processing on Fireworks.md>) · `security` · fireworks
   Fireworks adds account-wide governance controls: Data Retention Controls can block Responses API conversation storage, fine-tuning/training jobs, and model uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h) and speculative-decoding adaptation on traffic. A separate Inference and Dedicated Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints encrypted at rest with optional CMEK.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten

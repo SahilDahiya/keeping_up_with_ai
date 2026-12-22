@@ -1,7 +1,9 @@
 # openai-devs
 
-36 articles.
+37 articles.
 
+- **2026-12-21** — [Web-based agent collaboration with dots](<../agents/multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
+  OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<../agents/tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
   A case study of using GPT-6.3 Astra in Codex's Persistent mode to build Afterlight, a photorealistic Three.js/WebGL browser game: Astra wrote a C++ path tracer to bake global illumination into lightmaps, GLSL shaders for dynamic puddle and flashlight reflections, and divided a second level across subagents handling rooms, water, toys, lighting, and sound.
 - **2026-12-11** — [Evaluating and tuning GPT-Live conversations with Audio Understanding](<../evals-observability/evaluation/Evaluating and tuning GPT-Live conversations with Audio Understanding.md>) · `evaluation` · openai-devs

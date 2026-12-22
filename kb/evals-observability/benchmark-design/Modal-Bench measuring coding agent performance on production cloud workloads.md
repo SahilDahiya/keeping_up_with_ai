@@ -1,10 +1,16 @@
 ---
 title: 'Modal-Bench: measuring coding agent performance on production cloud workloads'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: benchmark-design
+secondary_topics:
+- models/benchmarks
+summary: Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes,
+  training, and batch jobs that grades 30 coding agents on live services they build
+  and deploy, scored on latency, throughput, reliability, and cost rather than static
+  code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable
+  5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight
+  models like GLM-5.4 traded some quality for efficiency.
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +18,7 @@ url: https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-pr
 author: Jing-Jing Li
 published: '2026-12-21'
 fetched: '2026-12-22T06:06:46Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1334
 content_sha256: 15e2896f8170e44a3456194d2ca32fcdb63dd80aad252a87fdaa1b4b22757e48

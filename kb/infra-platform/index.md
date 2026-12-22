@@ -1,7 +1,9 @@
 # infra-platform
 
-106 articles.
+107 articles.
 
+- **2026-12-21** — [Together AI adds native SkyPilot support for GPU Clusters](<gpu-clusters/Together AI adds native SkyPilot support for GPU Clusters.md>) · `gpu-clusters` · together
+  Together AI adds native SkyPilot support for its GPU Clusters, letting SkyPilot schedule training, RL, batch inference, and serving jobs against a Together cluster's kubeconfig context with InfiniBand/NCCL auto-configured via network_tier: best, including LoRA-to-full-finetune recipes on H100/H200 nodes and SkyPilot Pools for queued batch inference.
 - **2026-12-18** — [Multi-cluster is where you start, not where you end up](<gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together
   Together AI explains why fine-tuning infrastructure is multi-cluster from day one (InfiniBand doesn't span data centers) and describes its portable dataplane (Flyte, Volcano, the Kubeflow training operator) installed per-cluster from a single registry entry, with Together GPU Clusters resizing clusters on demand based on queue depth rather than utilization so idle headroom defaults to zero.
 - **2026-12-16** — [How Inductive runs fast, isolated FEP simulations at scale on Modal](<gpu-clusters/How Inductive runs fast, isolated FEP simulations at scale on Modal.md>) · `gpu-clusters` · modal

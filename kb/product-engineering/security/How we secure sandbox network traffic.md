@@ -1,10 +1,14 @@
 ---
 title: How we secure sandbox network traffic
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- agents/harness
+summary: Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate
+  guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector
+  Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring
+  tool for detecting anomalous sandbox network activity.
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +16,7 @@ url: https://www.baseten.co/blog/how-we-secure-sandbox-network-traffic/
 author: Mathis Joffre; Jonathan Kunder; Chloe Florit
 published: '2026-12-21'
 fetched: '2026-12-22T06:06:33Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 868
 content_sha256: ee55736640403b28dc18a7b5e8a5205b42cdbbf87dbe0122344f091595d4b43f
