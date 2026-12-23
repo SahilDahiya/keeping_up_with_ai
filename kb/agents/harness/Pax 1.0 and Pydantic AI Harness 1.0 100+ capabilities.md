@@ -1,10 +1,15 @@
 ---
 title: 'Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- infra-platform/deployment
+summary: Pydantic AI ships Pax 1.0 and Harness 1.0, a terminal coding-agent harness
+  built on a type-safe plugin/Capabilities architecture, a custom lightweight TUI
+  engine (Termflow, two dependencies) and a /workspace sandbox abstraction spanning
+  Modal, E2B, Daytona and Kubernetes, letting the author run 50-100 parallel coding
+  agents remotely while the agentic loop stays local.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +17,7 @@ url: https://pydantic.dev/articles/pax-harness-1-0
 author: Michael Pfaffenberger
 published: '2026-12-18'
 fetched: '2026-12-23T06:12:08Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 4880
 content_sha256: 92b5aa339dcc8319a6e6091da274574902bfa7c7e14b374e1ea906f3fc008640

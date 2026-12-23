@@ -355,6 +355,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
+  Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<../models/fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface
   Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench Pro Hard solve rate.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<../product-engineering/security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten

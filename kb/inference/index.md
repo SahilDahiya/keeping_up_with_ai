@@ -1,7 +1,9 @@
 # inference
 
-281 articles.
+282 articles.
 
+- **2026-12-22** — [Cost-efficient inference for background agents with Flex and Spot](<optimization/Cost-efficient inference for background agents with Flex and Spot.md>) · `optimization` · fireworks
+  Fireworks launches Flex and Spot serving modes that cut background-agent inference cost by trading latency/preemption guarantees for price (each 50% off Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash 1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between Nov 19 and Dec 10.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal
   Modal's kernel engineers build a roofline model for NVIDIA's Rubin GPUs (Vera Rubin vs. Blackwell Ultra: ~2.3x NVFP4 tensor-core bandwidth, ~2.4x HBM bandwidth, similar FLOPs/byte ridge point) and detail the kernel-level work behind their SGLang-served Kimi K3.1 Pro deployment, measured in tokens per megawatt at p90 interactivity.
 - **2026-12-02** — [DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks](<optimization/DeepSeek V4.1 Flash 1017 Ultra-fast is now generally available on Fireworks.md>) · `optimization` · fireworks

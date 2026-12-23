@@ -1,7 +1,11 @@
 # baseten
 
-422 articles.
+424 articles.
 
+- **2026-12-22** — [How many GPUs does reinforcement learning take?](<../models/reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten
+  Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s (-58%) by trading rollout latency for decode throughput.
+- **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
+  Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-21** — [How we secure sandbox network traffic](<../product-engineering/security/How we secure sandbox network traffic.md>) · `security` · baseten
   Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring tool for detecting anomalous sandbox network activity.
 - **2026-12-18** — [How we use agent swarms to find vulnerabilities](<../product-engineering/security/How we use agent swarms to find vulnerabilities.md>) · `security` · baseten

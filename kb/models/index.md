@@ -1,7 +1,11 @@
 # models
 
-367 articles.
+369 articles.
 
+- **2026-12-22** — [How many GPUs does reinforcement learning take?](<reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten
+  Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s (-58%) by trading rollout latency for decode throughput.
+- **2026-12-21** — [Getting better performance per dollar with MiniMax M4](<benchmarks/Getting better performance per dollar with MiniMax M4.md>) · `benchmarks` · fireworks
+  Benchmarks MiniMax M4 against closed models on Fireworks' Specialized Intelligence Index: it matches GPT-6.3 Astra's 53.8% on Sierra's tau3-Banking at a tenth of the per-task cost ($0.16 vs $1.62), and routing M4's missed coding tasks to GPT-6.3 Astra lifts DeepSWE solve rate from 78% to 88% at $2.83/task versus $6.98 for Astra alone.
 - **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface
   Hugging Face trained a single LoRA harness adapter for Qwen4-35B-A3B that works across the Pi coding agent's low/high/xhigh reasoning levels, using TRL's AsyncGRPOTrainer with a per-effort GRPO loss on UltraTerminal tasks; at `high` effort it uses 21% fewer output tokens than the base model while both hit a 69.3% SWE-bench Pro Hard solve rate.
 - **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks

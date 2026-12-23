@@ -1,7 +1,9 @@
 # product-engineering
 
-144 articles.
+145 articles.
 
+- **2026-12-22** — [How we build (and build for) internal agents at Baseten](<case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
+  Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-21** — [How we manage the lifecycle of ZDR prompts](<security/How we manage the lifecycle of ZDR prompts.md>) · `security` · together
   Together AI details how Zero Data Retention is implemented across its inference pipeline's four stages (edge gateway, regional router, inference server, model workers), specifying what counts as ZDR-covered data (prompts, token IDs, KV cache tensors, routing hashes/embeddings) versus excluded billing usage data, and how KV cache entries are the one place inference data can outlive a single request.
 - **2026-12-21** — [How we secure sandbox network traffic](<security/How we secure sandbox network traffic.md>) · `security` · baseten

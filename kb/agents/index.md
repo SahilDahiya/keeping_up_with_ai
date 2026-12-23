@@ -1,9 +1,11 @@
 # agents
 
-178 articles.
+179 articles.
 
 - **2026-12-21** — [Web-based agent collaboration with dots](<multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
   OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
+- **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic
+  Pydantic AI ships Pax 1.0 and Harness 1.0, a terminal coding-agent harness built on a type-safe plugin/Capabilities architecture, a custom lightweight TUI engine (Termflow, two dependencies) and a /workspace sandbox abstraction spanning Modal, E2B, Daytona and Kubernetes, letting the author run 50-100 parallel coding agents remotely while the agentic loop stays local.
 - **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
   Sierra's Browser Tasks let agents complete work in UI-only systems (internal admin tools, partner portals) by running scripted or agentic browser automation in an isolated per-task cloud browser, invoked as a regular tool call; access is scoped to an approved site list and allowed actions, every step is audited, and Ghostwriter builds/maintains tasks from an SOP, screen recording, or short description.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
@@ -361,6 +363,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
+  Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-21** — [How we secure sandbox network traffic](<../product-engineering/security/How we secure sandbox network traffic.md>) · `security` · baseten
   Baseten explains how it isolates agent sandboxes with Carbon microVMs (separate guest kernels per sandbox) and enforces per-sandbox firewall rules via VPP (Vector Packet Processing) instead of the host kernel, plus Prism, their internal traffic-monitoring tool for detecting anomalous sandbox network activity.
 - **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<../models/fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface

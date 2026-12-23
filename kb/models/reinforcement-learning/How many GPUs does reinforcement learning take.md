@@ -1,10 +1,15 @@
 ---
 title: How many GPUs does reinforcement learning take?
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: reinforcement-learning
+secondary_topics:
+- infra-platform/gpu-clusters
+- infra-platform/cost
+summary: Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox
+  rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full
+  fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s
+  (-58%) by trading rollout latency for decode throughput.
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +17,7 @@ url: https://www.baseten.co/blog/how-many-gpus-does-reinforcement-learning-take/
 author: Philip Kiely; Paras Stefanopoulos
 published: '2026-12-22'
 fetched: '2026-12-23T06:06:03Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1722
 content_sha256: 70c27d00e7e6b5ec00acb3b5fc1be923d10ec66a4c3d21e269f849e915574f80

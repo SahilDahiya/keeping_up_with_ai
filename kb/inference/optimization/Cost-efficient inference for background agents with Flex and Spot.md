@@ -1,10 +1,15 @@
 ---
 title: Cost-efficient inference for background agents with Flex and Spot
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: inference
+subtopic: optimization
+secondary_topics:
+- infra-platform/cost
+summary: Fireworks launches Flex and Spot serving modes that cut background-agent
+  inference cost by trading latency/preemption guarantees for price (each 50% off
+  Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash
+  1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between
+  Nov 19 and Dec 10.
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/flex-spot-generally-available
 author: null
 published: '2026-12-22'
 fetched: '2026-12-23T06:06:14Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1372
 content_sha256: 334714bbed4e6947d6279f703d1513b053d8255f02f1b195fa1730c4144370e0

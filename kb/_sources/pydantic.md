@@ -1,7 +1,9 @@
 # pydantic
 
-69 articles.
+70 articles.
 
+- **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<../agents/harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic
+  Pydantic AI ships Pax 1.0 and Harness 1.0, a terminal coding-agent harness built on a type-safe plugin/Capabilities architecture, a custom lightweight TUI engine (Termflow, two dependencies) and a /workspace sandbox abstraction spanning Modal, E2B, Daytona and Kubernetes, letting the author run 50-100 parallel coding agents remotely while the agentic loop stays local.
 - **2026-12-16** — [Frontend Observability and RUM](<../evals-observability/tracing/Frontend Observability and RUM.md>) · `tracing` · pydantic
   Pydantic Logfire ships Frontend Observability and Real User Monitoring: page loads, Core Web Vitals (LCP/INP/CLS at p75), slow interactions/requests, and (in early access) session replay, source maps and CSP monitoring, all joined to backend traces in one timeline instead of a separate browser-tooling stack.
 - **2026-12-10** — [From Claude Code skills to domain-specific agents with Pax](<../agents/harness/From Claude Code skills to domain-specific agents with Pax.md>) · `harness` · pydantic

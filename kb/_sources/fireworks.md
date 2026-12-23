@@ -1,7 +1,11 @@
 # fireworks
 
-210 articles.
+212 articles.
 
+- **2026-12-22** — [Cost-efficient inference for background agents with Flex and Spot](<../inference/optimization/Cost-efficient inference for background agents with Flex and Spot.md>) · `optimization` · fireworks
+  Fireworks launches Flex and Spot serving modes that cut background-agent inference cost by trading latency/preemption guarantees for price (each 50% off Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash 1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between Nov 19 and Dec 10.
+- **2026-12-21** — [Getting better performance per dollar with MiniMax M4](<../models/benchmarks/Getting better performance per dollar with MiniMax M4.md>) · `benchmarks` · fireworks
+  Benchmarks MiniMax M4 against closed models on Fireworks' Specialized Intelligence Index: it matches GPT-6.3 Astra's 53.8% on Sierra's tau3-Banking at a tenth of the per-task cost ($0.16 vs $1.62), and routing M4's missed coding tasks to GPT-6.3 Astra lifts DeepSWE solve rate from 78% to 88% at $2.83/task versus $6.98 for Astra alone.
 - **2026-12-18** — [Data Retention Controls and US-only processing on Fireworks](<../product-engineering/security/Data Retention Controls and US-only processing on Fireworks.md>) · `security` · fireworks
   Fireworks adds account-wide governance controls: Data Retention Controls can block Responses API conversation storage, fine-tuning/training jobs, and model uploads, while ZDR still exempts a per-account prompt cache (deleted within 24h) and speculative-decoding adaptation on traffic. A separate Inference and Dedicated Training Location control enforces US-only processing by routing requests to us.api.fireworks.ai (403s elsewhere), with training rollout data deleted within 6h and promoted checkpoints encrypted at rest with optional CMEK.
 - **2026-12-16** — [MiniMax M4 on Fireworks: price-performance for professional work](<../models/benchmarks/MiniMax M4 on Fireworks price-performance for professional work.md>) · `benchmarks` · fireworks

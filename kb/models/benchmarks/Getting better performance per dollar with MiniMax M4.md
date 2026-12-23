@@ -1,10 +1,15 @@
 ---
 title: Getting better performance per dollar with MiniMax M4
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: benchmarks
+secondary_topics:
+- infra-platform/cost
+summary: 'Benchmarks MiniMax M4 against closed models on Fireworks'' Specialized Intelligence
+  Index: it matches GPT-6.3 Astra''s 53.8% on Sierra''s tau3-Banking at a tenth of
+  the per-task cost ($0.16 vs $1.62), and routing M4''s missed coding tasks to GPT-6.3
+  Astra lifts DeepSWE solve rate from 78% to 88% at $2.83/task versus $6.98 for Astra
+  alone.'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/minimax-m4-agent-performance-and-cost
 author: null
 published: '2026-12-21'
 fetched: '2026-12-23T06:06:12Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1884
 content_sha256: 9092b4773e5675a57c8461b781381391d33518a2520a819bdad5025386d4225d

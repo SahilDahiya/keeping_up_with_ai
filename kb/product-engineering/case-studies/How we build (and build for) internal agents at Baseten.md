@@ -1,10 +1,16 @@
 ---
 title: How we build (and build for) internal agents at Baseten
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: case-studies
+secondary_topics:
+- agents/harness
+- evals-observability/evaluation
+summary: 'Baseten''s lessons from building internal, event-driven agents for its sales/FDE
+  org: ETL unstructured Slack/incident.io data into BigQuery before agents query it,
+  layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via
+  an MCP gateway), and treat prompts and evals as the product with golden examples
+  and regression suites.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +18,7 @@ url: https://www.baseten.co/blog/how-we-build-and-build-for-internal-agents-at-b
 author: Alex Ker; Ben Levitt; Zak Keener
 published: '2026-12-22'
 fetched: '2026-12-23T06:06:06Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2048
 content_sha256: d043c38b07d6bcf415232d51bc4fa980e24cb9bf8e4def6508c953dbc684350d
