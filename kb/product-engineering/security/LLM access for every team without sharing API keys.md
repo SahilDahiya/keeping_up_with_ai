@@ -1,10 +1,15 @@
 ---
 title: LLM access for every team without sharing API keys
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- infra-platform/cost
+summary: Shows how to give each team its own Pydantic AI Gateway key, so provider
+  API keys are never shared, with stacking daily/weekly/monthly/total dollar spending
+  limits per key, project, member and organization that return a 403 once exceeded;
+  demonstrated with a 3-team test where a $1 lifetime cap on one key stopped it at
+  $1.03.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +17,7 @@ url: https://pydantic.dev/articles/llm-access-without-shared-api-keys
 author: Laís Carvalho
 published: '2026-12-22'
 fetched: '2026-12-24T06:12:19Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 2050
 content_sha256: 3595152c35462c84c3cd8d1bb674f48963f394cdf82b0daa034604029a521c70

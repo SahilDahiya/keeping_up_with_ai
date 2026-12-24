@@ -363,6 +363,12 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-23** — [Open models are changing the economics of AI agents](<../models/benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
+  Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
+- **2026-12-23** — [Inference engineering for decision models](<../inference/serving/Inference engineering for decision models.md>) · `serving` · baseten
+  Explains how Baseten serves prefill-only 'decision models' (2B-31B params, e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and sub-60s cold starts via the Baseten Delivery Network.
+- **2026-12-23** — [How to choose the right LLM for your AI agent](<../evals-observability/benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic
+  Pydantic built six custom agent benchmarks (billing ops, customer support, SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals, scored by exact match or four-judge panels, to rank 264 models by price and score in a public registry; running the same tools in 'code mode' raised scores and cut cost per task by 31% for most closed frontier models but lowered scores for most open-weight models.
 - **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
   Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-21** — [How we secure sandbox network traffic](<../product-engineering/security/How we secure sandbox network traffic.md>) · `security` · baseten

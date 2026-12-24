@@ -1,7 +1,9 @@
 # fireworks
 
-212 articles.
+213 articles.
 
+- **2026-12-23** — [Open models are changing the economics of AI agents](<../models/benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
+  Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
 - **2026-12-22** — [Cost-efficient inference for background agents with Flex and Spot](<../inference/optimization/Cost-efficient inference for background agents with Flex and Spot.md>) · `optimization` · fireworks
   Fireworks launches Flex and Spot serving modes that cut background-agent inference cost by trading latency/preemption guarantees for price (each 50% off Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash 1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between Nov 19 and Dec 10.
 - **2026-12-21** — [Getting better performance per dollar with MiniMax M4](<../models/benchmarks/Getting better performance per dollar with MiniMax M4.md>) · `benchmarks` · fireworks

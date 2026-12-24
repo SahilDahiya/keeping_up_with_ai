@@ -1,7 +1,9 @@
 # baseten
 
-424 articles.
+425 articles.
 
+- **2026-12-23** — [Inference engineering for decision models](<../inference/serving/Inference engineering for decision models.md>) · `serving` · baseten
+  Explains how Baseten serves prefill-only 'decision models' (2B-31B params, e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and sub-60s cold starts via the Baseten Delivery Network.
 - **2026-12-22** — [How many GPUs does reinforcement learning take?](<../models/reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten
   Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s (-58%) by trading rollout latency for decode throughput.
 - **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten

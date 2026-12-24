@@ -219,10 +219,14 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-23** — [Open models are changing the economics of AI agents](<../models/benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
+  Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
 - **2026-12-22** — [How many GPUs does reinforcement learning take?](<../models/reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten
   Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s (-58%) by trading rollout latency for decode throughput.
 - **2026-12-22** — [Cost-efficient inference for background agents with Flex and Spot](<../inference/optimization/Cost-efficient inference for background agents with Flex and Spot.md>) · `optimization` · fireworks
   Fireworks launches Flex and Spot serving modes that cut background-agent inference cost by trading latency/preemption guarantees for price (each 50% off Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash 1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between Nov 19 and Dec 10.
+- **2026-12-22** — [LLM access for every team without sharing API keys](<../product-engineering/security/LLM access for every team without sharing API keys.md>) · `security` · pydantic
+  Shows how to give each team its own Pydantic AI Gateway key, so provider API keys are never shared, with stacking daily/weekly/monthly/total dollar spending limits per key, project, member and organization that return a 403 once exceeded; demonstrated with a 3-team test where a $1 lifetime cap on one key stopped it at $1.03.
 - **2026-12-21** — [Getting better performance per dollar with MiniMax M4](<../models/benchmarks/Getting better performance per dollar with MiniMax M4.md>) · `benchmarks` · fireworks
   Benchmarks MiniMax M4 against closed models on Fireworks' Specialized Intelligence Index: it matches GPT-6.3 Astra's 53.8% on Sierra's tau3-Banking at a tenth of the per-task cost ($0.16 vs $1.62), and routing M4's missed coding tasks to GPT-6.3 Astra lifts DeepSWE solve rate from 78% to 88% at $2.83/task versus $6.98 for Astra alone.
 - **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<../agents/harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic

@@ -1,7 +1,9 @@
 # models
 
-369 articles.
+370 articles.
 
+- **2026-12-23** — [Open models are changing the economics of AI agents](<benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
+  Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
 - **2026-12-22** — [How many GPUs does reinforcement learning take?](<reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten
   Walks through napkin-math GPU fleet sizing for RL post-training (trainer/orchestrator/inference/sandbox rollout loop, GRPO over 1024 rollouts), then shows how switching a GLM 5.3 full fine-tune from synchronous to async RL cuts the required fleet from 536 to 224 B200s (-58%) by trading rollout latency for decode throughput.
 - **2026-12-21** — [Getting better performance per dollar with MiniMax M4](<benchmarks/Getting better performance per dollar with MiniMax M4.md>) · `benchmarks` · fireworks
@@ -743,6 +745,10 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-23** — [Inference engineering for decision models](<../inference/serving/Inference engineering for decision models.md>) · `serving` · baseten
+  Explains how Baseten serves prefill-only 'decision models' (2B-31B params, e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and sub-60s cold starts via the Baseten Delivery Network.
+- **2026-12-23** — [How to choose the right LLM for your AI agent](<../evals-observability/benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic
+  Pydantic built six custom agent benchmarks (billing ops, customer support, SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals, scored by exact match or four-judge panels, to rank 264 models by price and score in a public registry; running the same tools in 'code mode' raised scores and cut cost per task by 31% for most closed frontier models but lowered scores for most open-weight models.
 - **2026-12-21** — [Modal-Bench: measuring coding agent performance on production cloud workloads](<../evals-observability/benchmark-design/Modal-Bench measuring coding agent performance on production cloud workloads.md>) · `benchmark-design` · modal
   Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes, training, and batch jobs that grades 30 coding agents on live services they build and deploy, scored on latency, throughput, reliability, and cost rather than static code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable 5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight models like GLM-5.4 traded some quality for efficiency.
 - **2026-12-18** — [Multi-cluster is where you start, not where you end up](<../infra-platform/gpu-clusters/Multi-cluster is where you start, not where you end up.md>) · `gpu-clusters` · together

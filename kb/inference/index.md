@@ -1,7 +1,9 @@
 # inference
 
-282 articles.
+283 articles.
 
+- **2026-12-23** — [Inference engineering for decision models](<serving/Inference engineering for decision models.md>) · `serving` · baseten
+  Explains how Baseten serves prefill-only 'decision models' (2B-31B params, e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and sub-60s cold starts via the Baseten Delivery Network.
 - **2026-12-22** — [Cost-efficient inference for background agents with Flex and Spot](<optimization/Cost-efficient inference for background agents with Flex and Spot.md>) · `optimization` · fireworks
   Fireworks launches Flex and Spot serving modes that cut background-agent inference cost by trading latency/preemption guarantees for price (each 50% off Standard, stacking to 84% off peak with free cached input on DeepSeek V4.1 Flash 1214 Flex); Flex and Spot processed over 110 trillion tokens across 190+ teams between Nov 19 and Dec 10.
 - **2026-12-08** — [Reprogramming kernels for Rubin](<kernels/Reprogramming kernels for Rubin.md>) · `kernels` · modal

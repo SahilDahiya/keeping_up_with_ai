@@ -1,10 +1,16 @@
 ---
 title: Inference engineering for decision models
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: inference
+subtopic: serving
+secondary_topics:
+- models/architectures
+- agents/tool-use
+summary: 'Explains how Baseten serves prefill-only ''decision models'' (2B-31B params,
+  e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal
+  layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms
+  latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and
+  sub-60s cold starts via the Baseten Delivery Network.'
 triage: null
 skip_reason: null
 source: baseten
@@ -12,7 +18,7 @@ url: https://www.baseten.co/blog/inference-engineering-for-decision-models/
 author: Philip Kiely; Michael Feil
 published: '2026-12-23'
 fetched: '2026-12-24T06:06:12Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1340
 content_sha256: 62e245eefd9edcd4f02e51e000e698c63a4301dd919a95adbfbd1330090c242e

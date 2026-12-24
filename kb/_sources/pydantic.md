@@ -1,7 +1,11 @@
 # pydantic
 
-70 articles.
+72 articles.
 
+- **2026-12-23** — [How to choose the right LLM for your AI agent](<../evals-observability/benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic
+  Pydantic built six custom agent benchmarks (billing ops, customer support, SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals, scored by exact match or four-judge panels, to rank 264 models by price and score in a public registry; running the same tools in 'code mode' raised scores and cut cost per task by 31% for most closed frontier models but lowered scores for most open-weight models.
+- **2026-12-22** — [LLM access for every team without sharing API keys](<../product-engineering/security/LLM access for every team without sharing API keys.md>) · `security` · pydantic
+  Shows how to give each team its own Pydantic AI Gateway key, so provider API keys are never shared, with stacking daily/weekly/monthly/total dollar spending limits per key, project, member and organization that return a 403 once exceeded; demonstrated with a 3-team test where a $1 lifetime cap on one key stopped it at $1.03.
 - **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<../agents/harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic
   Pydantic AI ships Pax 1.0 and Harness 1.0, a terminal coding-agent harness built on a type-safe plugin/Capabilities architecture, a custom lightweight TUI engine (Termflow, two dependencies) and a /workspace sandbox abstraction spanning Modal, E2B, Daytona and Kubernetes, letting the author run 50-100 parallel coding agents remotely while the agentic loop stays local.
 - **2026-12-16** — [Frontend Observability and RUM](<../evals-observability/tracing/Frontend Observability and RUM.md>) · `tracing` · pydantic

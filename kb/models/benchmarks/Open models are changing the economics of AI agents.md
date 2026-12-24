@@ -1,10 +1,17 @@
 ---
 title: Open models are changing the economics of AI agents
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: benchmarks
+secondary_topics:
+- agents/tool-use
+- infra-platform/cost
+summary: Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini
+  4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding
+  comparable agentic coding and vulnerability-scanning results at up to 98% lower
+  inference cost, while showing that gains come partly from more parallel tool calls
+  and that higher completion rates can hide regressions, such as 284 attempts to call
+  nonexistent tools in one banking-agent benchmark.
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +19,7 @@ url: https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of
 author: null
 published: '2026-12-23'
 fetched: '2026-12-24T06:06:22Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1625
 content_sha256: 789d0c419c9b573796ec1d2ce7fc9f9dd555ee511ddec70f0692936302f29f5c

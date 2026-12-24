@@ -1,10 +1,17 @@
 ---
 title: How to choose the right LLM for your AI agent
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: benchmark-design
+secondary_topics:
+- models/benchmarks
+- agents/tool-use
+summary: Pydantic built six custom agent benchmarks (billing ops, customer support,
+  SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals,
+  scored by exact match or four-judge panels, to rank 264 models by price and score
+  in a public registry; running the same tools in 'code mode' raised scores and cut
+  cost per task by 31% for most closed frontier models but lowered scores for most
+  open-weight models.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +19,7 @@ url: https://pydantic.dev/articles/how-to-choose-an-llm-for-ai-agents
 author: Samuel Colvin
 published: '2026-12-23'
 fetched: '2026-12-24T06:12:17Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3889
 content_sha256: d3bb43acd29f21718e96040e21eef49628f4e4c168b8be5866a58b4c1276da2f
