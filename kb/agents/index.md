@@ -1,7 +1,9 @@
 # agents
 
-179 articles.
+180 articles.
 
+- **2026-12-24** — [Bitter Lesson-proof primitives for trustworthy AI agents](<harness/Bitter Lesson-proof primitives for trustworthy AI agents.md>) · `harness` · pydantic
+  Argues the Bitter Lesson (citing Microsoft's Freehand harness paper) is hollowing out behavior-scaffolding harnesses, so Pydantic AI Harness/Pax 1.0 instead focus on keeping an agent's message-history 'world model' accurate; introduces new primitives (typed CapabilityPart authority levels of operator/user/none, @agent.state/@capability.state) so harnesses and gateways stop silently dropping or downgrading mid-conversation system messages in ways that create privilege-escalation and prompt-injection risk.
 - **2026-12-21** — [Web-based agent collaboration with dots](<multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
   OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
 - **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic

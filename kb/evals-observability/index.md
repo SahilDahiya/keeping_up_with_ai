@@ -1,9 +1,11 @@
 # evals-observability
 
-176 articles.
+177 articles.
 
 - **2026-12-23** — [How to choose the right LLM for your AI agent](<benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic
   Pydantic built six custom agent benchmarks (billing ops, customer support, SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals, scored by exact match or four-judge panels, to rank 264 models by price and score in a public registry; running the same tools in 'code mode' raised scores and cut cost per task by 31% for most closed frontier models but lowered scores for most open-weight models.
+- **2026-12-23** — [AI agent quality gates: block releases when evals fail](<evaluation/AI agent quality gates block releases when evals fail.md>) · `evaluation` · pydantic
+  Walks through wiring a Pydantic Evals pytest dataset into GitHub Actions as a required status check that blocks releases of a Claude Haiku 5.5 support agent when evals fail; two one-line prompt edits that broke a four-line refund policy still passed a 90%-pass-rate gate (lowest run 98.96%), showing why gates need zero-tolerance thresholds and multiple runs per case rather than a single aggregate score.
 - **2026-12-21** — [Modal-Bench: measuring coding agent performance on production cloud workloads](<benchmark-design/Modal-Bench measuring coding agent performance on production cloud workloads.md>) · `benchmark-design` · modal
   Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes, training, and batch jobs that grades 30 coding agents on live services they build and deploy, scored on latency, throughput, reliability, and cost rather than static code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable 5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight models like GLM-5.4 traded some quality for efficiency.
 - **2026-12-16** — [Frontend Observability and RUM](<tracing/Frontend Observability and RUM.md>) · `tracing` · pydantic

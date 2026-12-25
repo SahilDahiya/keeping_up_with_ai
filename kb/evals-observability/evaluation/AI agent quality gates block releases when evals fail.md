@@ -1,10 +1,15 @@
 ---
 title: 'AI agent quality gates: block releases when evals fail'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: evals-observability
+subtopic: evaluation
+secondary_topics:
+- infra-platform/deployment
+summary: Walks through wiring a Pydantic Evals pytest dataset into GitHub Actions
+  as a required status check that blocks releases of a Claude Haiku 5.5 support agent
+  when evals fail; two one-line prompt edits that broke a four-line refund policy
+  still passed a 90%-pass-rate gate (lowest run 98.96%), showing why gates need zero-tolerance
+  thresholds and multiple runs per case rather than a single aggregate score.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +17,7 @@ url: https://pydantic.dev/articles/ai-agent-quality-gates
 author: Laís Carvalho
 published: '2026-12-23'
 fetched: '2026-12-25T06:12:28Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 3015
 content_sha256: 06ae154ee198d200a7d25e67344658c6999290b5b4c3189d8de248c035625f48

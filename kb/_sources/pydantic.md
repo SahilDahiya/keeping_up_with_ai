@@ -1,9 +1,13 @@
 # pydantic
 
-72 articles.
+74 articles.
 
+- **2026-12-24** — [Bitter Lesson-proof primitives for trustworthy AI agents](<../agents/harness/Bitter Lesson-proof primitives for trustworthy AI agents.md>) · `harness` · pydantic
+  Argues the Bitter Lesson (citing Microsoft's Freehand harness paper) is hollowing out behavior-scaffolding harnesses, so Pydantic AI Harness/Pax 1.0 instead focus on keeping an agent's message-history 'world model' accurate; introduces new primitives (typed CapabilityPart authority levels of operator/user/none, @agent.state/@capability.state) so harnesses and gateways stop silently dropping or downgrading mid-conversation system messages in ways that create privilege-escalation and prompt-injection risk.
 - **2026-12-23** — [How to choose the right LLM for your AI agent](<../evals-observability/benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic
   Pydantic built six custom agent benchmarks (billing ops, customer support, SQL planning, deck building, structured output, LLM-as-judge) with Pydantic Evals, scored by exact match or four-judge panels, to rank 264 models by price and score in a public registry; running the same tools in 'code mode' raised scores and cut cost per task by 31% for most closed frontier models but lowered scores for most open-weight models.
+- **2026-12-23** — [AI agent quality gates: block releases when evals fail](<../evals-observability/evaluation/AI agent quality gates block releases when evals fail.md>) · `evaluation` · pydantic
+  Walks through wiring a Pydantic Evals pytest dataset into GitHub Actions as a required status check that blocks releases of a Claude Haiku 5.5 support agent when evals fail; two one-line prompt edits that broke a four-line refund policy still passed a 90%-pass-rate gate (lowest run 98.96%), showing why gates need zero-tolerance thresholds and multiple runs per case rather than a single aggregate score.
 - **2026-12-22** — [LLM access for every team without sharing API keys](<../product-engineering/security/LLM access for every team without sharing API keys.md>) · `security` · pydantic
   Shows how to give each team its own Pydantic AI Gateway key, so provider API keys are never shared, with stacking daily/weekly/monthly/total dollar spending limits per key, project, member and organization that return a 403 once exceeded; demonstrated with a 3-team test where a $1 lifetime cap on one key stopped it at $1.03.
 - **2026-12-18** — [Pax 1.0 and Pydantic AI Harness 1.0: 100+ capabilities](<../agents/harness/Pax 1.0 and Pydantic AI Harness 1.0 100+ capabilities.md>) · `harness` · pydantic

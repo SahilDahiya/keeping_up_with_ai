@@ -1,10 +1,16 @@
 ---
 title: Bitter Lesson-proof primitives for trustworthy AI agents
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: harness
+secondary_topics:
+- product-engineering/security
+summary: Argues the Bitter Lesson (citing Microsoft's Freehand harness paper) is hollowing
+  out behavior-scaffolding harnesses, so Pydantic AI Harness/Pax 1.0 instead focus
+  on keeping an agent's message-history 'world model' accurate; introduces new primitives
+  (typed CapabilityPart authority levels of operator/user/none, @agent.state/@capability.state)
+  so harnesses and gateways stop silently dropping or downgrading mid-conversation
+  system messages in ways that create privilege-escalation and prompt-injection risk.
 triage: null
 skip_reason: null
 source: pydantic
@@ -12,7 +18,7 @@ url: https://pydantic.dev/articles/trustworthy-agent-primitives
 author: Douwe Maan
 published: '2026-12-24'
 fetched: '2026-12-25T06:12:26Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 7201
 content_sha256: 7320ea20f65e0b8e6da9db4b1ac3c4bd7203311b7a75c15d11716223731cf403

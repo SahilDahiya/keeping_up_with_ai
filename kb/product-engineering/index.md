@@ -297,6 +297,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-24** — [Bitter Lesson-proof primitives for trustworthy AI agents](<../agents/harness/Bitter Lesson-proof primitives for trustworthy AI agents.md>) · `harness` · pydantic
+  Argues the Bitter Lesson (citing Microsoft's Freehand harness paper) is hollowing out behavior-scaffolding harnesses, so Pydantic AI Harness/Pax 1.0 instead focus on keeping an agent's message-history 'world model' accurate; introduces new primitives (typed CapabilityPart authority levels of operator/user/none, @agent.state/@capability.state) so harnesses and gateways stop silently dropping or downgrading mid-conversation system messages in ways that create privilege-escalation and prompt-injection risk.
 - **2026-12-16** — [How Inductive runs fast, isolated FEP simulations at scale on Modal](<../infra-platform/gpu-clusters/How Inductive runs fast, isolated FEP simulations at scale on Modal.md>) · `gpu-clusters` · modal
   Inductive Bio built its free-energy-perturbation binding-affinity simulation service on Modal using the TMD molecular dynamics engine, cutting turnaround from overnight to 1-3 hours by elastically scaling bursty jobs across hundreds of GPUs while giving each biotech customer a dedicated, zero-data-retention Modal environment for IP isolation.
 - **2026-12-15** — [Browser Tasks: Your agent can now finish the job in the systems your team logs into](<../agents/computer-use/Browser Tasks Your agent can now finish the job in the systems your team logs into.md>) · `computer-use` · sierra
