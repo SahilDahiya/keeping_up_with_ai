@@ -1,10 +1,16 @@
 ---
 title: How to make your 3D worlds sound better
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: agents
+subtopic: tool-use
+secondary_topics:
+- models/multimodal
+- product-engineering/case-studies
+summary: 'Case study of OpenAI''s Codex agent (GPT-6.3 Astra) generating spatial audio
+  for 3D browser worlds: it writes per-sound prompts for a separate audio-generation
+  model, listens to the output with audio understanding, and iteratively refines the
+  prompt based on what it hears, inside a custom WebAssembly binaural renderer using
+  HRTFs and convolution reverb.'
 triage: null
 skip_reason: null
 source: openai-devs
@@ -12,7 +18,7 @@ url: https://developers.openai.com/blog/how-to-make-your-3d-worlds-sound-better/
 author: null
 published: '2026-12-29'
 fetched: '2026-12-30T06:06:18Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 972
 content_sha256: 1e18cf5b227972cc44f805832bb839160cb35b5777fb121709c3a41f49eea162

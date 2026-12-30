@@ -1,7 +1,9 @@
 # agents
 
-180 articles.
+181 articles.
 
+- **2026-12-29** — [How to make your 3D worlds sound better](<tool-use/How to make your 3D worlds sound better.md>) · `tool-use` · openai-devs
+  Case study of OpenAI's Codex agent (GPT-6.3 Astra) generating spatial audio for 3D browser worlds: it writes per-sound prompts for a separate audio-generation model, listens to the output with audio understanding, and iteratively refines the prompt based on what it hears, inside a custom WebAssembly binaural renderer using HRTFs and convolution reverb.
 - **2026-12-24** — [Bitter Lesson-proof primitives for trustworthy AI agents](<harness/Bitter Lesson-proof primitives for trustworthy AI agents.md>) · `harness` · pydantic
   Argues the Bitter Lesson (citing Microsoft's Freehand harness paper) is hollowing out behavior-scaffolding harnesses, so Pydantic AI Harness/Pax 1.0 instead focus on keeping an agent's message-history 'world model' accurate; introduces new primitives (typed CapabilityPart authority levels of operator/user/none, @agent.state/@capability.state) so harnesses and gateways stop silently dropping or downgrading mid-conversation system messages in ways that create privilege-escalation and prompt-injection risk.
 - **2026-12-21** — [Web-based agent collaboration with dots](<multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs

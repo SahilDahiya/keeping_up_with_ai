@@ -745,6 +745,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-29** — [How to make your 3D worlds sound better](<../agents/tool-use/How to make your 3D worlds sound better.md>) · `tool-use` · openai-devs
+  Case study of OpenAI's Codex agent (GPT-6.3 Astra) generating spatial audio for 3D browser worlds: it writes per-sound prompts for a separate audio-generation model, listens to the output with audio understanding, and iteratively refines the prompt based on what it hears, inside a custom WebAssembly binaural renderer using HRTFs and convolution reverb.
 - **2026-12-23** — [Inference engineering for decision models](<../inference/serving/Inference engineering for decision models.md>) · `serving` · baseten
   Explains how Baseten serves prefill-only 'decision models' (2B-31B params, e.g. bison-1 on Gemma 4 31B) that mix block-bidirectional attention into causal layers, why this breaks KV cache re-use, and the production infra it uses for sub-100ms latency: single-GPU FP8 deployment, horizontal scaling over model parallelism, and sub-60s cold starts via the Baseten Delivery Network.
 - **2026-12-23** — [How to choose the right LLM for your AI agent](<../evals-observability/benchmark-design/How to choose the right LLM for your AI agent.md>) · `benchmark-design` · pydantic

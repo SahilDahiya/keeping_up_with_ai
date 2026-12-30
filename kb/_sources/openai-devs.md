@@ -1,7 +1,9 @@
 # openai-devs
 
-37 articles.
+38 articles.
 
+- **2026-12-29** — [How to make your 3D worlds sound better](<../agents/tool-use/How to make your 3D worlds sound better.md>) · `tool-use` · openai-devs
+  Case study of OpenAI's Codex agent (GPT-6.3 Astra) generating spatial audio for 3D browser worlds: it writes per-sound prompts for a separate audio-generation model, listens to the output with audio understanding, and iteratively refines the prompt based on what it hears, inside a custom WebAssembly binaural renderer using HRTFs and convolution reverb.
 - **2026-12-21** — [Web-based agent collaboration with dots](<../agents/multi-agent/Web-based agent collaboration with dots.md>) · `multi-agent` · openai-devs
   OpenAI walks through a WebMCP-based protocol for a consumer 'dot' assistant and a site's own agent to collaborate across multiple visits, where the site's agent must remember prior-visit context (like a previously quoted price) to decide whether a later request can be fulfilled without asking the customer again.
 - **2026-12-13** — [Building a photorealistic browser game with GPT-6.3 Astra](<../agents/tool-use/Building a photorealistic browser game with GPT-6.3 Astra.md>) · `tool-use` · openai-devs
