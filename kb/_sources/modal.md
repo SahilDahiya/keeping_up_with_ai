@@ -1,7 +1,9 @@
 # modal
 
-68 articles.
+69 articles.
 
+- **2026-12-30** — [Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal](<../product-engineering/security/Agent-Ready Audit Logs Detecting Suspicious Activity on Modal.md>) · `security` · modal
+  Modal added SDK/CLI access to audit logs (Workspace.audit_logs, modal workspace audit-logs) with a Lucene-like query syntax, so agents can monitor workspaces for compromised-token patterns like unseen IPs, secret.list/volume.list recon, and deployments, then contain threats via service_users.set_role and rotate().
 - **2026-12-21** — [Modal-Bench: measuring coding agent performance on production cloud workloads](<../evals-observability/benchmark-design/Modal-Bench measuring coding agent performance on production cloud workloads.md>) · `benchmark-design` · modal
   Modal introduces Modal-Bench, a 16-task benchmark across inference, sandboxes, training, and batch jobs that grades 30 coding agents on live services they build and deploy, scored on latency, throughput, reliability, and cost rather than static code correctness. Gemini 4 Neon topped the leaderboard (91.3) near Claude Fable 5.2 (91.7) at 3x the speed and 1/3 the cost, while GPT-6.3 Astra and open-weight models like GLM-5.4 traded some quality for efficiency.
 - **2026-12-16** — [How agent harnesses reduce political censorship in open-weight models](<../models/reinforcement-learning/How agent harnesses reduce political censorship in open-weight models.md>) · `reinforcement-learning` · modal

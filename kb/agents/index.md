@@ -367,6 +367,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-30** — [Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal](<../product-engineering/security/Agent-Ready Audit Logs Detecting Suspicious Activity on Modal.md>) · `security` · modal
+  Modal added SDK/CLI access to audit logs (Workspace.audit_logs, modal workspace audit-logs) with a Lucene-like query syntax, so agents can monitor workspaces for compromised-token patterns like unseen IPs, secret.list/volume.list recon, and deployments, then contain threats via service_users.set_role and rotate().
 - **2026-12-23** — [Open models are changing the economics of AI agents](<../models/benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
   Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
 - **2026-12-23** — [Inference engineering for decision models](<../inference/serving/Inference engineering for decision models.md>) · `serving` · baseten

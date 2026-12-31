@@ -359,6 +359,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-30** — [Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal](<../product-engineering/security/Agent-Ready Audit Logs Detecting Suspicious Activity on Modal.md>) · `security` · modal
+  Modal added SDK/CLI access to audit logs (Workspace.audit_logs, modal workspace audit-logs) with a Lucene-like query syntax, so agents can monitor workspaces for compromised-token patterns like unseen IPs, secret.list/volume.list recon, and deployments, then contain threats via service_users.set_role and rotate().
 - **2026-12-22** — [How we build (and build for) internal agents at Baseten](<../product-engineering/case-studies/How we build (and build for) internal agents at Baseten.md>) · `case-studies` · baseten
   Baseten's lessons from building internal, event-driven agents for its sales/FDE org: ETL unstructured Slack/incident.io data into BigQuery before agents query it, layer Data -> Reporting/Evaluation agents behind a shared least-privilege API (via an MCP gateway), and treat prompts and evals as the product with golden examples and regression suites.
 - **2026-12-18** — [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<../models/fine-tuning/The finest Qwen4 harness adapters a single LoRA adapter for efficient agentic coding at every reasoning level.md>) · `fine-tuning` · huggingface

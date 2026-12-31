@@ -1,10 +1,15 @@
 ---
 title: 'Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: product-engineering
+subtopic: security
+secondary_topics:
+- evals-observability/monitoring
+- agents/tool-use
+summary: Modal added SDK/CLI access to audit logs (Workspace.audit_logs, modal workspace
+  audit-logs) with a Lucene-like query syntax, so agents can monitor workspaces for
+  compromised-token patterns like unseen IPs, secret.list/volume.list recon, and deployments,
+  then contain threats via service_users.set_role and rotate().
 triage: null
 skip_reason: null
 source: modal
@@ -12,7 +17,7 @@ url: https://modal.com/blog/agent-ready-audit-logs-detecting-suspicious-activity
 author: Octavio Roscioli; JD Braun
 published: '2026-12-30'
 fetched: '2026-12-31T06:06:24Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 1751
 content_sha256: 22f294ef7a6a4cb9874c681ec7367da4028574e500c7ffeac2b2891a2e95edc6
