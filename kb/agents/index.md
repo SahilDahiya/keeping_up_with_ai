@@ -367,6 +367,8 @@
 
 ## Also relevant (filed elsewhere)
 
+- **2026-12-30** — [Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model](<../models/benchmarks/Kimi K3.2 Flash on Fireworks Moonshot AI’s first Flash model.md>) · `benchmarks` · fireworks
+  Fireworks benchmarks Kimi K3.2 Flash (Moonshot AI's first Flash model) on its Specialized Intelligence Index, where it leads cost-adjusted score on Harvey's LAB: Contracts (14.7% all-pass at $1.02/attempt vs Gemini 4 Carbon's 14.0% at $4.68) and nearly matches Kimi K3.1 Pro on Sierra's tau3-Banking (62.4% vs 63.3%) at a fifth of the cost ($0.20 vs $0.95 per trial).
 - **2026-12-30** — [Agent-Ready Audit Logs: Detecting Suspicious Activity on Modal](<../product-engineering/security/Agent-Ready Audit Logs Detecting Suspicious Activity on Modal.md>) · `security` · modal
   Modal added SDK/CLI access to audit logs (Workspace.audit_logs, modal workspace audit-logs) with a Lucene-like query syntax, so agents can monitor workspaces for compromised-token patterns like unseen IPs, secret.list/volume.list recon, and deployments, then contain threats via service_users.set_role and rotate().
 - **2026-12-23** — [Open models are changing the economics of AI agents](<../models/benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks

@@ -1,7 +1,9 @@
 # models
 
-370 articles.
+371 articles.
 
+- **2026-12-30** — [Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model](<benchmarks/Kimi K3.2 Flash on Fireworks Moonshot AI’s first Flash model.md>) · `benchmarks` · fireworks
+  Fireworks benchmarks Kimi K3.2 Flash (Moonshot AI's first Flash model) on its Specialized Intelligence Index, where it leads cost-adjusted score on Harvey's LAB: Contracts (14.7% all-pass at $1.02/attempt vs Gemini 4 Carbon's 14.0% at $4.68) and nearly matches Kimi K3.1 Pro on Sierra's tau3-Banking (62.4% vs 63.3%) at a fifth of the cost ($0.20 vs $0.95 per trial).
 - **2026-12-23** — [Open models are changing the economics of AI agents](<benchmarks/Open models are changing the economics of AI agents.md>) · `benchmarks` · fireworks
   Benchmarks DeepSeek V4.1 Flash against frontier models (GPT-6.3 Astra, Gemini 4 Argon, Claude Opus 5.5) across 13 Specialized Intelligence Index tasks, finding comparable agentic coding and vulnerability-scanning results at up to 98% lower inference cost, while showing that gains come partly from more parallel tool calls and that higher completion rates can hide regressions, such as 284 attempts to call nonexistent tools in one banking-agent benchmark.
 - **2026-12-22** — [How many GPUs does reinforcement learning take?](<reinforcement-learning/How many GPUs does reinforcement learning take.md>) · `reinforcement-learning` · baseten

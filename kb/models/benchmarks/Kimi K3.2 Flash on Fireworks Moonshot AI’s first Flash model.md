@@ -1,10 +1,15 @@
 ---
 title: 'Kimi K3.2 Flash on Fireworks: Moonshot AI’s first Flash model'
 kind: blog
-topic: null
-subtopic: null
-secondary_topics: []
-summary: null
+topic: models
+subtopic: benchmarks
+secondary_topics:
+- agents/multi-agent
+summary: 'Fireworks benchmarks Kimi K3.2 Flash (Moonshot AI''s first Flash model)
+  on its Specialized Intelligence Index, where it leads cost-adjusted score on Harvey''s
+  LAB: Contracts (14.7% all-pass at $1.02/attempt vs Gemini 4 Carbon''s 14.0% at $4.68)
+  and nearly matches Kimi K3.1 Pro on Sierra''s tau3-Banking (62.4% vs 63.3%) at a
+  fifth of the cost ($0.20 vs $0.95 per trial).'
 triage: null
 skip_reason: null
 source: fireworks
@@ -12,7 +17,7 @@ url: https://fireworks.ai/blog/kimi-k3-2-flash-fireworks
 author: null
 published: '2026-12-30'
 fetched: '2027-01-01T06:06:32Z'
-classifier: null
+classifier: claude
 taxonomy_rev: 2
 words: 614
 content_sha256: d79267a8b77da1ff30bb0f3d427482d2459948647d326a505326004fdee5d121
